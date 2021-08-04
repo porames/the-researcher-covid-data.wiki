@@ -8,7 +8,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1556,
         "Sinovac": 49594,
-        "total-dose": 102495,
+        "total_doses": 102495,
         ">80": 1330,
         "61-80": 18187,
         "41-60": 40489,
@@ -20,7 +20,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 509,
         "Sinovac": 25556,
-        "total-dose": 29420,
+        "total_doses": 29420,
         ">80": 6,
         "61-80": 280,
         "41-60": 12958,
@@ -32,7 +32,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 584,
+        "total_doses": 584,
         ">80": 0,
         "61-80": 0,
         "41-60": 282,
@@ -44,7 +44,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2065,
         "Sinovac": 75150,
-        "total-dose": 132499
+        "total_doses": 132499
       }
     },
     {
@@ -54,7 +54,7 @@
         "Johnson & Johnson": 1733,
         "Sinopharm": 423763,
         "Sinovac": 1055320,
-        "total-dose": 5179650,
+        "total_doses": 5179650,
         ">80": 105000,
         "61-80": 975000,
         "41-60": 1810000,
@@ -66,7 +66,7 @@
         "Johnson & Johnson": 6,
         "Sinopharm": 141939,
         "Sinovac": 909646,
-        "total-dose": 1120805,
+        "total_doses": 1120805,
         ">80": 5000,
         "61-80": 61000,
         "41-60": 466000,
@@ -78,7 +78,7 @@
         "Johnson & Johnson": 2,
         "Sinopharm": 253,
         "Sinovac": 2,
-        "total-dose": 20912,
+        "total_doses": 20912,
         ">80": 5,
         "61-80": 222,
         "41-60": 9821,
@@ -90,7 +90,7 @@
         "Johnson & Johnson": 1741,
         "Sinopharm": 565955,
         "Sinovac": 1964968,
-        "total-dose": 6321367
+        "total_doses": 6321367
       }
     },
     {
@@ -100,7 +100,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1914,
         "Sinovac": 34077,
-        "total-dose": 61461,
+        "total_doses": 61461,
         ">80": 920,
         "61-80": 14855,
         "41-60": 22994,
@@ -112,7 +112,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 108,
         "Sinovac": 16523,
-        "total-dose": 19288,
+        "total_doses": 19288,
         ">80": 47,
         "61-80": 947,
         "41-60": 8813,
@@ -124,7 +124,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 1176,
+        "total_doses": 1176,
         ">80": 0,
         "61-80": 9,
         "41-60": 668,
@@ -136,7 +136,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2022,
         "Sinovac": 50600,
-        "total-dose": 81925
+        "total_doses": 81925
       }
     },
     {
@@ -146,7 +146,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1112,
         "Sinovac": 30106,
-        "total-dose": 58589,
+        "total_doses": 58589,
         ">80": 694,
         "61-80": 18021,
         "41-60": 25580,
@@ -158,7 +158,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 171,
         "Sinovac": 15279,
-        "total-dose": 16409,
+        "total_doses": 16409,
         ">80": 4,
         "61-80": 173,
         "41-60": 9733,
@@ -170,7 +170,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 495,
+        "total_doses": 495,
         ">80": 0,
         "61-80": 3,
         "41-60": 296,
@@ -182,7 +182,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1283,
         "Sinovac": 45385,
-        "total-dose": 75493
+        "total_doses": 75493
       }
     },
     {
@@ -192,7 +192,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1,
         "Sinovac": 26281,
-        "total-dose": 48756,
+        "total_doses": 48756,
         ">80": 737,
         "61-80": 13268,
         "41-60": 20856,
@@ -204,7 +204,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1,
         "Sinovac": 11648,
-        "total-dose": 13552,
+        "total_doses": 13552,
         ">80": 14,
         "61-80": 560,
         "41-60": 7199,
@@ -216,7 +216,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 627,
+        "total_doses": 627,
         ">80": 0,
         "61-80": 16,
         "41-60": 345,
@@ -228,7 +228,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2,
         "Sinovac": 37929,
-        "total-dose": 62935
+        "total_doses": 62935
       }
     },
     {
@@ -238,7 +238,7 @@
         "Johnson & Johnson": 213,
         "Sinopharm": 9519,
         "Sinovac": 75753,
-        "total-dose": 143641,
+        "total_doses": 143641,
         ">80": 1801,
         "61-80": 34531,
         "41-60": 56050,
@@ -250,7 +250,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1114,
         "Sinovac": 39939,
-        "total-dose": 43561,
+        "total_doses": 43561,
         ">80": 111,
         "61-80": 2113,
         "41-60": 18714,
@@ -262,7 +262,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1,
         "Sinovac": 0,
-        "total-dose": 3443,
+        "total_doses": 3443,
         ">80": 4,
         "61-80": 44,
         "41-60": 1850,
@@ -274,7 +274,7 @@
         "Johnson & Johnson": 213,
         "Sinopharm": 10634,
         "Sinovac": 115692,
-        "total-dose": 190645
+        "total_doses": 190645
       }
     },
     {
@@ -284,7 +284,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2077,
         "Sinovac": 47693,
-        "total-dose": 92561,
+        "total_doses": 92561,
         ">80": 1906,
         "61-80": 25535,
         "41-60": 34770,
@@ -296,7 +296,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 656,
         "Sinovac": 26160,
-        "total-dose": 34162,
+        "total_doses": 34162,
         ">80": 21,
         "61-80": 554,
         "41-60": 16239,
@@ -308,7 +308,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 1438,
+        "total_doses": 1438,
         ">80": 0,
         "61-80": 10,
         "41-60": 661,
@@ -320,7 +320,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2733,
         "Sinovac": 73853,
-        "total-dose": 128161
+        "total_doses": 128161
       }
     },
     {
@@ -330,7 +330,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 10443,
         "Sinovac": 52278,
-        "total-dose": 227757,
+        "total_doses": 227757,
         ">80": 3686,
         "61-80": 44907,
         "41-60": 84828,
@@ -342,7 +342,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 730,
         "Sinovac": 23913,
-        "total-dose": 29061,
+        "total_doses": 29061,
         ">80": 23,
         "61-80": 1007,
         "41-60": 14389,
@@ -354,7 +354,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 879,
+        "total_doses": 879,
         ">80": 0,
         "61-80": 11,
         "41-60": 488,
@@ -366,7 +366,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 11173,
         "Sinovac": 76191,
-        "total-dose": 257697
+        "total_doses": 257697
       }
     },
     {
@@ -376,7 +376,7 @@
         "Johnson & Johnson": 1062,
         "Sinopharm": 72497,
         "Sinovac": 180348,
-        "total-dose": 467190,
+        "total_doses": 467190,
         ">80": 5848,
         "61-80": 82909,
         "41-60": 167024,
@@ -388,7 +388,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 12177,
         "Sinovac": 111150,
-        "total-dose": 145175,
+        "total_doses": 145175,
         ">80": 721,
         "61-80": 11428,
         "41-60": 59907,
@@ -400,7 +400,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 6,
         "Sinovac": 0,
-        "total-dose": 12806,
+        "total_doses": 12806,
         ">80": 5,
         "61-80": 166,
         "41-60": 5497,
@@ -412,7 +412,7 @@
         "Johnson & Johnson": 1062,
         "Sinopharm": 84680,
         "Sinovac": 291498,
-        "total-dose": 625171
+        "total_doses": 625171
       }
     },
     {
@@ -422,7 +422,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 585,
         "Sinovac": 13969,
-        "total-dose": 26685,
+        "total_doses": 26685,
         ">80": 723,
         "61-80": 10652,
         "41-60": 9637,
@@ -434,7 +434,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 157,
         "Sinovac": 6470,
-        "total-dose": 6647,
+        "total_doses": 6647,
         ">80": 1,
         "61-80": 71,
         "41-60": 3767,
@@ -446,7 +446,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 570,
+        "total_doses": 570,
         ">80": 0,
         "61-80": 3,
         "41-60": 361,
@@ -458,7 +458,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 742,
         "Sinovac": 20439,
-        "total-dose": 33902
+        "total_doses": 33902
       }
     },
     {
@@ -468,7 +468,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2157,
         "Sinovac": 51785,
-        "total-dose": 87401,
+        "total_doses": 87401,
         ">80": 1115,
         "61-80": 24091,
         "41-60": 38619,
@@ -480,7 +480,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 503,
         "Sinovac": 22707,
-        "total-dose": 23242,
+        "total_doses": 23242,
         ">80": 20,
         "61-80": 505,
         "41-60": 13581,
@@ -492,7 +492,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 1,
-        "total-dose": 1260,
+        "total_doses": 1260,
         ">80": 0,
         "61-80": 7,
         "41-60": 778,
@@ -504,7 +504,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2660,
         "Sinovac": 74493,
-        "total-dose": 111903
+        "total_doses": 111903
       }
     },
     {
@@ -514,7 +514,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4195,
         "Sinovac": 33578,
-        "total-dose": 62256,
+        "total_doses": 62256,
         ">80": 1608,
         "61-80": 18181,
         "41-60": 23985,
@@ -526,7 +526,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 349,
         "Sinovac": 11968,
-        "total-dose": 16533,
+        "total_doses": 16533,
         ">80": 50,
         "61-80": 1128,
         "41-60": 8581,
@@ -538,7 +538,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2,
         "Sinovac": 0,
-        "total-dose": 1374,
+        "total_doses": 1374,
         ">80": 0,
         "61-80": 2,
         "41-60": 683,
@@ -550,7 +550,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4546,
         "Sinovac": 45546,
-        "total-dose": 80163
+        "total_doses": 80163
       }
     },
     {
@@ -560,7 +560,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 22104,
         "Sinovac": 30500,
-        "total-dose": 85307,
+        "total_doses": 85307,
         ">80": 2182,
         "61-80": 24590,
         "41-60": 31446,
@@ -572,7 +572,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3359,
         "Sinovac": 17690,
-        "total-dose": 21212,
+        "total_doses": 21212,
         ">80": 14,
         "61-80": 347,
         "41-60": 10309,
@@ -584,7 +584,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2,
         "Sinovac": 0,
-        "total-dose": 2996,
+        "total_doses": 2996,
         ">80": 2,
         "61-80": 18,
         "41-60": 1396,
@@ -596,7 +596,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 25465,
         "Sinovac": 48190,
-        "total-dose": 109515
+        "total_doses": 109515
       }
     },
     {
@@ -606,7 +606,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2206,
         "Sinovac": 18047,
-        "total-dose": 36085,
+        "total_doses": 36085,
         ">80": 812,
         "61-80": 10109,
         "41-60": 13907,
@@ -618,7 +618,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1392,
         "Sinovac": 6277,
-        "total-dose": 8638,
+        "total_doses": 8638,
         ">80": 13,
         "61-80": 375,
         "41-60": 4577,
@@ -630,7 +630,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 752,
+        "total_doses": 752,
         ">80": 0,
         "61-80": 3,
         "41-60": 443,
@@ -642,7 +642,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3598,
         "Sinovac": 24324,
-        "total-dose": 45475
+        "total_doses": 45475
       }
     },
     {
@@ -652,7 +652,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 96,
         "Sinovac": 73320,
-        "total-dose": 115967,
+        "total_doses": 115967,
         ">80": 1205,
         "61-80": 22880,
         "41-60": 45406,
@@ -664,7 +664,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 55718,
-        "total-dose": 58761,
+        "total_doses": 58761,
         ">80": 3,
         "61-80": 256,
         "41-60": 28243,
@@ -676,7 +676,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 648,
+        "total_doses": 648,
         ">80": 0,
         "61-80": 1,
         "41-60": 300,
@@ -688,7 +688,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 96,
         "Sinovac": 129038,
-        "total-dose": 175376
+        "total_doses": 175376
       }
     },
     {
@@ -698,7 +698,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 745,
         "Sinovac": 20910,
-        "total-dose": 39190,
+        "total_doses": 39190,
         ">80": 1092,
         "61-80": 13521,
         "41-60": 11849,
@@ -710,7 +710,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 238,
         "Sinovac": 13155,
-        "total-dose": 14473,
+        "total_doses": 14473,
         ">80": 184,
         "61-80": 2330,
         "41-60": 6063,
@@ -722,7 +722,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 417,
+        "total_doses": 417,
         ">80": 0,
         "61-80": 2,
         "41-60": 252,
@@ -734,7 +734,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 983,
         "Sinovac": 34065,
-        "total-dose": 54080
+        "total_doses": 54080
       }
     },
     {
@@ -744,7 +744,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 23268,
         "Sinovac": 57739,
-        "total-dose": 181651,
+        "total_doses": 181651,
         ">80": 4035,
         "61-80": 45820,
         "41-60": 61165,
@@ -756,7 +756,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3918,
         "Sinovac": 28106,
-        "total-dose": 36154,
+        "total_doses": 36154,
         ">80": 228,
         "61-80": 1902,
         "41-60": 14988,
@@ -768,7 +768,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4,
         "Sinovac": 0,
-        "total-dose": 1452,
+        "total_doses": 1452,
         ">80": 0,
         "61-80": 12,
         "41-60": 765,
@@ -780,7 +780,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 27190,
         "Sinovac": 85845,
-        "total-dose": 219257
+        "total_doses": 219257
       }
     },
     {
@@ -790,7 +790,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 27,
         "Sinovac": 38637,
-        "total-dose": 61013,
+        "total_doses": 61013,
         ">80": 604,
         "61-80": 13477,
         "41-60": 26330,
@@ -802,7 +802,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4,
         "Sinovac": 14964,
-        "total-dose": 19936,
+        "total_doses": 19936,
         ">80": 1,
         "61-80": 78,
         "41-60": 10300,
@@ -814,7 +814,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 555,
+        "total_doses": 555,
         ">80": 0,
         "61-80": 0,
         "41-60": 379,
@@ -826,7 +826,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 31,
         "Sinovac": 53601,
-        "total-dose": 81504
+        "total_doses": 81504
       }
     },
     {
@@ -836,7 +836,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 22830,
         "Sinovac": 209519,
-        "total-dose": 318187,
+        "total_doses": 318187,
         ">80": 4422,
         "61-80": 65251,
         "41-60": 128497,
@@ -848,7 +848,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3396,
         "Sinovac": 128991,
-        "total-dose": 134056,
+        "total_doses": 134056,
         ">80": 531,
         "61-80": 8491,
         "41-60": 60186,
@@ -860,7 +860,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 1,
-        "total-dose": 1781,
+        "total_doses": 1781,
         ">80": 2,
         "61-80": 32,
         "41-60": 1005,
@@ -872,7 +872,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 26226,
         "Sinovac": 338511,
-        "total-dose": 454024
+        "total_doses": 454024
       }
     },
     {
@@ -882,7 +882,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 7123,
         "Sinovac": 89047,
-        "total-dose": 156722,
+        "total_doses": 156722,
         ">80": 5704,
         "61-80": 55273,
         "41-60": 56529,
@@ -894,7 +894,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1497,
         "Sinovac": 35249,
-        "total-dose": 44061,
+        "total_doses": 44061,
         ">80": 99,
         "61-80": 1838,
         "41-60": 24240,
@@ -906,7 +906,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 3380,
+        "total_doses": 3380,
         ">80": 0,
         "61-80": 18,
         "41-60": 1685,
@@ -918,7 +918,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 8620,
         "Sinovac": 124296,
-        "total-dose": 204163
+        "total_doses": 204163
       }
     },
     {
@@ -928,7 +928,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3710,
         "Sinovac": 44208,
-        "total-dose": 79639,
+        "total_doses": 79639,
         ">80": 2068,
         "61-80": 26958,
         "41-60": 28523,
@@ -940,7 +940,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1590,
         "Sinovac": 19833,
-        "total-dose": 24738,
+        "total_doses": 24738,
         ">80": 118,
         "61-80": 2065,
         "41-60": 11725,
@@ -952,7 +952,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1,
         "Sinovac": 0,
-        "total-dose": 1879,
+        "total_doses": 1879,
         ">80": 0,
         "61-80": 23,
         "41-60": 956,
@@ -964,7 +964,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 5301,
         "Sinovac": 64041,
-        "total-dose": 106256
+        "total_doses": 106256
       }
     },
     {
@@ -974,7 +974,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 17762,
         "Sinovac": 205104,
-        "total-dose": 513754,
+        "total_doses": 513754,
         ">80": 7264,
         "61-80": 91001,
         "41-60": 198428,
@@ -986,7 +986,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4677,
         "Sinovac": 146083,
-        "total-dose": 173906,
+        "total_doses": 173906,
         ">80": 648,
         "61-80": 9753,
         "41-60": 79825,
@@ -998,7 +998,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 9,
         "Sinovac": 0,
-        "total-dose": 2958,
+        "total_doses": 2958,
         ">80": 1,
         "61-80": 27,
         "41-60": 1401,
@@ -1010,7 +1010,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 22448,
         "Sinovac": 351187,
-        "total-dose": 690618
+        "total_doses": 690618
       }
     },
     {
@@ -1020,7 +1020,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 637,
         "Sinovac": 56245,
-        "total-dose": 122146,
+        "total_doses": 122146,
         ">80": 1522,
         "61-80": 16979,
         "41-60": 43529,
@@ -1032,7 +1032,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 22168,
-        "total-dose": 28103,
+        "total_doses": 28103,
         ">80": 1,
         "61-80": 132,
         "41-60": 10635,
@@ -1044,7 +1044,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 886,
+        "total_doses": 886,
         ">80": 0,
         "61-80": 2,
         "41-60": 487,
@@ -1056,7 +1056,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 637,
         "Sinovac": 78413,
-        "total-dose": 151135
+        "total_doses": 151135
       }
     },
     {
@@ -1066,7 +1066,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3261,
         "Sinovac": 24511,
-        "total-dose": 48697,
+        "total_doses": 48697,
         ">80": 979,
         "61-80": 17435,
         "41-60": 18715,
@@ -1078,7 +1078,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 7805,
-        "total-dose": 9903,
+        "total_doses": 9903,
         ">80": 5,
         "61-80": 259,
         "41-60": 5434,
@@ -1090,7 +1090,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 544,
+        "total_doses": 544,
         ">80": 0,
         "61-80": 0,
         "41-60": 344,
@@ -1102,7 +1102,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3261,
         "Sinovac": 32316,
-        "total-dose": 59144
+        "total_doses": 59144
       }
     },
     {
@@ -1112,7 +1112,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 156,
         "Sinovac": 19924,
-        "total-dose": 37087,
+        "total_doses": 37087,
         ">80": 234,
         "61-80": 6865,
         "41-60": 16647,
@@ -1124,7 +1124,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 7355,
-        "total-dose": 8471,
+        "total_doses": 8471,
         ">80": 0,
         "61-80": 81,
         "41-60": 4189,
@@ -1136,7 +1136,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 263,
+        "total_doses": 263,
         ">80": 0,
         "61-80": 2,
         "41-60": 113,
@@ -1148,7 +1148,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 156,
         "Sinovac": 27279,
-        "total-dose": 45821
+        "total_doses": 45821
       }
     },
     {
@@ -1158,7 +1158,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 504,
         "Sinovac": 211020,
-        "total-dose": 318130,
+        "total_doses": 318130,
         ">80": 3217,
         "61-80": 53224,
         "41-60": 138877,
@@ -1170,7 +1170,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 249,
         "Sinovac": 110676,
-        "total-dose": 125182,
+        "total_doses": 125182,
         ">80": 333,
         "61-80": 9943,
         "41-60": 58099,
@@ -1182,7 +1182,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3,
         "Sinovac": 1,
-        "total-dose": 2111,
+        "total_doses": 2111,
         ">80": 1,
         "61-80": 15,
         "41-60": 973,
@@ -1194,7 +1194,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 756,
         "Sinovac": 321697,
-        "total-dose": 445423
+        "total_doses": 445423
       }
     },
     {
@@ -1204,7 +1204,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 64776,
         "Sinovac": 93625,
-        "total-dose": 380535,
+        "total_doses": 380535,
         ">80": 5289,
         "61-80": 78841,
         "41-60": 144198,
@@ -1216,7 +1216,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 12979,
         "Sinovac": 67903,
-        "total-dose": 88350,
+        "total_doses": 88350,
         ">80": 129,
         "61-80": 2289,
         "41-60": 38681,
@@ -1228,7 +1228,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 15,
         "Sinovac": 0,
-        "total-dose": 1311,
+        "total_doses": 1311,
         ">80": 0,
         "61-80": 11,
         "41-60": 579,
@@ -1240,7 +1240,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 77770,
         "Sinovac": 161528,
-        "total-dose": 470196
+        "total_doses": 470196
       }
     },
     {
@@ -1250,7 +1250,7 @@
         "Johnson & Johnson": 362,
         "Sinopharm": 5742,
         "Sinovac": 62587,
-        "total-dose": 101267,
+        "total_doses": 101267,
         ">80": 2047,
         "61-80": 28189,
         "41-60": 36750,
@@ -1262,7 +1262,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2984,
         "Sinovac": 23175,
-        "total-dose": 34334,
+        "total_doses": 34334,
         ">80": 14,
         "61-80": 379,
         "41-60": 16729,
@@ -1274,7 +1274,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 444,
+        "total_doses": 444,
         ">80": 0,
         "61-80": 1,
         "41-60": 218,
@@ -1286,7 +1286,7 @@
         "Johnson & Johnson": 362,
         "Sinopharm": 8726,
         "Sinovac": 85762,
-        "total-dose": 136045
+        "total_doses": 136045
       }
     },
     {
@@ -1296,7 +1296,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 13120,
         "Sinovac": 42240,
-        "total-dose": 73094,
+        "total_doses": 73094,
         ">80": 1674,
         "61-80": 20477,
         "41-60": 26687,
@@ -1308,7 +1308,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2868,
         "Sinovac": 17700,
-        "total-dose": 26038,
+        "total_doses": 26038,
         ">80": 195,
         "61-80": 4157,
         "41-60": 11125,
@@ -1320,7 +1320,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 402,
+        "total_doses": 402,
         ">80": 0,
         "61-80": 6,
         "41-60": 253,
@@ -1332,7 +1332,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 15988,
         "Sinovac": 59940,
-        "total-dose": 99534
+        "total_doses": 99534
       }
     },
     {
@@ -1342,7 +1342,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 612,
         "Sinovac": 53334,
-        "total-dose": 117145,
+        "total_doses": 117145,
         ">80": 1933,
         "61-80": 17880,
         "41-60": 40919,
@@ -1354,7 +1354,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 56,
         "Sinovac": 17614,
-        "total-dose": 26452,
+        "total_doses": 26452,
         ">80": 22,
         "61-80": 377,
         "41-60": 11352,
@@ -1366,7 +1366,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 3405,
+        "total_doses": 3405,
         ">80": 0,
         "61-80": 21,
         "41-60": 1683,
@@ -1378,7 +1378,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 668,
         "Sinovac": 70948,
-        "total-dose": 147002
+        "total_doses": 147002
       }
     },
     {
@@ -1388,7 +1388,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 19129,
         "Sinovac": 36453,
-        "total-dose": 113482,
+        "total_doses": 113482,
         ">80": 2851,
         "61-80": 35607,
         "41-60": 40561,
@@ -1400,7 +1400,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3725,
         "Sinovac": 22587,
-        "total-dose": 28160,
+        "total_doses": 28160,
         ">80": 214,
         "61-80": 3822,
         "41-60": 13220,
@@ -1412,7 +1412,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3,
         "Sinovac": 0,
-        "total-dose": 1950,
+        "total_doses": 1950,
         ">80": 0,
         "61-80": 17,
         "41-60": 1229,
@@ -1424,7 +1424,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 22857,
         "Sinovac": 59040,
-        "total-dose": 143592
+        "total_doses": 143592
       }
     },
     {
@@ -1434,7 +1434,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 354,
         "Sinovac": 19162,
-        "total-dose": 40823,
+        "total_doses": 40823,
         ">80": 407,
         "61-80": 11052,
         "41-60": 17356,
@@ -1446,7 +1446,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 244,
         "Sinovac": 12068,
-        "total-dose": 13151,
+        "total_doses": 13151,
         ">80": 8,
         "61-80": 386,
         "41-60": 7679,
@@ -1458,7 +1458,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 879,
+        "total_doses": 879,
         ">80": 0,
         "61-80": 10,
         "41-60": 646,
@@ -1470,7 +1470,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 598,
         "Sinovac": 31230,
-        "total-dose": 54853
+        "total_doses": 54853
       }
     },
     {
@@ -1480,7 +1480,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 975,
         "Sinovac": 56057,
-        "total-dose": 108958,
+        "total_doses": 108958,
         ">80": 2135,
         "61-80": 22583,
         "41-60": 43504,
@@ -1492,7 +1492,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 293,
         "Sinovac": 29502,
-        "total-dose": 29826,
+        "total_doses": 29826,
         ">80": 9,
         "61-80": 122,
         "41-60": 13350,
@@ -1504,7 +1504,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 704,
+        "total_doses": 704,
         ">80": 0,
         "61-80": 6,
         "41-60": 436,
@@ -1516,7 +1516,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1268,
         "Sinovac": 85559,
-        "total-dose": 139488
+        "total_doses": 139488
       }
     },
     {
@@ -1526,7 +1526,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 35957,
-        "total-dose": 53799,
+        "total_doses": 53799,
         ">80": 2082,
         "61-80": 22858,
         "41-60": 19406,
@@ -1538,7 +1538,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 13927,
-        "total-dose": 20093,
+        "total_doses": 20093,
         ">80": 433,
         "61-80": 5371,
         "41-60": 9186,
@@ -1550,7 +1550,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 394,
+        "total_doses": 394,
         ">80": 1,
         "61-80": 1,
         "41-60": 200,
@@ -1562,7 +1562,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 49884,
-        "total-dose": 74286
+        "total_doses": 74286
       }
     },
     {
@@ -1572,7 +1572,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2488,
         "Sinovac": 15107,
-        "total-dose": 39780,
+        "total_doses": 39780,
         ">80": 1058,
         "61-80": 15706,
         "41-60": 15135,
@@ -1584,7 +1584,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 719,
         "Sinovac": 11673,
-        "total-dose": 12398,
+        "total_doses": 12398,
         ">80": 7,
         "61-80": 177,
         "41-60": 7112,
@@ -1596,7 +1596,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 6,
+        "total_doses": 6,
         ">80": 0,
         "61-80": 0,
         "41-60": 6,
@@ -1608,7 +1608,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3207,
         "Sinovac": 26780,
-        "total-dose": 52184
+        "total_doses": 52184
       }
     },
     {
@@ -1618,7 +1618,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4439,
         "Sinovac": 64904,
-        "total-dose": 97628,
+        "total_doses": 97628,
         ">80": 2000,
         "61-80": 30726,
         "41-60": 35586,
@@ -1630,7 +1630,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 981,
         "Sinovac": 23530,
-        "total-dose": 30982,
+        "total_doses": 30982,
         ">80": 398,
         "61-80": 6901,
         "41-60": 12079,
@@ -1642,7 +1642,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3,
         "Sinovac": 1,
-        "total-dose": 1485,
+        "total_doses": 1485,
         ">80": 0,
         "61-80": 3,
         "41-60": 667,
@@ -1654,7 +1654,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 5423,
         "Sinovac": 88435,
-        "total-dose": 130095
+        "total_doses": 130095
       }
     },
     {
@@ -1664,7 +1664,7 @@
         "Johnson & Johnson": 581,
         "Sinopharm": 78,
         "Sinovac": 343916,
-        "total-dose": 414178,
+        "total_doses": 414178,
         ">80": 3000,
         "61-80": 36000,
         "41-60": 146000,
@@ -1676,7 +1676,7 @@
         "Johnson & Johnson": 2,
         "Sinopharm": 25,
         "Sinovac": 324103,
-        "total-dose": 324312,
+        "total_doses": 324312,
         ">80": 131,
         "61-80": 3000,
         "41-60": 128151,
@@ -1688,7 +1688,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 9,
         "Sinovac": 0,
-        "total-dose": 3695,
+        "total_doses": 3695,
         ">80": 3,
         "61-80": 55,
         "41-60": 1543,
@@ -1700,7 +1700,7 @@
         "Johnson & Johnson": 583,
         "Sinopharm": 112,
         "Sinovac": 668019,
-        "total-dose": 742185
+        "total_doses": 742185
       }
     },
     {
@@ -1710,7 +1710,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 244,
         "Sinovac": 43203,
-        "total-dose": 74175,
+        "total_doses": 74175,
         ">80": 839,
         "61-80": 20335,
         "41-60": 32736,
@@ -1722,7 +1722,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 79,
         "Sinovac": 16568,
-        "total-dose": 19790,
+        "total_doses": 19790,
         ">80": 5,
         "61-80": 202,
         "41-60": 11438,
@@ -1734,7 +1734,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 1257,
+        "total_doses": 1257,
         ">80": 1,
         "61-80": 9,
         "41-60": 680,
@@ -1746,7 +1746,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 323,
         "Sinovac": 59771,
-        "total-dose": 95222
+        "total_doses": 95222
       }
     },
     {
@@ -1756,7 +1756,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 113,
         "Sinovac": 22202,
-        "total-dose": 67121,
+        "total_doses": 67121,
         ">80": 545,
         "61-80": 11772,
         "41-60": 30110,
@@ -1768,7 +1768,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 108,
         "Sinovac": 17643,
-        "total-dose": 18511,
+        "total_doses": 18511,
         ">80": 2,
         "61-80": 78,
         "41-60": 8776,
@@ -1780,7 +1780,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 1,
-        "total-dose": 732,
+        "total_doses": 732,
         ">80": 0,
         "61-80": 6,
         "41-60": 458,
@@ -1792,7 +1792,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 221,
         "Sinovac": 39846,
-        "total-dose": 86364
+        "total_doses": 86364
       }
     },
     {
@@ -1802,7 +1802,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3632,
         "Sinovac": 50557,
-        "total-dose": 108851,
+        "total_doses": 108851,
         ">80": 1555,
         "61-80": 15714,
         "41-60": 38572,
@@ -1814,7 +1814,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2,
         "Sinovac": 14883,
-        "total-dose": 28157,
+        "total_doses": 28157,
         ">80": 112,
         "61-80": 1378,
         "41-60": 10417,
@@ -1826,7 +1826,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 646,
+        "total_doses": 646,
         ">80": 0,
         "61-80": 5,
         "41-60": 356,
@@ -1838,7 +1838,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3634,
         "Sinovac": 65440,
-        "total-dose": 137654
+        "total_doses": 137654
       }
     },
     {
@@ -1848,7 +1848,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 24102,
-        "total-dose": 42196,
+        "total_doses": 42196,
         ">80": 393,
         "61-80": 10053,
         "41-60": 19198,
@@ -1860,7 +1860,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 9546,
-        "total-dose": 10017,
+        "total_doses": 10017,
         ">80": 4,
         "61-80": 238,
         "41-60": 5216,
@@ -1872,7 +1872,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 141,
+        "total_doses": 141,
         ">80": 0,
         "61-80": 0,
         "41-60": 83,
@@ -1884,7 +1884,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 33648,
-        "total-dose": 52354
+        "total_doses": 52354
       }
     },
     {
@@ -1894,7 +1894,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3278,
         "Sinovac": 39489,
-        "total-dose": 87846,
+        "total_doses": 87846,
         ">80": 1280,
         "61-80": 14765,
         "41-60": 34968,
@@ -1906,7 +1906,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 34,
         "Sinovac": 21024,
-        "total-dose": 28344,
+        "total_doses": 28344,
         ">80": 99,
         "61-80": 1488,
         "41-60": 13352,
@@ -1918,7 +1918,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 791,
+        "total_doses": 791,
         ">80": 0,
         "61-80": 5,
         "41-60": 490,
@@ -1930,7 +1930,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3312,
         "Sinovac": 60513,
-        "total-dose": 116981
+        "total_doses": 116981
       }
     },
     {
@@ -1940,7 +1940,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 40077,
         "Sinovac": 64047,
-        "total-dose": 172288,
+        "total_doses": 172288,
         ">80": 2500,
         "61-80": 34412,
         "41-60": 60386,
@@ -1952,7 +1952,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2357,
         "Sinovac": 38488,
-        "total-dose": 45296,
+        "total_doses": 45296,
         ">80": 25,
         "61-80": 726,
         "41-60": 20017,
@@ -1964,7 +1964,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2,
         "Sinovac": 0,
-        "total-dose": 741,
+        "total_doses": 741,
         ">80": 0,
         "61-80": 7,
         "41-60": 409,
@@ -1976,7 +1976,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 42436,
         "Sinovac": 102535,
-        "total-dose": 218325
+        "total_doses": 218325
       }
     },
     {
@@ -1986,7 +1986,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4925,
         "Sinovac": 39915,
-        "total-dose": 84394,
+        "total_doses": 84394,
         ">80": 2275,
         "61-80": 29756,
         "41-60": 29629,
@@ -1998,7 +1998,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 231,
         "Sinovac": 20649,
-        "total-dose": 22940,
+        "total_doses": 22940,
         ">80": 32,
         "61-80": 1025,
         "41-60": 11700,
@@ -2010,7 +2010,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 776,
+        "total_doses": 776,
         ">80": 0,
         "61-80": 4,
         "41-60": 422,
@@ -2022,7 +2022,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 5156,
         "Sinovac": 60564,
-        "total-dose": 108110
+        "total_doses": 108110
       }
     },
     {
@@ -2032,7 +2032,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3244,
         "Sinovac": 53237,
-        "total-dose": 93652,
+        "total_doses": 93652,
         ">80": 909,
         "61-80": 20795,
         "41-60": 41266,
@@ -2044,7 +2044,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 477,
         "Sinovac": 23699,
-        "total-dose": 26570,
+        "total_doses": 26570,
         ">80": 20,
         "61-80": 962,
         "41-60": 13561,
@@ -2056,7 +2056,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 854,
+        "total_doses": 854,
         ">80": 0,
         "61-80": 6,
         "41-60": 492,
@@ -2068,7 +2068,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3721,
         "Sinovac": 76936,
-        "total-dose": 121076
+        "total_doses": 121076
       }
     },
     {
@@ -2078,7 +2078,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 7009,
         "Sinovac": 33446,
-        "total-dose": 63949,
+        "total_doses": 63949,
         ">80": 1424,
         "61-80": 19311,
         "41-60": 20811,
@@ -2090,7 +2090,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1596,
         "Sinovac": 18777,
-        "total-dose": 21155,
+        "total_doses": 21155,
         ">80": 157,
         "61-80": 2396,
         "41-60": 9005,
@@ -2102,7 +2102,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 1277,
+        "total_doses": 1277,
         ">80": 0,
         "61-80": 13,
         "41-60": 753,
@@ -2114,7 +2114,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 8605,
         "Sinovac": 52223,
-        "total-dose": 86381
+        "total_doses": 86381
       }
     },
     {
@@ -2124,7 +2124,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3999,
         "Sinovac": 29509,
-        "total-dose": 52955,
+        "total_doses": 52955,
         ">80": 1123,
         "61-80": 19624,
         "41-60": 20305,
@@ -2136,7 +2136,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 452,
         "Sinovac": 15704,
-        "total-dose": 16834,
+        "total_doses": 16834,
         ">80": 3,
         "61-80": 420,
         "41-60": 10471,
@@ -2148,7 +2148,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 736,
+        "total_doses": 736,
         ">80": 0,
         "61-80": 0,
         "41-60": 511,
@@ -2160,7 +2160,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4451,
         "Sinovac": 45213,
-        "total-dose": 70525
+        "total_doses": 70525
       }
     },
     {
@@ -2170,7 +2170,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1866,
         "Sinovac": 22876,
-        "total-dose": 39313,
+        "total_doses": 39313,
         ">80": 782,
         "61-80": 15546,
         "41-60": 14455,
@@ -2182,7 +2182,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 899,
         "Sinovac": 6788,
-        "total-dose": 9708,
+        "total_doses": 9708,
         ">80": 5,
         "61-80": 217,
         "41-60": 5364,
@@ -2194,7 +2194,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 599,
+        "total_doses": 599,
         ">80": 0,
         "61-80": 2,
         "41-60": 335,
@@ -2206,7 +2206,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2765,
         "Sinovac": 29664,
-        "total-dose": 49620
+        "total_doses": 49620
       }
     },
     {
@@ -2216,7 +2216,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4912,
         "Sinovac": 72118,
-        "total-dose": 122065,
+        "total_doses": 122065,
         ">80": 2145,
         "61-80": 36040,
         "41-60": 53238,
@@ -2228,7 +2228,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 23969,
-        "total-dose": 30734,
+        "total_doses": 30734,
         ">80": 11,
         "61-80": 514,
         "41-60": 17624,
@@ -2240,7 +2240,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1,
         "Sinovac": 0,
-        "total-dose": 747,
+        "total_doses": 747,
         ">80": 0,
         "61-80": 2,
         "41-60": 445,
@@ -2252,7 +2252,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4913,
         "Sinovac": 96087,
-        "total-dose": 153546
+        "total_doses": 153546
       }
     },
     {
@@ -2262,7 +2262,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 650,
         "Sinovac": 50842,
-        "total-dose": 85268,
+        "total_doses": 85268,
         ">80": 700,
         "61-80": 16037,
         "41-60": 36100,
@@ -2274,7 +2274,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 328,
         "Sinovac": 22056,
-        "total-dose": 26234,
+        "total_doses": 26234,
         ">80": 15,
         "61-80": 258,
         "41-60": 12325,
@@ -2286,7 +2286,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 2096,
+        "total_doses": 2096,
         ">80": 0,
         "61-80": 6,
         "41-60": 1050,
@@ -2298,7 +2298,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 978,
         "Sinovac": 72898,
-        "total-dose": 113598
+        "total_doses": 113598
       }
     },
     {
@@ -2308,7 +2308,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 24776,
         "Sinovac": 113258,
-        "total-dose": 265549,
+        "total_doses": 265549,
         ">80": 7831,
         "61-80": 79472,
         "41-60": 93917,
@@ -2320,7 +2320,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 5838,
         "Sinovac": 47582,
-        "total-dose": 70952,
+        "total_doses": 70952,
         ">80": 82,
         "61-80": 3031,
         "41-60": 34309,
@@ -2332,7 +2332,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 1,
-        "total-dose": 4447,
+        "total_doses": 4447,
         ">80": 0,
         "61-80": 52,
         "41-60": 2429,
@@ -2344,7 +2344,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 30614,
         "Sinovac": 160841,
-        "total-dose": 340948
+        "total_doses": 340948
       }
     },
     {
@@ -2354,7 +2354,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 718,
         "Sinovac": 22667,
-        "total-dose": 36119,
+        "total_doses": 36119,
         ">80": 640,
         "61-80": 9258,
         "41-60": 14889,
@@ -2366,7 +2366,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 276,
         "Sinovac": 13072,
-        "total-dose": 14832,
+        "total_doses": 14832,
         ">80": 5,
         "61-80": 202,
         "41-60": 7981,
@@ -2378,7 +2378,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 102,
+        "total_doses": 102,
         ">80": 0,
         "61-80": 0,
         "41-60": 72,
@@ -2390,7 +2390,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 994,
         "Sinovac": 35739,
-        "total-dose": 51053
+        "total_doses": 51053
       }
     },
     {
@@ -2400,7 +2400,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 36405,
         "Sinovac": 141867,
-        "total-dose": 612357,
+        "total_doses": 612357,
         ">80": 5000,
         "61-80": 90000,
         "41-60": 233000,
@@ -2412,7 +2412,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 8072,
         "Sinovac": 91744,
-        "total-dose": 110081,
+        "total_doses": 110081,
         ">80": 229,
         "61-80": 4170,
         "41-60": 47891,
@@ -2424,7 +2424,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 31,
         "Sinovac": 2,
-        "total-dose": 2449,
+        "total_doses": 2449,
         ">80": 0,
         "61-80": 19,
         "41-60": 1003,
@@ -2436,7 +2436,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 44508,
         "Sinovac": 233613,
-        "total-dose": 724887
+        "total_doses": 724887
       }
     },
     {
@@ -2446,7 +2446,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2687,
         "Sinovac": 16746,
-        "total-dose": 31167,
+        "total_doses": 31167,
         ">80": 995,
         "61-80": 11913,
         "41-60": 11142,
@@ -2458,7 +2458,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 235,
         "Sinovac": 9010,
-        "total-dose": 9658,
+        "total_doses": 9658,
         ">80": 48,
         "61-80": 669,
         "41-60": 5601,
@@ -2470,7 +2470,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2,
         "Sinovac": 0,
-        "total-dose": 674,
+        "total_doses": 674,
         ">80": 3,
         "61-80": 1,
         "41-60": 456,
@@ -2482,7 +2482,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2924,
         "Sinovac": 25756,
-        "total-dose": 41499
+        "total_doses": 41499
       }
     },
     {
@@ -2492,7 +2492,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4894,
         "Sinovac": 127074,
-        "total-dose": 274653,
+        "total_doses": 274653,
         ">80": 2555,
         "61-80": 38409,
         "41-60": 112903,
@@ -2504,7 +2504,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 578,
         "Sinovac": 106472,
-        "total-dose": 125143,
+        "total_doses": 125143,
         ">80": 655,
         "61-80": 14881,
         "41-60": 54897,
@@ -2516,7 +2516,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 9,
         "Sinovac": 0,
-        "total-dose": 1988,
+        "total_doses": 1988,
         ">80": 1,
         "61-80": 15,
         "41-60": 986,
@@ -2528,7 +2528,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 5481,
         "Sinovac": 233546,
-        "total-dose": 401784
+        "total_doses": 401784
       }
     },
     {
@@ -2538,7 +2538,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 24704,
         "Sinovac": 52124,
-        "total-dose": 101505,
+        "total_doses": 101505,
         ">80": 1555,
         "61-80": 23637,
         "41-60": 37488,
@@ -2550,7 +2550,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4375,
         "Sinovac": 24898,
-        "total-dose": 32487,
+        "total_doses": 32487,
         ">80": 342,
         "61-80": 4985,
         "41-60": 13521,
@@ -2562,7 +2562,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1,
         "Sinovac": 1,
-        "total-dose": 1124,
+        "total_doses": 1124,
         ">80": 0,
         "61-80": 8,
         "41-60": 536,
@@ -2574,7 +2574,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 29080,
         "Sinovac": 77023,
-        "total-dose": 135116
+        "total_doses": 135116
       }
     },
     {
@@ -2584,7 +2584,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 213,
         "Sinovac": 40017,
-        "total-dose": 86162,
+        "total_doses": 86162,
         ">80": 885,
         "61-80": 17719,
         "41-60": 36426,
@@ -2596,7 +2596,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 185,
         "Sinovac": 17826,
-        "total-dose": 21904,
+        "total_doses": 21904,
         ">80": 17,
         "61-80": 451,
         "41-60": 9804,
@@ -2608,7 +2608,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 540,
+        "total_doses": 540,
         ">80": 0,
         "61-80": 7,
         "41-60": 262,
@@ -2620,7 +2620,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 398,
         "Sinovac": 57843,
-        "total-dose": 108606
+        "total_doses": 108606
       }
     },
     {
@@ -2630,7 +2630,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3153,
         "Sinovac": 18324,
-        "total-dose": 34672,
+        "total_doses": 34672,
         ">80": 1066,
         "61-80": 13993,
         "41-60": 12013,
@@ -2642,7 +2642,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 578,
         "Sinovac": 7213,
-        "total-dose": 10172,
+        "total_doses": 10172,
         ">80": 49,
         "61-80": 793,
         "41-60": 5838,
@@ -2654,7 +2654,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 464,
+        "total_doses": 464,
         ">80": 0,
         "61-80": 4,
         "41-60": 330,
@@ -2666,7 +2666,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3731,
         "Sinovac": 25537,
-        "total-dose": 45308
+        "total_doses": 45308
       }
     },
     {
@@ -2676,7 +2676,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3769,
         "Sinovac": 40210,
-        "total-dose": 74400,
+        "total_doses": 74400,
         ">80": 1660,
         "61-80": 22830,
         "41-60": 28381,
@@ -2688,7 +2688,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 265,
         "Sinovac": 18634,
-        "total-dose": 24795,
+        "total_doses": 24795,
         ">80": 90,
         "61-80": 1546,
         "41-60": 13039,
@@ -2700,7 +2700,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 1814,
+        "total_doses": 1814,
         ">80": 0,
         "61-80": 9,
         "41-60": 964,
@@ -2712,7 +2712,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4034,
         "Sinovac": 58844,
-        "total-dose": 101009
+        "total_doses": 101009
       }
     },
     {
@@ -2722,7 +2722,7 @@
         "Johnson & Johnson": 480,
         "Sinopharm": 4582,
         "Sinovac": 133070,
-        "total-dose": 234557,
+        "total_doses": 234557,
         ">80": 4763,
         "61-80": 47372,
         "41-60": 88678,
@@ -2734,7 +2734,7 @@
         "Johnson & Johnson": 3,
         "Sinopharm": 830,
         "Sinovac": 79958,
-        "total-dose": 94045,
+        "total_doses": 94045,
         ">80": 456,
         "61-80": 3370,
         "41-60": 40864,
@@ -2746,7 +2746,7 @@
         "Johnson & Johnson": 1,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 2456,
+        "total_doses": 2456,
         ">80": 0,
         "61-80": 39,
         "41-60": 1268,
@@ -2758,7 +2758,7 @@
         "Johnson & Johnson": 484,
         "Sinopharm": 5412,
         "Sinovac": 213028,
-        "total-dose": 331058
+        "total_doses": 331058
       }
     },
     {
@@ -2768,7 +2768,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1655,
         "Sinovac": 59760,
-        "total-dose": 104477,
+        "total_doses": 104477,
         ">80": 1635,
         "61-80": 25473,
         "41-60": 46343,
@@ -2780,7 +2780,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 297,
         "Sinovac": 22547,
-        "total-dose": 26984,
+        "total_doses": 26984,
         ">80": 42,
         "61-80": 1254,
         "41-60": 14422,
@@ -2792,7 +2792,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 1837,
+        "total_doses": 1837,
         ">80": 0,
         "61-80": 6,
         "41-60": 1017,
@@ -2804,7 +2804,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1952,
         "Sinovac": 82307,
-        "total-dose": 133298
+        "total_doses": 133298
       }
     },
     {
@@ -2814,7 +2814,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 28643,
-        "total-dose": 48376,
+        "total_doses": 48376,
         ">80": 1104,
         "61-80": 19135,
         "41-60": 18325,
@@ -2826,7 +2826,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 14536,
-        "total-dose": 16077,
+        "total_doses": 16077,
         ">80": 133,
         "61-80": 2625,
         "41-60": 7943,
@@ -2838,7 +2838,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 634,
+        "total_doses": 634,
         ">80": 0,
         "61-80": 2,
         "41-60": 358,
@@ -2850,7 +2850,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 43179,
-        "total-dose": 65087
+        "total_doses": 65087
       }
     },
     {
@@ -2860,7 +2860,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 331,
         "Sinovac": 28929,
-        "total-dose": 83618,
+        "total_doses": 83618,
         ">80": 819,
         "61-80": 18176,
         "41-60": 37004,
@@ -2872,7 +2872,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 26,
         "Sinovac": 17187,
-        "total-dose": 19469,
+        "total_doses": 19469,
         ">80": 1,
         "61-80": 198,
         "41-60": 9634,
@@ -2884,7 +2884,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 508,
+        "total_doses": 508,
         ">80": 0,
         "61-80": 14,
         "41-60": 292,
@@ -2896,7 +2896,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 357,
         "Sinovac": 46116,
-        "total-dose": 103595
+        "total_doses": 103595
       }
     },
     {
@@ -2906,7 +2906,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 19759,
-        "total-dose": 37509,
+        "total_doses": 37509,
         ">80": 131,
         "61-80": 5307,
         "41-60": 18179,
@@ -2918,7 +2918,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 7873,
-        "total-dose": 8477,
+        "total_doses": 8477,
         ">80": 1,
         "61-80": 122,
         "41-60": 4697,
@@ -2930,7 +2930,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 636,
+        "total_doses": 636,
         ">80": 0,
         "61-80": 3,
         "41-60": 337,
@@ -2942,7 +2942,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 27632,
-        "total-dose": 46622
+        "total_doses": 46622
       }
     },
     {
@@ -2952,7 +2952,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 18932,
-        "total-dose": 43595,
+        "total_doses": 43595,
         ">80": 439,
         "61-80": 9130,
         "41-60": 19589,
@@ -2964,7 +2964,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 8246,
-        "total-dose": 9539,
+        "total_doses": 9539,
         ">80": 3,
         "61-80": 214,
         "41-60": 5150,
@@ -2976,7 +2976,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 614,
+        "total_doses": 614,
         ">80": 0,
         "61-80": 1,
         "41-60": 369,
@@ -2988,7 +2988,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 27178,
-        "total-dose": 53748
+        "total_doses": 53748
       }
     },
     {
@@ -2998,7 +2998,7 @@
         "Johnson & Johnson": 188,
         "Sinopharm": 3427,
         "Sinovac": 82273,
-        "total-dose": 134904,
+        "total_doses": 134904,
         ">80": 1263,
         "61-80": 27695,
         "41-60": 58640,
@@ -3010,7 +3010,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1574,
         "Sinovac": 34523,
-        "total-dose": 41697,
+        "total_doses": 41697,
         ">80": 29,
         "61-80": 2226,
         "41-60": 19827,
@@ -3022,7 +3022,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 1,
-        "total-dose": 2275,
+        "total_doses": 2275,
         ">80": 0,
         "61-80": 12,
         "41-60": 959,
@@ -3034,7 +3034,7 @@
         "Johnson & Johnson": 188,
         "Sinopharm": 5001,
         "Sinovac": 116797,
-        "total-dose": 178876
+        "total_doses": 178876
       }
     },
     {
@@ -3044,7 +3044,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 398,
         "Sinovac": 21941,
-        "total-dose": 39015,
+        "total_doses": 39015,
         ">80": 726,
         "61-80": 12533,
         "41-60": 14872,
@@ -3056,7 +3056,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 165,
         "Sinovac": 10446,
-        "total-dose": 13805,
+        "total_doses": 13805,
         ">80": 9,
         "61-80": 306,
         "41-60": 6916,
@@ -3068,7 +3068,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 480,
+        "total_doses": 480,
         ">80": 0,
         "61-80": 0,
         "41-60": 346,
@@ -3080,7 +3080,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 563,
         "Sinovac": 32387,
-        "total-dose": 53300
+        "total_doses": 53300
       }
     },
     {
@@ -3090,7 +3090,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 97,
         "Sinovac": 21744,
-        "total-dose": 37022,
+        "total_doses": 37022,
         ">80": 1019,
         "61-80": 13313,
         "41-60": 14593,
@@ -3102,7 +3102,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 9258,
-        "total-dose": 11197,
+        "total_doses": 11197,
         ">80": 15,
         "61-80": 586,
         "41-60": 6850,
@@ -3114,7 +3114,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 541,
+        "total_doses": 541,
         ">80": 1,
         "61-80": 12,
         "41-60": 345,
@@ -3126,7 +3126,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 97,
         "Sinovac": 31002,
-        "total-dose": 48760
+        "total_doses": 48760
       }
     },
     {
@@ -3136,7 +3136,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4453,
         "Sinovac": 86366,
-        "total-dose": 150623,
+        "total_doses": 150623,
         ">80": 1750,
         "61-80": 36495,
         "41-60": 61637,
@@ -3148,7 +3148,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1130,
         "Sinovac": 34631,
-        "total-dose": 40707,
+        "total_doses": 40707,
         ">80": 73,
         "61-80": 2357,
         "41-60": 18580,
@@ -3160,7 +3160,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 1,
-        "total-dose": 3642,
+        "total_doses": 3642,
         ">80": 1,
         "61-80": 12,
         "41-60": 1918,
@@ -3172,7 +3172,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 5583,
         "Sinovac": 120998,
-        "total-dose": 194972
+        "total_doses": 194972
       }
     },
     {
@@ -3182,7 +3182,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 172,
         "Sinovac": 17797,
-        "total-dose": 32064,
+        "total_doses": 32064,
         ">80": 930,
         "61-80": 11942,
         "41-60": 12456,
@@ -3194,7 +3194,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 10,
         "Sinovac": 9498,
-        "total-dose": 11227,
+        "total_doses": 11227,
         ">80": 79,
         "61-80": 1913,
         "41-60": 5900,
@@ -3206,7 +3206,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 240,
+        "total_doses": 240,
         ">80": 0,
         "61-80": 1,
         "41-60": 169,
@@ -3218,7 +3218,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 182,
         "Sinovac": 27295,
-        "total-dose": 43531
+        "total_doses": 43531
       }
     },
     {
@@ -3228,7 +3228,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 3626,
         "Sinovac": 66199,
-        "total-dose": 153117,
+        "total_doses": 153117,
         ">80": 2852,
         "61-80": 55080,
         "41-60": 52900,
@@ -3240,7 +3240,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1295,
         "Sinovac": 31677,
-        "total-dose": 41053,
+        "total_doses": 41053,
         ">80": 31,
         "61-80": 1024,
         "41-60": 19601,
@@ -3252,7 +3252,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 1,
-        "total-dose": 1477,
+        "total_doses": 1477,
         ">80": 0,
         "61-80": 3,
         "41-60": 812,
@@ -3264,7 +3264,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4921,
         "Sinovac": 97877,
-        "total-dose": 195647
+        "total_doses": 195647
       }
     },
     {
@@ -3274,7 +3274,7 @@
         "Johnson & Johnson": 527,
         "Sinopharm": 14559,
         "Sinovac": 159868,
-        "total-dose": 277093,
+        "total_doses": 277093,
         ">80": 5760,
         "61-80": 93776,
         "41-60": 94526,
@@ -3286,7 +3286,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4982,
         "Sinovac": 83835,
-        "total-dose": 97349,
+        "total_doses": 97349,
         ">80": 280,
         "61-80": 4730,
         "41-60": 48356,
@@ -3298,7 +3298,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 2,
         "Sinovac": 0,
-        "total-dose": 4705,
+        "total_doses": 4705,
         ">80": 6,
         "61-80": 62,
         "41-60": 2739,
@@ -3310,7 +3310,7 @@
         "Johnson & Johnson": 527,
         "Sinopharm": 19543,
         "Sinovac": 243703,
-        "total-dose": 379147
+        "total_doses": 379147
       }
     },
     {
@@ -3320,7 +3320,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4017,
         "Sinovac": 52339,
-        "total-dose": 108959,
+        "total_doses": 108959,
         ">80": 2038,
         "61-80": 29095,
         "41-60": 41976,
@@ -3332,7 +3332,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 301,
         "Sinovac": 25679,
-        "total-dose": 31070,
+        "total_doses": 31070,
         ">80": 69,
         "61-80": 1366,
         "41-60": 15825,
@@ -3344,7 +3344,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 961,
+        "total_doses": 961,
         ">80": 0,
         "61-80": 9,
         "41-60": 527,
@@ -3356,7 +3356,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 4318,
         "Sinovac": 78018,
-        "total-dose": 140990
+        "total_doses": 140990
       }
     },
     {
@@ -3366,7 +3366,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 530,
         "Sinovac": 58997,
-        "total-dose": 96961,
+        "total_doses": 96961,
         ">80": 1453,
         "61-80": 30485,
         "41-60": 40435,
@@ -3378,7 +3378,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 19995,
-        "total-dose": 28697,
+        "total_doses": 28697,
         ">80": 4,
         "61-80": 275,
         "41-60": 15950,
@@ -3390,7 +3390,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 1281,
+        "total_doses": 1281,
         ">80": 0,
         "61-80": 3,
         "41-60": 741,
@@ -3402,7 +3402,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 530,
         "Sinovac": 78992,
-        "total-dose": 126939
+        "total_doses": 126939
       }
     },
     {
@@ -3412,7 +3412,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 912,
         "Sinovac": 35865,
-        "total-dose": 58473,
+        "total_doses": 58473,
         ">80": 509,
         "61-80": 12748,
         "41-60": 26295,
@@ -3424,7 +3424,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 233,
         "Sinovac": 10959,
-        "total-dose": 16558,
+        "total_doses": 16558,
         ">80": 6,
         "61-80": 451,
         "41-60": 8930,
@@ -3436,7 +3436,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 1,
-        "total-dose": 1215,
+        "total_doses": 1215,
         ">80": 0,
         "61-80": 3,
         "41-60": 655,
@@ -3448,7 +3448,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1145,
         "Sinovac": 46825,
-        "total-dose": 76246
+        "total_doses": 76246
       }
     },
     {
@@ -3458,7 +3458,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1175,
         "Sinovac": 21150,
-        "total-dose": 37543,
+        "total_doses": 37543,
         ">80": 703,
         "61-80": 14921,
         "41-60": 14303,
@@ -3470,7 +3470,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 215,
         "Sinovac": 7814,
-        "total-dose": 9143,
+        "total_doses": 9143,
         ">80": 1,
         "61-80": 104,
         "41-60": 5596,
@@ -3482,7 +3482,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 608,
+        "total_doses": 608,
         ">80": 0,
         "61-80": 0,
         "41-60": 399,
@@ -3494,7 +3494,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 1390,
         "Sinovac": 28964,
-        "total-dose": 47294
+        "total_doses": 47294
       }
     },
     {
@@ -3504,7 +3504,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 13418,
-        "total-dose": 21374,
+        "total_doses": 21374,
         ">80": 246,
         "61-80": 4531,
         "41-60": 8101,
@@ -3516,7 +3516,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 6571,
-        "total-dose": 8099,
+        "total_doses": 8099,
         ">80": 1,
         "61-80": 24,
         "41-60": 3474,
@@ -3528,7 +3528,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 311,
+        "total_doses": 311,
         ">80": 0,
         "61-80": 0,
         "41-60": 155,
@@ -3540,7 +3540,7 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 19989,
-        "total-dose": 29784
+        "total_doses": 29784
       }
     }
   ]
