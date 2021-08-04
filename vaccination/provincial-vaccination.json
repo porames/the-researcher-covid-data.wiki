@@ -1,5 +1,5 @@
 {
-  "update_date": "2021-08-03T18:28",
+  "update_date": "2021-08-03T23:14",
   "data": [
     {
       "province": "กระบี่",
@@ -50,23 +50,23 @@
     {
       "province": "กรุงเทพมหานคร",
       "1st_dose": {
-        "AstraZeneca": 3696237,
+        "AstraZeneca": 3698746,
         "Johnson & Johnson": 1733,
-        "Sinopharm": 415769,
-        "Sinovac": 1053006,
-        "total-dose": 5166833,
+        "Sinopharm": 423763,
+        "Sinovac": 1055320,
+        "total-dose": 5179650,
         ">80": 105000,
-        "61-80": 974000,
-        "41-60": 1806000,
-        "21-40": 2133000,
-        "18-20": 143000
+        "61-80": 975000,
+        "41-60": 1810000,
+        "21-40": 2139000,
+        "18-20": 144000
       },
       "2nd_dose": {
-        "AstraZeneca": 69217,
+        "AstraZeneca": 69214,
         "Johnson & Johnson": 6,
-        "Sinopharm": 141572,
-        "Sinovac": 909636,
-        "total-dose": 1120431,
+        "Sinopharm": 141939,
+        "Sinovac": 909646,
+        "total-dose": 1120805,
         ">80": 5000,
         "61-80": 61000,
         "41-60": 466000,
@@ -74,69 +74,69 @@
         "18-20": 28000
       },
       "3rd_dose": {
-        "AstraZeneca": 20666,
+        "AstraZeneca": 20655,
         "Johnson & Johnson": 2,
         "Sinopharm": 253,
         "Sinovac": 2,
-        "total-dose": 20923,
+        "total-dose": 20912,
         ">80": 5,
-        "61-80": 223,
-        "41-60": 9829,
-        "21-40": 10466,
+        "61-80": 222,
+        "41-60": 9821,
+        "21-40": 10464,
         "18-20": 395
       },
       "all_dose": {
-        "AstraZeneca": 3786120,
+        "AstraZeneca": 3788615,
         "Johnson & Johnson": 1741,
-        "Sinopharm": 557594,
-        "Sinovac": 1962644,
-        "total-dose": 6308187
+        "Sinopharm": 565955,
+        "Sinovac": 1964968,
+        "total-dose": 6321367
       }
     },
     {
       "province": "กาญจนบุรี",
       "1st_dose": {
-        "AstraZeneca": 25444,
+        "AstraZeneca": 25470,
         "Johnson & Johnson": 0,
-        "Sinopharm": 1913,
-        "Sinovac": 34071,
-        "total-dose": 61428,
+        "Sinopharm": 1914,
+        "Sinovac": 34077,
+        "total-dose": 61461,
         ">80": 920,
-        "61-80": 14846,
-        "41-60": 22983,
-        "21-40": 21187,
-        "18-20": 1471
+        "61-80": 14855,
+        "41-60": 22994,
+        "21-40": 21197,
+        "18-20": 1474
       },
       "2nd_dose": {
-        "AstraZeneca": 2655,
+        "AstraZeneca": 2657,
         "Johnson & Johnson": 0,
         "Sinopharm": 108,
         "Sinovac": 16523,
-        "total-dose": 19286,
+        "total-dose": 19288,
         ">80": 47,
         "61-80": 947,
         "41-60": 8813,
         "21-40": 8907,
-        "18-20": 566
+        "18-20": 568
       },
       "3rd_dose": {
-        "AstraZeneca": 1168,
+        "AstraZeneca": 1176,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 1168,
+        "total-dose": 1176,
         ">80": 0,
         "61-80": 9,
-        "41-60": 663,
-        "21-40": 491,
+        "41-60": 668,
+        "21-40": 494,
         "18-20": 5
       },
       "all_dose": {
-        "AstraZeneca": 29267,
+        "AstraZeneca": 29303,
         "Johnson & Johnson": 0,
-        "Sinopharm": 2021,
-        "Sinovac": 50594,
-        "total-dose": 81882
+        "Sinopharm": 2022,
+        "Sinovac": 50600,
+        "total-dose": 81925
       }
     },
     {
@@ -145,11 +145,11 @@
         "AstraZeneca": 27371,
         "Johnson & Johnson": 0,
         "Sinopharm": 1112,
-        "Sinovac": 30102,
-        "total-dose": 58585,
+        "Sinovac": 30106,
+        "total-dose": 58589,
         ">80": 694,
-        "61-80": 18018,
-        "41-60": 25579,
+        "61-80": 18021,
+        "41-60": 25580,
         "21-40": 13807,
         "18-20": 466
       },
@@ -181,8 +181,8 @@
         "AstraZeneca": 28825,
         "Johnson & Johnson": 0,
         "Sinopharm": 1283,
-        "Sinovac": 45381,
-        "total-dose": 75489
+        "Sinovac": 45385,
+        "total-dose": 75493
       }
     },
     {
@@ -191,23 +191,23 @@
         "AstraZeneca": 22474,
         "Johnson & Johnson": 0,
         "Sinopharm": 1,
-        "Sinovac": 26277,
-        "total-dose": 48752,
+        "Sinovac": 26281,
+        "total-dose": 48756,
         ">80": 737,
-        "61-80": 13265,
-        "41-60": 20855,
+        "61-80": 13268,
+        "41-60": 20856,
         "21-40": 13328,
         "18-20": 547
       },
       "2nd_dose": {
-        "AstraZeneca": 1902,
+        "AstraZeneca": 1903,
         "Johnson & Johnson": 0,
         "Sinopharm": 1,
         "Sinovac": 11648,
-        "total-dose": 13551,
+        "total-dose": 13552,
         ">80": 14,
         "61-80": 560,
-        "41-60": 7198,
+        "41-60": 7199,
         "21-40": 5574,
         "18-20": 200
       },
@@ -224,11 +224,11 @@
         "18-20": 3
       },
       "all_dose": {
-        "AstraZeneca": 25003,
+        "AstraZeneca": 25004,
         "Johnson & Johnson": 0,
         "Sinopharm": 2,
-        "Sinovac": 37925,
-        "total-dose": 62930
+        "Sinovac": 37929,
+        "total-dose": 62935
       }
     },
     {
@@ -248,13 +248,13 @@
       "2nd_dose": {
         "AstraZeneca": 2508,
         "Johnson & Johnson": 0,
-        "Sinopharm": 1104,
+        "Sinopharm": 1114,
         "Sinovac": 39939,
-        "total-dose": 43551,
+        "total-dose": 43561,
         ">80": 111,
         "61-80": 2113,
-        "41-60": 18713,
-        "21-40": 21152,
+        "41-60": 18714,
+        "21-40": 21161,
         "18-20": 1399
       },
       "3rd_dose": {
@@ -272,9 +272,9 @@
       "all_dose": {
         "AstraZeneca": 64106,
         "Johnson & Johnson": 213,
-        "Sinopharm": 10624,
+        "Sinopharm": 10634,
         "Sinovac": 115692,
-        "total-dose": 190635
+        "total-dose": 190645
       }
     },
     {
@@ -326,74 +326,74 @@
     {
       "province": "ฉะเชิงเทรา",
       "1st_dose": {
-        "AstraZeneca": 165033,
+        "AstraZeneca": 165036,
         "Johnson & Johnson": 0,
         "Sinopharm": 10443,
-        "Sinovac": 52273,
-        "total-dose": 227749,
+        "Sinovac": 52278,
+        "total-dose": 227757,
         ">80": 3686,
-        "61-80": 44906,
-        "41-60": 84825,
-        "21-40": 89871,
+        "61-80": 44907,
+        "41-60": 84828,
+        "21-40": 89875,
         "18-20": 4382
       },
       "2nd_dose": {
         "AstraZeneca": 4418,
         "Johnson & Johnson": 0,
-        "Sinopharm": 729,
+        "Sinopharm": 730,
         "Sinovac": 23913,
-        "total-dose": 29060,
+        "total-dose": 29061,
         ">80": 23,
         "61-80": 1007,
-        "41-60": 14388,
+        "41-60": 14389,
         "21-40": 12969,
         "18-20": 663
       },
       "3rd_dose": {
-        "AstraZeneca": 878,
+        "AstraZeneca": 879,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 878,
+        "total-dose": 879,
         ">80": 0,
         "61-80": 11,
         "41-60": 488,
-        "21-40": 366,
+        "21-40": 367,
         "18-20": 13
       },
       "all_dose": {
-        "AstraZeneca": 170329,
+        "AstraZeneca": 170333,
         "Johnson & Johnson": 0,
-        "Sinopharm": 11172,
-        "Sinovac": 76186,
-        "total-dose": 257687
+        "Sinopharm": 11173,
+        "Sinovac": 76191,
+        "total-dose": 257697
       }
     },
     {
       "province": "ชลบุรี",
       "1st_dose": {
-        "AstraZeneca": 213282,
+        "AstraZeneca": 213283,
         "Johnson & Johnson": 1062,
-        "Sinopharm": 72160,
-        "Sinovac": 179555,
-        "total-dose": 466059,
-        ">80": 5812,
-        "61-80": 82614,
-        "41-60": 166613,
-        "21-40": 198706,
-        "18-20": 11940
+        "Sinopharm": 72497,
+        "Sinovac": 180348,
+        "total-dose": 467190,
+        ">80": 5848,
+        "61-80": 82909,
+        "41-60": 167024,
+        "21-40": 199072,
+        "18-20": 11962
       },
       "2nd_dose": {
-        "AstraZeneca": 21679,
+        "AstraZeneca": 21848,
         "Johnson & Johnson": 0,
         "Sinopharm": 12177,
-        "Sinovac": 111146,
-        "total-dose": 145002,
-        ">80": 716,
-        "61-80": 11373,
-        "41-60": 59852,
-        "21-40": 69319,
-        "18-20": 3632
+        "Sinovac": 111150,
+        "total-dose": 145175,
+        ">80": 721,
+        "61-80": 11428,
+        "41-60": 59907,
+        "21-40": 69373,
+        "18-20": 3636
       },
       "3rd_dose": {
         "AstraZeneca": 12800,
@@ -408,11 +408,11 @@
         "18-20": 108
       },
       "all_dose": {
-        "AstraZeneca": 247761,
+        "AstraZeneca": 247931,
         "Johnson & Johnson": 1062,
-        "Sinopharm": 84343,
-        "Sinovac": 290701,
-        "total-dose": 623867
+        "Sinopharm": 84680,
+        "Sinovac": 291498,
+        "total-dose": 625171
       }
     },
     {
@@ -522,15 +522,15 @@
         "18-20": 1067
       },
       "2nd_dose": {
-        "AstraZeneca": 4215,
+        "AstraZeneca": 4216,
         "Johnson & Johnson": 0,
         "Sinopharm": 349,
         "Sinovac": 11968,
-        "total-dose": 16532,
+        "total-dose": 16533,
         ">80": 50,
         "61-80": 1128,
         "41-60": 8581,
-        "21-40": 6491,
+        "21-40": 6492,
         "18-20": 270
       },
       "3rd_dose": {
@@ -546,11 +546,11 @@
         "18-20": 8
       },
       "all_dose": {
-        "AstraZeneca": 30070,
+        "AstraZeneca": 30071,
         "Johnson & Johnson": 0,
         "Sinopharm": 4546,
         "Sinovac": 45546,
-        "total-dose": 80162
+        "total-dose": 80163
       }
     },
     {
@@ -558,14 +558,14 @@
       "1st_dose": {
         "AstraZeneca": 32703,
         "Johnson & Johnson": 0,
-        "Sinopharm": 22085,
+        "Sinopharm": 22104,
         "Sinovac": 30500,
-        "total-dose": 85288,
+        "total-dose": 85307,
         ">80": 2182,
-        "61-80": 24589,
-        "41-60": 31438,
-        "21-40": 25754,
-        "18-20": 1288
+        "61-80": 24590,
+        "41-60": 31446,
+        "21-40": 25761,
+        "18-20": 1291
       },
       "2nd_dose": {
         "AstraZeneca": 163,
@@ -594,9 +594,9 @@
       "all_dose": {
         "AstraZeneca": 35860,
         "Johnson & Johnson": 0,
-        "Sinopharm": 25446,
+        "Sinopharm": 25465,
         "Sinovac": 48190,
-        "total-dose": 109496
+        "total-dose": 109515
       }
     },
     {
@@ -740,26 +740,26 @@
     {
       "province": "นครปฐม",
       "1st_dose": {
-        "AstraZeneca": 100396,
+        "AstraZeneca": 100644,
         "Johnson & Johnson": 0,
-        "Sinopharm": 23193,
-        "Sinovac": 57736,
-        "total-dose": 181325,
-        ">80": 4019,
-        "61-80": 45612,
-        "41-60": 61104,
-        "21-40": 61605,
-        "18-20": 8852
+        "Sinopharm": 23268,
+        "Sinovac": 57739,
+        "total-dose": 181651,
+        ">80": 4035,
+        "61-80": 45820,
+        "41-60": 61165,
+        "21-40": 61637,
+        "18-20": 8859
       },
       "2nd_dose": {
         "AstraZeneca": 4130,
         "Johnson & Johnson": 0,
-        "Sinopharm": 3915,
+        "Sinopharm": 3918,
         "Sinovac": 28106,
-        "total-dose": 36151,
+        "total-dose": 36154,
         ">80": 228,
         "61-80": 1902,
-        "41-60": 14986,
+        "41-60": 14988,
         "21-40": 17421,
         "18-20": 1590
       },
@@ -776,11 +776,11 @@
         "18-20": 15
       },
       "all_dose": {
-        "AstraZeneca": 105974,
+        "AstraZeneca": 106222,
         "Johnson & Johnson": 0,
-        "Sinopharm": 27112,
-        "Sinovac": 85842,
-        "total-dose": 218928
+        "Sinopharm": 27190,
+        "Sinovac": 85845,
+        "total-dose": 219257
       }
     },
     {
@@ -789,24 +789,24 @@
         "AstraZeneca": 22349,
         "Johnson & Johnson": 0,
         "Sinopharm": 27,
-        "Sinovac": 38626,
-        "total-dose": 61002,
+        "Sinovac": 38637,
+        "total-dose": 61013,
         ">80": 604,
         "61-80": 13477,
-        "41-60": 26327,
-        "21-40": 19089,
-        "18-20": 1480
+        "41-60": 26330,
+        "21-40": 19097,
+        "18-20": 1481
       },
       "2nd_dose": {
-        "AstraZeneca": 4967,
+        "AstraZeneca": 4968,
         "Johnson & Johnson": 0,
         "Sinopharm": 4,
         "Sinovac": 14964,
-        "total-dose": 19935,
+        "total-dose": 19936,
         ">80": 1,
         "61-80": 78,
         "41-60": 10300,
-        "21-40": 8960,
+        "21-40": 8961,
         "18-20": 594
       },
       "3rd_dose": {
@@ -822,11 +822,11 @@
         "18-20": 1
       },
       "all_dose": {
-        "AstraZeneca": 27871,
+        "AstraZeneca": 27872,
         "Johnson & Johnson": 0,
         "Sinopharm": 31,
-        "Sinovac": 53590,
-        "total-dose": 81492
+        "Sinovac": 53601,
+        "total-dose": 81504
       }
     },
     {
@@ -834,14 +834,14 @@
       "1st_dose": {
         "AstraZeneca": 85838,
         "Johnson & Johnson": 0,
-        "Sinopharm": 22807,
-        "Sinovac": 209226,
-        "total-dose": 317871,
-        ">80": 4421,
-        "61-80": 65239,
-        "41-60": 128401,
-        "21-40": 112501,
-        "18-20": 7066
+        "Sinopharm": 22830,
+        "Sinovac": 209519,
+        "total-dose": 318187,
+        ">80": 4422,
+        "61-80": 65251,
+        "41-60": 128497,
+        "21-40": 112695,
+        "18-20": 7079
       },
       "2nd_dose": {
         "AstraZeneca": 1669,
@@ -870,9 +870,9 @@
       "all_dose": {
         "AstraZeneca": 89287,
         "Johnson & Johnson": 0,
-        "Sinopharm": 26203,
-        "Sinovac": 338218,
-        "total-dose": 453708
+        "Sinopharm": 26226,
+        "Sinovac": 338511,
+        "total-dose": 454024
       }
     },
     {
@@ -881,12 +881,12 @@
         "AstraZeneca": 60552,
         "Johnson & Johnson": 0,
         "Sinopharm": 7123,
-        "Sinovac": 89046,
-        "total-dose": 156721,
+        "Sinovac": 89047,
+        "total-dose": 156722,
         ">80": 5704,
         "61-80": 55273,
         "41-60": 56529,
-        "21-40": 37295,
+        "21-40": 37296,
         "18-20": 1873
       },
       "2nd_dose": {
@@ -917,8 +917,8 @@
         "AstraZeneca": 71247,
         "Johnson & Johnson": 0,
         "Sinopharm": 8620,
-        "Sinovac": 124295,
-        "total-dose": 204162
+        "Sinovac": 124296,
+        "total-dose": 204163
       }
     },
     {
@@ -927,24 +927,24 @@
         "AstraZeneca": 31721,
         "Johnson & Johnson": 0,
         "Sinopharm": 3710,
-        "Sinovac": 44207,
-        "total-dose": 79638,
+        "Sinovac": 44208,
+        "total-dose": 79639,
         ">80": 2068,
         "61-80": 26958,
-        "41-60": 28522,
+        "41-60": 28523,
         "21-40": 20801,
         "18-20": 1251
       },
       "2nd_dose": {
         "AstraZeneca": 3315,
         "Johnson & Johnson": 0,
-        "Sinopharm": 1588,
+        "Sinopharm": 1590,
         "Sinovac": 19833,
-        "total-dose": 24736,
+        "total-dose": 24738,
         ">80": 118,
-        "61-80": 2064,
+        "61-80": 2065,
         "41-60": 11725,
-        "21-40": 10533,
+        "21-40": 10534,
         "18-20": 282
       },
       "3rd_dose": {
@@ -962,55 +962,55 @@
       "all_dose": {
         "AstraZeneca": 36914,
         "Johnson & Johnson": 0,
-        "Sinopharm": 5299,
-        "Sinovac": 64040,
-        "total-dose": 106253
+        "Sinopharm": 5301,
+        "Sinovac": 64041,
+        "total-dose": 106256
       }
     },
     {
       "province": "นนทบุรี",
       "1st_dose": {
-        "AstraZeneca": 290871,
+        "AstraZeneca": 290888,
         "Johnson & Johnson": 0,
         "Sinopharm": 17762,
-        "Sinovac": 205041,
-        "total-dose": 513674,
+        "Sinovac": 205104,
+        "total-dose": 513754,
         ">80": 7264,
-        "61-80": 90995,
-        "41-60": 198395,
-        "21-40": 201563,
-        "18-20": 14962
+        "61-80": 91001,
+        "41-60": 198428,
+        "21-40": 201602,
+        "18-20": 14965
       },
       "2nd_dose": {
-        "AstraZeneca": 23139,
+        "AstraZeneca": 23146,
         "Johnson & Johnson": 0,
         "Sinopharm": 4677,
-        "Sinovac": 146082,
-        "total-dose": 173898,
+        "Sinovac": 146083,
+        "total-dose": 173906,
         ">80": 648,
         "61-80": 9753,
-        "41-60": 79822,
-        "21-40": 79997,
+        "41-60": 79825,
+        "21-40": 80002,
         "18-20": 3585
       },
       "3rd_dose": {
-        "AstraZeneca": 2948,
+        "AstraZeneca": 2949,
         "Johnson & Johnson": 0,
         "Sinopharm": 9,
         "Sinovac": 0,
-        "total-dose": 2957,
+        "total-dose": 2958,
         ">80": 1,
         "61-80": 27,
-        "41-60": 1400,
+        "41-60": 1401,
         "21-40": 1486,
         "18-20": 40
       },
       "all_dose": {
-        "AstraZeneca": 316958,
+        "AstraZeneca": 316983,
         "Johnson & Johnson": 0,
         "Sinopharm": 22448,
-        "Sinovac": 351123,
-        "total-dose": 690529
+        "Sinovac": 351187,
+        "total-dose": 690618
       }
     },
     {
@@ -1019,24 +1019,24 @@
         "AstraZeneca": 65264,
         "Johnson & Johnson": 0,
         "Sinopharm": 637,
-        "Sinovac": 56242,
-        "total-dose": 122143,
+        "Sinovac": 56245,
+        "total-dose": 122146,
         ">80": 1522,
         "61-80": 16979,
-        "41-60": 43527,
-        "21-40": 55259,
+        "41-60": 43529,
+        "21-40": 55260,
         "18-20": 4812
       },
       "2nd_dose": {
-        "AstraZeneca": 5934,
+        "AstraZeneca": 5935,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 22168,
-        "total-dose": 28102,
+        "total-dose": 28103,
         ">80": 1,
         "61-80": 132,
         "41-60": 10635,
-        "21-40": 16344,
+        "21-40": 16345,
         "18-20": 987
       },
       "3rd_dose": {
@@ -1052,11 +1052,11 @@
         "18-20": 6
       },
       "all_dose": {
-        "AstraZeneca": 72084,
+        "AstraZeneca": 72085,
         "Johnson & Johnson": 0,
         "Sinopharm": 637,
-        "Sinovac": 78410,
-        "total-dose": 151131
+        "Sinovac": 78413,
+        "total-dose": 151135
       }
     },
     {
@@ -1154,74 +1154,74 @@
     {
       "province": "บุรีรัมย์",
       "1st_dose": {
-        "AstraZeneca": 106590,
+        "AstraZeneca": 106606,
         "Johnson & Johnson": 0,
         "Sinopharm": 504,
-        "Sinovac": 210935,
-        "total-dose": 318029,
-        ">80": 3216,
-        "61-80": 53158,
-        "41-60": 138849,
-        "21-40": 109748,
-        "18-20": 12872
+        "Sinovac": 211020,
+        "total-dose": 318130,
+        ">80": 3217,
+        "61-80": 53224,
+        "41-60": 138877,
+        "21-40": 109752,
+        "18-20": 12874
       },
       "2nd_dose": {
-        "AstraZeneca": 13933,
+        "AstraZeneca": 14257,
         "Johnson & Johnson": 0,
         "Sinopharm": 249,
-        "Sinovac": 110674,
-        "total-dose": 124856,
-        ">80": 332,
-        "61-80": 9901,
-        "41-60": 57968,
-        "21-40": 51497,
-        "18-20": 5105
+        "Sinovac": 110676,
+        "total-dose": 125182,
+        ">80": 333,
+        "61-80": 9943,
+        "41-60": 58099,
+        "21-40": 51630,
+        "18-20": 5123
       },
       "3rd_dose": {
-        "AstraZeneca": 2076,
+        "AstraZeneca": 2107,
         "Johnson & Johnson": 0,
         "Sinopharm": 3,
         "Sinovac": 1,
-        "total-dose": 2080,
+        "total-dose": 2111,
         ">80": 1,
         "61-80": 15,
-        "41-60": 961,
-        "21-40": 1077,
+        "41-60": 973,
+        "21-40": 1096,
         "18-20": 26
       },
       "all_dose": {
-        "AstraZeneca": 122599,
+        "AstraZeneca": 122970,
         "Johnson & Johnson": 0,
         "Sinopharm": 756,
-        "Sinovac": 321610,
-        "total-dose": 444965
+        "Sinovac": 321697,
+        "total-dose": 445423
       }
     },
     {
       "province": "ปทุมธานี",
       "1st_dose": {
-        "AstraZeneca": 221812,
+        "AstraZeneca": 222134,
         "Johnson & Johnson": 0,
-        "Sinopharm": 64755,
-        "Sinovac": 93559,
-        "total-dose": 380126,
-        ">80": 5277,
-        "61-80": 78718,
-        "41-60": 144059,
-        "21-40": 136569,
-        "18-20": 15134
+        "Sinopharm": 64776,
+        "Sinovac": 93625,
+        "total-dose": 380535,
+        ">80": 5289,
+        "61-80": 78841,
+        "41-60": 144198,
+        "21-40": 136695,
+        "18-20": 15142
       },
       "2nd_dose": {
         "AstraZeneca": 7468,
         "Johnson & Johnson": 0,
-        "Sinopharm": 12945,
+        "Sinopharm": 12979,
         "Sinovac": 67903,
-        "total-dose": 88316,
+        "total-dose": 88350,
         ">80": 129,
-        "61-80": 2286,
-        "41-60": 38670,
-        "21-40": 43138,
-        "18-20": 4031
+        "61-80": 2289,
+        "41-60": 38681,
+        "21-40": 43157,
+        "18-20": 4032
       },
       "3rd_dose": {
         "AstraZeneca": 1296,
@@ -1236,11 +1236,11 @@
         "18-20": 22
       },
       "all_dose": {
-        "AstraZeneca": 230576,
+        "AstraZeneca": 230898,
         "Johnson & Johnson": 0,
-        "Sinopharm": 77715,
-        "Sinovac": 161462,
-        "total-dose": 469753
+        "Sinopharm": 77770,
+        "Sinovac": 161528,
+        "total-dose": 470196
       }
     },
     {
@@ -1248,14 +1248,14 @@
       "1st_dose": {
         "AstraZeneca": 32576,
         "Johnson & Johnson": 362,
-        "Sinopharm": 5741,
-        "Sinovac": 62496,
-        "total-dose": 101175,
+        "Sinopharm": 5742,
+        "Sinovac": 62587,
+        "total-dose": 101267,
         ">80": 2047,
-        "61-80": 28181,
-        "41-60": 36704,
-        "21-40": 32162,
-        "18-20": 1984
+        "61-80": 28189,
+        "41-60": 36750,
+        "21-40": 32196,
+        "18-20": 1987
       },
       "2nd_dose": {
         "AstraZeneca": 8175,
@@ -1284,9 +1284,9 @@
       "all_dose": {
         "AstraZeneca": 41195,
         "Johnson & Johnson": 362,
-        "Sinopharm": 8725,
-        "Sinovac": 85671,
-        "total-dose": 135953
+        "Sinopharm": 8726,
+        "Sinovac": 85762,
+        "total-dose": 136045
       }
     },
     {
@@ -1294,26 +1294,26 @@
       "1st_dose": {
         "AstraZeneca": 17734,
         "Johnson & Johnson": 0,
-        "Sinopharm": 12973,
+        "Sinopharm": 13120,
         "Sinovac": 42240,
-        "total-dose": 72947,
-        ">80": 1620,
-        "61-80": 20415,
-        "41-60": 26665,
-        "21-40": 22937,
+        "total-dose": 73094,
+        ">80": 1674,
+        "61-80": 20477,
+        "41-60": 26687,
+        "21-40": 22946,
         "18-20": 1271
       },
       "2nd_dose": {
-        "AstraZeneca": 5465,
+        "AstraZeneca": 5470,
         "Johnson & Johnson": 0,
-        "Sinopharm": 2553,
-        "Sinovac": 17698,
-        "total-dose": 25716,
+        "Sinopharm": 2868,
+        "Sinovac": 17700,
+        "total-dose": 26038,
         ">80": 195,
-        "61-80": 4156,
-        "41-60": 11041,
-        "21-40": 10025,
-        "18-20": 291
+        "61-80": 4157,
+        "41-60": 11125,
+        "21-40": 10260,
+        "18-20": 293
       },
       "3rd_dose": {
         "AstraZeneca": 402,
@@ -1328,25 +1328,25 @@
         "18-20": 4
       },
       "all_dose": {
-        "AstraZeneca": 23601,
+        "AstraZeneca": 23606,
         "Johnson & Johnson": 0,
-        "Sinopharm": 15526,
-        "Sinovac": 59938,
-        "total-dose": 99065
+        "Sinopharm": 15988,
+        "Sinovac": 59940,
+        "total-dose": 99534
       }
     },
     {
       "province": "ปัตตานี",
       "1st_dose": {
-        "AstraZeneca": 63193,
+        "AstraZeneca": 63199,
         "Johnson & Johnson": 0,
         "Sinopharm": 612,
         "Sinovac": 53334,
-        "total-dose": 117139,
-        ">80": 1931,
+        "total-dose": 117145,
+        ">80": 1933,
         "61-80": 17880,
-        "41-60": 40916,
-        "21-40": 51668,
+        "41-60": 40919,
+        "21-40": 51669,
         "18-20": 4655
       },
       "2nd_dose": {
@@ -1374,37 +1374,37 @@
         "18-20": 16
       },
       "all_dose": {
-        "AstraZeneca": 75380,
+        "AstraZeneca": 75386,
         "Johnson & Johnson": 0,
         "Sinopharm": 668,
         "Sinovac": 70948,
-        "total-dose": 146996
+        "total-dose": 147002
       }
     },
     {
       "province": "พระนครศรีอยุธยา",
       "1st_dose": {
-        "AstraZeneca": 57899,
+        "AstraZeneca": 57900,
         "Johnson & Johnson": 0,
-        "Sinopharm": 19109,
-        "Sinovac": 36448,
-        "total-dose": 113456,
+        "Sinopharm": 19129,
+        "Sinovac": 36453,
+        "total-dose": 113482,
         ">80": 2851,
         "61-80": 35607,
-        "41-60": 40560,
-        "21-40": 32969,
+        "41-60": 40561,
+        "21-40": 32994,
         "18-20": 1417
       },
       "2nd_dose": {
         "AstraZeneca": 1848,
         "Johnson & Johnson": 0,
-        "Sinopharm": 3654,
+        "Sinopharm": 3725,
         "Sinovac": 22587,
-        "total-dose": 28089,
+        "total-dose": 28160,
         ">80": 214,
-        "61-80": 3819,
-        "41-60": 13197,
-        "21-40": 10532,
+        "61-80": 3822,
+        "41-60": 13220,
+        "21-40": 10577,
         "18-20": 318
       },
       "3rd_dose": {
@@ -1420,11 +1420,11 @@
         "18-20": 3
       },
       "all_dose": {
-        "AstraZeneca": 61694,
+        "AstraZeneca": 61695,
         "Johnson & Johnson": 0,
-        "Sinopharm": 22766,
-        "Sinovac": 59035,
-        "total-dose": 143495
+        "Sinopharm": 22857,
+        "Sinovac": 59040,
+        "total-dose": 143592
       }
     },
     {
@@ -1525,12 +1525,12 @@
         "AstraZeneca": 17842,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
-        "Sinovac": 35822,
-        "total-dose": 53664,
-        ">80": 2075,
-        "61-80": 22771,
-        "41-60": 19374,
-        "21-40": 8834,
+        "Sinovac": 35957,
+        "total-dose": 53799,
+        ">80": 2082,
+        "61-80": 22858,
+        "41-60": 19406,
+        "21-40": 8843,
         "18-20": 583
       },
       "2nd_dose": {
@@ -1561,8 +1561,8 @@
         "AstraZeneca": 24402,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
-        "Sinovac": 49749,
-        "total-dose": 74151
+        "Sinovac": 49884,
+        "total-dose": 74286
       }
     },
     {
@@ -1617,13 +1617,13 @@
         "AstraZeneca": 28285,
         "Johnson & Johnson": 0,
         "Sinopharm": 4439,
-        "Sinovac": 64784,
-        "total-dose": 97508,
-        ">80": 1999,
-        "61-80": 30696,
-        "41-60": 35547,
-        "21-40": 27513,
-        "18-20": 1716
+        "Sinovac": 64904,
+        "total-dose": 97628,
+        ">80": 2000,
+        "61-80": 30726,
+        "41-60": 35586,
+        "21-40": 27554,
+        "18-20": 1725
       },
       "2nd_dose": {
         "AstraZeneca": 6471,
@@ -1653,8 +1653,8 @@
         "AstraZeneca": 36237,
         "Johnson & Johnson": 0,
         "Sinopharm": 5423,
-        "Sinovac": 88315,
-        "total-dose": 129975
+        "Sinovac": 88435,
+        "total-dose": 130095
       }
     },
     {
@@ -1663,8 +1663,8 @@
         "AstraZeneca": 69603,
         "Johnson & Johnson": 581,
         "Sinopharm": 78,
-        "Sinovac": 343915,
-        "total-dose": 414177,
+        "Sinovac": 343916,
+        "total-dose": 414178,
         ">80": 3000,
         "61-80": 36000,
         "41-60": 146000,
@@ -1699,8 +1699,8 @@
         "AstraZeneca": 73471,
         "Johnson & Johnson": 583,
         "Sinopharm": 112,
-        "Sinovac": 668018,
-        "total-dose": 742184
+        "Sinovac": 668019,
+        "total-dose": 742185
       }
     },
     {
@@ -1798,27 +1798,27 @@
     {
       "province": "ยะลา",
       "1st_dose": {
-        "AstraZeneca": 54608,
+        "AstraZeneca": 54662,
         "Johnson & Johnson": 0,
         "Sinopharm": 3632,
-        "Sinovac": 50552,
-        "total-dose": 108792,
+        "Sinovac": 50557,
+        "total-dose": 108851,
         ">80": 1555,
-        "61-80": 15709,
-        "41-60": 38552,
-        "21-40": 48967,
-        "18-20": 3939
+        "61-80": 15714,
+        "41-60": 38572,
+        "21-40": 48997,
+        "18-20": 3943
       },
       "2nd_dose": {
-        "AstraZeneca": 13270,
+        "AstraZeneca": 13272,
         "Johnson & Johnson": 0,
         "Sinopharm": 2,
         "Sinovac": 14883,
-        "total-dose": 28155,
+        "total-dose": 28157,
         ">80": 112,
         "61-80": 1378,
-        "41-60": 10416,
-        "21-40": 15557,
+        "41-60": 10417,
+        "21-40": 15558,
         "18-20": 686
       },
       "3rd_dose": {
@@ -1834,11 +1834,11 @@
         "18-20": 1
       },
       "all_dose": {
-        "AstraZeneca": 68524,
+        "AstraZeneca": 68580,
         "Johnson & Johnson": 0,
         "Sinopharm": 3634,
-        "Sinovac": 65435,
-        "total-dose": 137593
+        "Sinovac": 65440,
+        "total-dose": 137654
       }
     },
     {
@@ -1847,10 +1847,10 @@
         "AstraZeneca": 18094,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
-        "Sinovac": 24101,
-        "total-dose": 42195,
+        "Sinovac": 24102,
+        "total-dose": 42196,
         ">80": 393,
-        "61-80": 10052,
+        "61-80": 10053,
         "41-60": 19198,
         "21-40": 11892,
         "18-20": 637
@@ -1883,8 +1883,8 @@
         "AstraZeneca": 18706,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
-        "Sinovac": 33647,
-        "total-dose": 52353
+        "Sinovac": 33648,
+        "total-dose": 52354
       }
     },
     {
@@ -1918,45 +1918,45 @@
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 791,
+        "total-dose": 2456,
         ">80": 0,
-        "61-80": 5,
-        "41-60": 490,
-        "21-40": 292,
-        "18-20": 4
+        "61-80": 39,
+        "41-60": 1268,
+        "21-40": 1137,
+        "18-20": 12
       },
       "all_dose": {
         "AstraZeneca": 53156,
         "Johnson & Johnson": 0,
         "Sinopharm": 3312,
         "Sinovac": 60513,
-        "total-dose": 116981
+        "total-dose": 118646
       }
     },
     {
       "province": "ระยอง",
       "1st_dose": {
-        "AstraZeneca": 68149,
+        "AstraZeneca": 68164,
         "Johnson & Johnson": 0,
         "Sinopharm": 40077,
-        "Sinovac": 63772,
-        "total-dose": 171998,
-        ">80": 2496,
-        "61-80": 34377,
-        "41-60": 60254,
-        "21-40": 71917,
-        "18-20": 2882
+        "Sinovac": 64047,
+        "total-dose": 172288,
+        ">80": 2500,
+        "61-80": 34412,
+        "41-60": 60386,
+        "21-40": 72025,
+        "18-20": 2892
       },
       "2nd_dose": {
         "AstraZeneca": 4451,
         "Johnson & Johnson": 0,
-        "Sinopharm": 2338,
+        "Sinopharm": 2357,
         "Sinovac": 38488,
-        "total-dose": 45277,
+        "total-dose": 45296,
         ">80": 25,
         "61-80": 726,
-        "41-60": 20015,
-        "21-40": 23597,
+        "41-60": 20017,
+        "21-40": 23614,
         "18-20": 904
       },
       "3rd_dose": {
@@ -1972,11 +1972,11 @@
         "18-20": 3
       },
       "all_dose": {
-        "AstraZeneca": 73339,
+        "AstraZeneca": 73354,
         "Johnson & Johnson": 0,
-        "Sinopharm": 42417,
-        "Sinovac": 102260,
-        "total-dose": 218016
+        "Sinopharm": 42436,
+        "Sinovac": 102535,
+        "total-dose": 218325
       }
     },
     {
@@ -2030,13 +2030,13 @@
       "1st_dose": {
         "AstraZeneca": 37171,
         "Johnson & Johnson": 0,
-        "Sinopharm": 3230,
+        "Sinopharm": 3244,
         "Sinovac": 53237,
-        "total-dose": 93638,
+        "total-dose": 93652,
         ">80": 909,
         "61-80": 20795,
         "41-60": 41266,
-        "21-40": 28847,
+        "21-40": 28861,
         "18-20": 1803
       },
       "2nd_dose": {
@@ -2066,9 +2066,9 @@
       "all_dose": {
         "AstraZeneca": 40419,
         "Johnson & Johnson": 0,
-        "Sinopharm": 3707,
+        "Sinopharm": 3721,
         "Sinovac": 76936,
-        "total-dose": 121062
+        "total-dose": 121076
       }
     },
     {
@@ -2086,35 +2086,35 @@
         "18-20": 1981
       },
       "2nd_dose": {
-        "AstraZeneca": 738,
+        "AstraZeneca": 782,
         "Johnson & Johnson": 0,
         "Sinopharm": 1596,
         "Sinovac": 18777,
-        "total-dose": 21111,
+        "total-dose": 21155,
         ">80": 157,
         "61-80": 2396,
         "41-60": 9005,
-        "21-40": 9161,
-        "18-20": 378
+        "21-40": 9190,
+        "18-20": 393
       },
       "3rd_dose": {
-        "AstraZeneca": 1275,
+        "AstraZeneca": 1277,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 1275,
+        "total-dose": 1277,
         ">80": 0,
         "61-80": 13,
         "41-60": 753,
-        "21-40": 502,
+        "21-40": 504,
         "18-20": 4
       },
       "all_dose": {
-        "AstraZeneca": 25507,
+        "AstraZeneca": 25553,
         "Johnson & Johnson": 0,
         "Sinopharm": 8605,
         "Sinovac": 52223,
-        "total-dose": 86335
+        "total-dose": 86381
       }
     },
     {
@@ -2168,25 +2168,25 @@
       "1st_dose": {
         "AstraZeneca": 14571,
         "Johnson & Johnson": 0,
-        "Sinopharm": 1867,
+        "Sinopharm": 1866,
         "Sinovac": 22876,
-        "total-dose": 39314,
+        "total-dose": 39313,
         ">80": 782,
         "61-80": 15546,
-        "41-60": 14456,
+        "41-60": 14455,
         "21-40": 8216,
         "18-20": 302
       },
       "2nd_dose": {
         "AstraZeneca": 2021,
         "Johnson & Johnson": 0,
-        "Sinopharm": 855,
+        "Sinopharm": 899,
         "Sinovac": 6788,
-        "total-dose": 9664,
+        "total-dose": 9708,
         ">80": 5,
         "61-80": 217,
-        "41-60": 5349,
-        "21-40": 4000,
+        "41-60": 5364,
+        "21-40": 4029,
         "18-20": 88
       },
       "3rd_dose": {
@@ -2204,36 +2204,36 @@
       "all_dose": {
         "AstraZeneca": 17191,
         "Johnson & Johnson": 0,
-        "Sinopharm": 2722,
+        "Sinopharm": 2765,
         "Sinovac": 29664,
-        "total-dose": 49577
+        "total-dose": 49620
       }
     },
     {
       "province": "ศรีสะเกษ",
       "1st_dose": {
-        "AstraZeneca": 45016,
+        "AstraZeneca": 45035,
         "Johnson & Johnson": 0,
-        "Sinopharm": 4909,
-        "Sinovac": 71945,
-        "total-dose": 121870,
-        ">80": 2143,
-        "61-80": 36011,
-        "41-60": 53144,
-        "21-40": 29269,
-        "18-20": 1252
+        "Sinopharm": 4912,
+        "Sinovac": 72118,
+        "total-dose": 122065,
+        ">80": 2145,
+        "61-80": 36040,
+        "41-60": 53238,
+        "21-40": 29336,
+        "18-20": 1255
       },
       "2nd_dose": {
-        "AstraZeneca": 6621,
+        "AstraZeneca": 6765,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
-        "Sinovac": 23963,
-        "total-dose": 30584,
+        "Sinovac": 23969,
+        "total-dose": 30734,
         ">80": 11,
         "61-80": 514,
-        "41-60": 17535,
-        "21-40": 12166,
-        "18-20": 354
+        "41-60": 17624,
+        "21-40": 12224,
+        "18-20": 356
       },
       "3rd_dose": {
         "AstraZeneca": 746,
@@ -2248,25 +2248,25 @@
         "18-20": 2
       },
       "all_dose": {
-        "AstraZeneca": 52383,
+        "AstraZeneca": 52546,
         "Johnson & Johnson": 0,
-        "Sinopharm": 4910,
-        "Sinovac": 95908,
-        "total-dose": 153201
+        "Sinopharm": 4913,
+        "Sinovac": 96087,
+        "total-dose": 153546
       }
     },
     {
       "province": "สกลนคร",
       "1st_dose": {
-        "AstraZeneca": 33779,
+        "AstraZeneca": 33776,
         "Johnson & Johnson": 0,
         "Sinopharm": 650,
         "Sinovac": 50842,
-        "total-dose": 85271,
-        ">80": 699,
-        "61-80": 16038,
+        "total-dose": 85268,
+        ">80": 700,
+        "61-80": 16037,
         "41-60": 36100,
-        "21-40": 30475,
+        "21-40": 30473,
         "18-20": 1917
       },
       "2nd_dose": {
@@ -2282,69 +2282,69 @@
         "18-20": 387
       },
       "3rd_dose": {
-        "AstraZeneca": 2092,
+        "AstraZeneca": 2096,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 2092,
+        "total-dose": 2096,
         ">80": 0,
-        "61-80": 5,
-        "41-60": 1049,
-        "21-40": 1023,
+        "61-80": 6,
+        "41-60": 1050,
+        "21-40": 1025,
         "18-20": 15
       },
       "all_dose": {
-        "AstraZeneca": 39721,
+        "AstraZeneca": 39722,
         "Johnson & Johnson": 0,
         "Sinopharm": 978,
         "Sinovac": 72898,
-        "total-dose": 113597
+        "total-dose": 113598
       }
     },
     {
       "province": "สงขลา",
       "1st_dose": {
-        "AstraZeneca": 127462,
+        "AstraZeneca": 127515,
         "Johnson & Johnson": 0,
-        "Sinopharm": 24766,
+        "Sinopharm": 24776,
         "Sinovac": 113258,
-        "total-dose": 265486,
-        ">80": 7828,
-        "61-80": 79433,
-        "41-60": 93902,
-        "21-40": 80173,
-        "18-20": 4039
+        "total-dose": 265549,
+        ">80": 7831,
+        "61-80": 79472,
+        "41-60": 93917,
+        "21-40": 80177,
+        "18-20": 4041
       },
       "2nd_dose": {
-        "AstraZeneca": 17515,
+        "AstraZeneca": 17532,
         "Johnson & Johnson": 0,
         "Sinopharm": 5838,
         "Sinovac": 47582,
-        "total-dose": 70935,
+        "total-dose": 70952,
         ">80": 82,
         "61-80": 3031,
-        "41-60": 34303,
-        "21-40": 32389,
-        "18-20": 1102
+        "41-60": 34309,
+        "21-40": 32398,
+        "18-20": 1104
       },
       "3rd_dose": {
-        "AstraZeneca": 4398,
+        "AstraZeneca": 4446,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 1,
-        "total-dose": 4399,
+        "total-dose": 4447,
         ">80": 0,
         "61-80": 52,
-        "41-60": 2404,
-        "21-40": 1937,
+        "41-60": 2429,
+        "21-40": 1960,
         "18-20": 6
       },
       "all_dose": {
-        "AstraZeneca": 149375,
+        "AstraZeneca": 149493,
         "Johnson & Johnson": 0,
-        "Sinopharm": 30604,
+        "Sinopharm": 30614,
         "Sinovac": 160841,
-        "total-dose": 340820
+        "total-dose": 340948
       }
     },
     {
@@ -2398,9 +2398,9 @@
       "1st_dose": {
         "AstraZeneca": 434064,
         "Johnson & Johnson": 0,
-        "Sinopharm": 36389,
+        "Sinopharm": 36405,
         "Sinovac": 141867,
-        "total-dose": 612341,
+        "total-dose": 612357,
         ">80": 5000,
         "61-80": 90000,
         "41-60": 233000,
@@ -2410,13 +2410,13 @@
       "2nd_dose": {
         "AstraZeneca": 10265,
         "Johnson & Johnson": 0,
-        "Sinopharm": 8062,
+        "Sinopharm": 8072,
         "Sinovac": 91744,
-        "total-dose": 110071,
+        "total-dose": 110081,
         ">80": 229,
         "61-80": 4170,
-        "41-60": 47887,
-        "21-40": 55938,
+        "41-60": 47891,
+        "21-40": 55944,
         "18-20": 1765
       },
       "3rd_dose": {
@@ -2434,9 +2434,9 @@
       "all_dose": {
         "AstraZeneca": 446745,
         "Johnson & Johnson": 0,
-        "Sinopharm": 44482,
+        "Sinopharm": 44508,
         "Sinovac": 233613,
-        "total-dose": 724861
+        "total-dose": 724887
       }
     },
     {
@@ -2488,15 +2488,15 @@
     {
       "province": "สมุทรสาคร",
       "1st_dose": {
-        "AstraZeneca": 142669,
+        "AstraZeneca": 142681,
         "Johnson & Johnson": 0,
         "Sinopharm": 4894,
         "Sinovac": 127074,
-        "total-dose": 274641,
+        "total-dose": 274653,
         ">80": 2555,
-        "61-80": 38408,
-        "41-60": 112900,
-        "21-40": 114394,
+        "61-80": 38409,
+        "41-60": 112903,
+        "21-40": 114402,
         "18-20": 6296
       },
       "2nd_dose": {
@@ -2512,23 +2512,23 @@
         "18-20": 2680
       },
       "3rd_dose": {
-        "AstraZeneca": 1978,
+        "AstraZeneca": 1979,
         "Johnson & Johnson": 0,
         "Sinopharm": 9,
         "Sinovac": 0,
-        "total-dose": 1987,
+        "total-dose": 1988,
         ">80": 1,
         "61-80": 15,
-        "41-60": 985,
+        "41-60": 986,
         "21-40": 968,
         "18-20": 16
       },
       "all_dose": {
-        "AstraZeneca": 162740,
+        "AstraZeneca": 162753,
         "Johnson & Johnson": 0,
         "Sinopharm": 5481,
         "Sinovac": 233546,
-        "total-dose": 401771
+        "total-dose": 401784
       }
     },
     {
@@ -2537,12 +2537,12 @@
         "AstraZeneca": 24677,
         "Johnson & Johnson": 0,
         "Sinopharm": 24704,
-        "Sinovac": 52122,
-        "total-dose": 101503,
+        "Sinovac": 52124,
+        "total-dose": 101505,
         ">80": 1555,
-        "61-80": 23636,
+        "61-80": 23637,
         "41-60": 37488,
-        "21-40": 36256,
+        "21-40": 36257,
         "18-20": 2412
       },
       "2nd_dose": {
@@ -2558,23 +2558,23 @@
         "18-20": 883
       },
       "3rd_dose": {
-        "AstraZeneca": 1121,
+        "AstraZeneca": 1122,
         "Johnson & Johnson": 0,
         "Sinopharm": 1,
         "Sinovac": 1,
-        "total-dose": 1123,
+        "total-dose": 1124,
         ">80": 0,
         "61-80": 8,
-        "41-60": 535,
+        "41-60": 536,
         "21-40": 498,
         "18-20": 81
       },
       "all_dose": {
-        "AstraZeneca": 29012,
+        "AstraZeneca": 29013,
         "Johnson & Johnson": 0,
         "Sinopharm": 29080,
-        "Sinovac": 77021,
-        "total-dose": 135113
+        "Sinovac": 77023,
+        "total-dose": 135116
       }
     },
     {
@@ -2686,13 +2686,13 @@
       "2nd_dose": {
         "AstraZeneca": 5896,
         "Johnson & Johnson": 0,
-        "Sinopharm": 263,
+        "Sinopharm": 265,
         "Sinovac": 18634,
-        "total-dose": 24793,
+        "total-dose": 24795,
         ">80": 90,
-        "61-80": 1545,
+        "61-80": 1546,
         "41-60": 13039,
-        "21-40": 9637,
+        "21-40": 9638,
         "18-20": 479
       },
       "3rd_dose": {
@@ -2710,35 +2710,35 @@
       "all_dose": {
         "AstraZeneca": 38131,
         "Johnson & Johnson": 0,
-        "Sinopharm": 4032,
+        "Sinopharm": 4034,
         "Sinovac": 58844,
-        "total-dose": 101007
+        "total-dose": 101009
       }
     },
     {
       "province": "สุราษฎร์ธานี",
       "1st_dose": {
-        "AstraZeneca": 96426,
+        "AstraZeneca": 96425,
         "Johnson & Johnson": 480,
-        "Sinopharm": 4554,
-        "Sinovac": 133014,
-        "total-dose": 234474,
-        ">80": 4760,
-        "61-80": 47367,
-        "41-60": 88671,
-        "21-40": 88073,
-        "18-20": 5469
+        "Sinopharm": 4582,
+        "Sinovac": 133070,
+        "total-dose": 234557,
+        ">80": 4763,
+        "61-80": 47372,
+        "41-60": 88678,
+        "21-40": 88135,
+        "18-20": 5475
       },
       "2nd_dose": {
-        "AstraZeneca": 13251,
+        "AstraZeneca": 13254,
         "Johnson & Johnson": 3,
         "Sinopharm": 830,
         "Sinovac": 79958,
-        "total-dose": 94042,
+        "total-dose": 94045,
         ">80": 456,
         "61-80": 3370,
-        "41-60": 40863,
-        "21-40": 46664,
+        "41-60": 40864,
+        "21-40": 46666,
         "18-20": 2640
       },
       "3rd_dose": {
@@ -2754,11 +2754,11 @@
         "18-20": 12
       },
       "all_dose": {
-        "AstraZeneca": 112132,
+        "AstraZeneca": 112134,
         "Johnson & Johnson": 484,
-        "Sinopharm": 5384,
-        "Sinovac": 212972,
-        "total-dose": 330972
+        "Sinopharm": 5412,
+        "Sinovac": 213028,
+        "total-dose": 331058
       }
     },
     {
@@ -2776,14 +2776,14 @@
         "18-20": 1369
       },
       "2nd_dose": {
-        "AstraZeneca": 4133,
+        "AstraZeneca": 4140,
         "Johnson & Johnson": 0,
         "Sinopharm": 297,
         "Sinovac": 22547,
-        "total-dose": 26977,
+        "total-dose": 26984,
         ">80": 42,
         "61-80": 1254,
-        "41-60": 14415,
+        "41-60": 14422,
         "21-40": 10880,
         "18-20": 384
       },
@@ -2800,11 +2800,11 @@
         "18-20": 9
       },
       "all_dose": {
-        "AstraZeneca": 49032,
+        "AstraZeneca": 49039,
         "Johnson & Johnson": 0,
         "Sinopharm": 1952,
         "Sinovac": 82307,
-        "total-dose": 133291
+        "total-dose": 133298
       }
     },
     {
@@ -2994,93 +2994,93 @@
     {
       "province": "อุดรธานี",
       "1st_dose": {
-        "AstraZeneca": 48906,
+        "AstraZeneca": 49016,
         "Johnson & Johnson": 188,
-        "Sinopharm": 3426,
-        "Sinovac": 82263,
-        "total-dose": 134783,
-        ">80": 1262,
-        "61-80": 27681,
-        "41-60": 58585,
-        "21-40": 44015,
+        "Sinopharm": 3427,
+        "Sinovac": 82273,
+        "total-dose": 134904,
+        ">80": 1263,
+        "61-80": 27695,
+        "41-60": 58640,
+        "21-40": 44066,
         "18-20": 2964
       },
       "2nd_dose": {
-        "AstraZeneca": 5456,
+        "AstraZeneca": 5600,
         "Johnson & Johnson": 0,
         "Sinopharm": 1574,
         "Sinovac": 34523,
-        "total-dose": 41553,
+        "total-dose": 41697,
         ">80": 29,
-        "61-80": 2212,
-        "41-60": 19755,
-        "21-40": 18333,
-        "18-20": 1171
+        "61-80": 2226,
+        "41-60": 19827,
+        "21-40": 18390,
+        "18-20": 1172
       },
       "3rd_dose": {
-        "AstraZeneca": 2273,
+        "AstraZeneca": 2274,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 1,
-        "total-dose": 2274,
+        "total-dose": 2275,
         ">80": 0,
         "61-80": 12,
         "41-60": 959,
-        "21-40": 1280,
+        "21-40": 1281,
         "18-20": 23
       },
       "all_dose": {
-        "AstraZeneca": 56635,
+        "AstraZeneca": 56890,
         "Johnson & Johnson": 188,
-        "Sinopharm": 5000,
-        "Sinovac": 116787,
-        "total-dose": 178610
+        "Sinopharm": 5001,
+        "Sinovac": 116797,
+        "total-dose": 178876
       }
     },
     {
       "province": "อุตรดิตถ์",
       "1st_dose": {
-        "AstraZeneca": 16666,
+        "AstraZeneca": 16676,
         "Johnson & Johnson": 0,
         "Sinopharm": 398,
-        "Sinovac": 21719,
-        "total-dose": 38783,
-        ">80": 718,
-        "61-80": 12417,
-        "41-60": 14798,
-        "21-40": 10141,
+        "Sinovac": 21941,
+        "total-dose": 39015,
+        ">80": 726,
+        "61-80": 12533,
+        "41-60": 14872,
+        "21-40": 10175,
         "18-20": 696
       },
       "2nd_dose": {
-        "AstraZeneca": 3158,
+        "AstraZeneca": 3194,
         "Johnson & Johnson": 0,
         "Sinopharm": 165,
-        "Sinovac": 10427,
-        "total-dose": 13750,
+        "Sinovac": 10446,
+        "total-dose": 13805,
         ">80": 9,
         "61-80": 306,
-        "41-60": 6884,
-        "21-40": 6220,
+        "41-60": 6916,
+        "21-40": 6243,
         "18-20": 326
       },
       "3rd_dose": {
-        "AstraZeneca": 479,
+        "AstraZeneca": 480,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 479,
+        "total-dose": 480,
         ">80": 0,
         "61-80": 0,
-        "41-60": 345,
+        "41-60": 346,
         "21-40": 134,
         "18-20": 0
       },
       "all_dose": {
-        "AstraZeneca": 20303,
+        "AstraZeneca": 20350,
         "Johnson & Johnson": 0,
         "Sinopharm": 563,
-        "Sinovac": 32146,
-        "total-dose": 53012
+        "Sinovac": 32387,
+        "total-dose": 53300
       }
     },
     {
@@ -3132,15 +3132,15 @@
     {
       "province": "อุบลราชธานี",
       "1st_dose": {
-        "AstraZeneca": 59802,
+        "AstraZeneca": 59804,
         "Johnson & Johnson": 0,
         "Sinopharm": 4453,
-        "Sinovac": 86208,
-        "total-dose": 150463,
+        "Sinovac": 86366,
+        "total-dose": 150623,
         ">80": 1750,
-        "61-80": 36488,
-        "41-60": 61538,
-        "21-40": 47610,
+        "61-80": 36495,
+        "41-60": 61637,
+        "21-40": 47664,
         "18-20": 2991
       },
       "2nd_dose": {
@@ -3156,23 +3156,23 @@
         "18-20": 1090
       },
       "3rd_dose": {
-        "AstraZeneca": 3620,
+        "AstraZeneca": 3641,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 1,
-        "total-dose": 3621,
+        "total-dose": 3642,
         ">80": 1,
         "61-80": 12,
-        "41-60": 1915,
-        "21-40": 1677,
+        "41-60": 1918,
+        "21-40": 1695,
         "18-20": 13
       },
       "all_dose": {
-        "AstraZeneca": 68368,
+        "AstraZeneca": 68391,
         "Johnson & Johnson": 0,
         "Sinopharm": 5583,
-        "Sinovac": 120840,
-        "total-dose": 194791
+        "Sinovac": 120998,
+        "total-dose": 194972
       }
     },
     {
@@ -3227,24 +3227,24 @@
         "AstraZeneca": 83292,
         "Johnson & Johnson": 0,
         "Sinopharm": 3626,
-        "Sinovac": 66198,
-        "total-dose": 153116,
+        "Sinovac": 66199,
+        "total-dose": 153117,
         ">80": 2852,
         "61-80": 55080,
         "41-60": 52900,
-        "21-40": 40239,
+        "21-40": 40240,
         "18-20": 1974
       },
       "2nd_dose": {
         "AstraZeneca": 8081,
         "Johnson & Johnson": 0,
         "Sinopharm": 1295,
-        "Sinovac": 31674,
-        "total-dose": 41050,
+        "Sinovac": 31677,
+        "total-dose": 41053,
         ">80": 31,
         "61-80": 1024,
         "41-60": 19601,
-        "21-40": 19815,
+        "21-40": 19818,
         "18-20": 551
       },
       "3rd_dose": {
@@ -3263,22 +3263,22 @@
         "AstraZeneca": 92849,
         "Johnson & Johnson": 0,
         "Sinopharm": 4921,
-        "Sinovac": 97873,
-        "total-dose": 195643
+        "Sinovac": 97877,
+        "total-dose": 195647
       }
     },
     {
       "province": "เชียงใหม่",
       "1st_dose": {
-        "AstraZeneca": 102138,
+        "AstraZeneca": 102139,
         "Johnson & Johnson": 527,
         "Sinopharm": 14559,
-        "Sinovac": 159846,
-        "total-dose": 277070,
+        "Sinovac": 159868,
+        "total-dose": 277093,
         ">80": 5760,
-        "61-80": 93773,
-        "41-60": 94514,
-        "21-40": 78248,
+        "61-80": 93776,
+        "41-60": 94526,
+        "21-40": 78256,
         "18-20": 4655
       },
       "2nd_dose": {
@@ -3294,23 +3294,23 @@
         "18-20": 1491
       },
       "3rd_dose": {
-        "AstraZeneca": 4698,
+        "AstraZeneca": 4703,
         "Johnson & Johnson": 0,
         "Sinopharm": 2,
         "Sinovac": 0,
-        "total-dose": 4700,
+        "total-dose": 4705,
         ">80": 6,
         "61-80": 62,
-        "41-60": 2735,
-        "21-40": 1874,
+        "41-60": 2739,
+        "21-40": 1875,
         "18-20": 23
       },
       "all_dose": {
-        "AstraZeneca": 115368,
+        "AstraZeneca": 115374,
         "Johnson & Johnson": 527,
         "Sinopharm": 19543,
-        "Sinovac": 243681,
-        "total-dose": 379119
+        "Sinovac": 243703,
+        "total-dose": 379147
       }
     },
     {
@@ -3319,12 +3319,12 @@
         "AstraZeneca": 52603,
         "Johnson & Johnson": 0,
         "Sinopharm": 4017,
-        "Sinovac": 52338,
-        "total-dose": 108958,
+        "Sinovac": 52339,
+        "total-dose": 108959,
         ">80": 2038,
         "61-80": 29095,
         "41-60": 41976,
-        "21-40": 33443,
+        "21-40": 33444,
         "18-20": 2371
       },
       "2nd_dose": {
@@ -3355,54 +3355,54 @@
         "AstraZeneca": 58654,
         "Johnson & Johnson": 0,
         "Sinopharm": 4318,
-        "Sinovac": 78017,
-        "total-dose": 140989
+        "Sinovac": 78018,
+        "total-dose": 140990
       }
     },
     {
       "province": "เพชรบูรณ์",
       "1st_dose": {
-        "AstraZeneca": 37165,
+        "AstraZeneca": 37434,
         "Johnson & Johnson": 0,
-        "Sinopharm": 519,
-        "Sinovac": 58618,
-        "total-dose": 96302,
-        ">80": 1429,
-        "61-80": 30247,
-        "41-60": 40212,
-        "21-40": 23175,
-        "18-20": 1181
+        "Sinopharm": 530,
+        "Sinovac": 58997,
+        "total-dose": 96961,
+        ">80": 1453,
+        "61-80": 30485,
+        "41-60": 40435,
+        "21-40": 23320,
+        "18-20": 1209
       },
       "2nd_dose": {
-        "AstraZeneca": 7974,
+        "AstraZeneca": 8702,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 19995,
-        "total-dose": 27969,
+        "total-dose": 28697,
         ">80": 4,
-        "61-80": 273,
-        "41-60": 15513,
-        "21-40": 11653,
-        "18-20": 511
+        "61-80": 275,
+        "41-60": 15950,
+        "21-40": 11923,
+        "18-20": 530
       },
       "3rd_dose": {
-        "AstraZeneca": 1267,
+        "AstraZeneca": 1281,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
         "Sinovac": 0,
-        "total-dose": 1267,
+        "total-dose": 1281,
         ">80": 0,
         "61-80": 3,
-        "41-60": 736,
-        "21-40": 526,
+        "41-60": 741,
+        "21-40": 535,
         "18-20": 2
       },
       "all_dose": {
-        "AstraZeneca": 46406,
+        "AstraZeneca": 47417,
         "Johnson & Johnson": 0,
-        "Sinopharm": 519,
-        "Sinovac": 78613,
-        "total-dose": 125538
+        "Sinopharm": 530,
+        "Sinovac": 78992,
+        "total-dose": 126939
       }
     },
     {
@@ -3503,11 +3503,11 @@
         "AstraZeneca": 7956,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
-        "Sinovac": 13417,
-        "total-dose": 21373,
+        "Sinovac": 13418,
+        "total-dose": 21374,
         ">80": 246,
         "61-80": 4531,
-        "41-60": 8100,
+        "41-60": 8101,
         "21-40": 8246,
         "18-20": 246
       },
@@ -3539,8 +3539,8 @@
         "AstraZeneca": 9795,
         "Johnson & Johnson": 0,
         "Sinopharm": 0,
-        "Sinovac": 19988,
-        "total-dose": 29783
+        "Sinovac": 19989,
+        "total-dose": 29784
       }
     }
   ]
