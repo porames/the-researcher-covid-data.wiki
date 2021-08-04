@@ -1,1282 +1,1283 @@
 [
   {
-    "date":"2021-02-24",
-    "first_dose":0.0,
-    "second_dose":0.0,
-    "total_doses":0.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
-  },
-  {
-    "date":"2021-02-25",
-    "first_dose":0.0,
-    "second_dose":0.0,
-    "total_doses":0.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
-  },
-  {
-    "date":"2021-02-26",
-    "first_dose":0.0,
-    "second_dose":0.0,
-    "total_doses":0.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
-  },
-  {
-    "date":"2021-02-27",
-    "first_dose":0.0,
-    "second_dose":0.0,
-    "total_doses":0.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
-  },
-  {
-    "date":"2021-02-28",
-    "first_dose":0.0,
-    "second_dose":0.0,
-    "total_doses":0.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
-  },
-  {
-    "date":"2021-03-01",
-    "first_dose":0.0,
-    "second_dose":0.0,
-    "total_doses":0.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
-  },
-  {
-    "date":"2021-03-02",
-    "first_dose":0.0,
-    "second_dose":0.0,
-    "total_doses":0.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
-  },
-  {
-    "date":"2021-03-03",
-    "first_dose":0.0,
-    "second_dose":0.0,
-    "total_doses":0.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
-  },
-  {
-    "date":"2021-03-04",
-    "first_dose":0.0,
-    "second_dose":0.0,
-    "total_doses":0.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
-  },
-  {
-    "date":"2021-03-05",
-    "first_dose":0.0,
-    "second_dose":0.0,
-    "total_doses":0.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
-  },
-  {
-    "date":"2021-03-06",
-    "first_dose":27497.0,
-    "second_dose":0.0,
-    "total_doses":27497.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
-  },
-  {
-    "date":"2021-03-07",
-    "first_dose":27497.0,
-    "second_dose":0.0,
-    "total_doses":27497.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
-  },
-  {
-    "date":"2021-03-08",
-    "first_dose":29900.0,
-    "second_dose":0.0,
-    "total_doses":29900.0,
-    "third_dose":0.0,
-    "daily_vaccinations":2403.0
+    "date": "2021-02-24",
+    "first_dose": 0.0,
+    "second_dose": 0.0,
+    "total_doses": 0.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
+  },
+  {
+    "date": "2021-02-25",
+    "first_dose": 0.0,
+    "second_dose": 0.0,
+    "total_doses": 0.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
+  },
+  {
+    "date": "2021-02-26",
+    "first_dose": 0.0,
+    "second_dose": 0.0,
+    "total_doses": 0.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
+  },
+  {
+    "date": "2021-02-27",
+    "first_dose": 0.0,
+    "second_dose": 0.0,
+    "total_doses": 0.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
+  },
+  {
+    "date": "2021-02-28",
+    "first_dose": 0.0,
+    "second_dose": 0.0,
+    "total_doses": 0.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
+  },
+  {
+    "date": "2021-03-01",
+    "first_dose": 0.0,
+    "second_dose": 0.0,
+    "total_doses": 0.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
+  },
+  {
+    "date": "2021-03-02",
+    "first_dose": 0.0,
+    "second_dose": 0.0,
+    "total_doses": 0.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
+  },
+  {
+    "date": "2021-03-03",
+    "first_dose": 0.0,
+    "second_dose": 0.0,
+    "total_doses": 0.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
+  },
+  {
+    "date": "2021-03-04",
+    "first_dose": 0.0,
+    "second_dose": 0.0,
+    "total_doses": 0.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
+  },
+  {
+    "date": "2021-03-05",
+    "first_dose": 0.0,
+    "second_dose": 0.0,
+    "total_doses": 0.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
+  },
+  {
+    "date": "2021-03-06",
+    "first_dose": 27497.0,
+    "second_dose": 0.0,
+    "total_doses": 27497.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
+  },
+  {
+    "date": "2021-03-07",
+    "first_dose": 27497.0,
+    "second_dose": 0.0,
+    "total_doses": 27497.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
+  },
+  {
+    "date": "2021-03-08",
+    "first_dose": 29900.0,
+    "second_dose": 0.0,
+    "total_doses": 29900.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 2403.0
   },
   {
-    "date":"2021-03-09",
-    "first_dose":33621.0,
-    "second_dose":0.0,
-    "total_doses":33621.0,
-    "third_dose":0.0,
-    "daily_vaccinations":3721.0
+    "date": "2021-03-09",
+    "first_dose": 33621.0,
+    "second_dose": 0.0,
+    "total_doses": 33621.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 3721.0
   },
   {
-    "date":"2021-03-10",
-    "first_dose":36797.0,
-    "second_dose":0.0,
-    "total_doses":36797.0,
-    "third_dose":0.0,
-    "daily_vaccinations":3176.0
+    "date": "2021-03-10",
+    "first_dose": 36797.0,
+    "second_dose": 0.0,
+    "total_doses": 36797.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 3176.0
   },
   {
-    "date":"2021-03-11",
-    "first_dose":40140.0,
-    "second_dose":0.0,
-    "total_doses":40140.0,
-    "third_dose":0.0,
-    "daily_vaccinations":3343.0
+    "date": "2021-03-11",
+    "first_dose": 40140.0,
+    "second_dose": 0.0,
+    "total_doses": 40140.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 3343.0
   },
   {
-    "date":"2021-03-12",
-    "first_dose":44409.0,
-    "second_dose":0.0,
-    "total_doses":44409.0,
-    "third_dose":0.0,
-    "daily_vaccinations":4269.0
+    "date": "2021-03-12",
+    "first_dose": 44409.0,
+    "second_dose": 0.0,
+    "total_doses": 44409.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 4269.0
   },
   {
-    "date":"2021-03-13",
-    "first_dose":44963.0,
-    "second_dose":0.0,
-    "total_doses":44963.0,
-    "third_dose":0.0,
-    "daily_vaccinations":554.0
+    "date": "2021-03-13",
+    "first_dose": 44963.0,
+    "second_dose": 0.0,
+    "total_doses": 44963.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 554.0
   },
   {
-    "date":"2021-03-14",
-    "first_dose":46598.0,
-    "second_dose":0.0,
-    "total_doses":46598.0,
-    "third_dose":0.0,
-    "daily_vaccinations":1635.0
+    "date": "2021-03-14",
+    "first_dose": 46598.0,
+    "second_dose": 0.0,
+    "total_doses": 46598.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 1635.0
   },
   {
-    "date":"2021-03-15",
-    "first_dose":50388.0,
-    "second_dose":0.0,
-    "total_doses":50388.0,
-    "third_dose":0.0,
-    "daily_vaccinations":3790.0
+    "date": "2021-03-15",
+    "first_dose": 50388.0,
+    "second_dose": 0.0,
+    "total_doses": 50388.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 3790.0
   },
   {
-    "date":"2021-03-16",
-    "first_dose":53842.0,
-    "second_dose":0.0,
-    "total_doses":53842.0,
-    "third_dose":0.0,
-    "daily_vaccinations":3454.0
+    "date": "2021-03-16",
+    "first_dose": 53842.0,
+    "second_dose": 0.0,
+    "total_doses": 53842.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 3454.0
   },
   {
-    "date":"2021-03-17",
-    "first_dose":58024.0,
-    "second_dose":0.0,
-    "total_doses":58024.0,
-    "third_dose":0.0,
-    "daily_vaccinations":4182.0
+    "date": "2021-03-17",
+    "first_dose": 58024.0,
+    "second_dose": 0.0,
+    "total_doses": 58024.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 4182.0
   },
   {
-    "date":"2021-03-18",
-    "first_dose":62941.0,
-    "second_dose":0.0,
-    "total_doses":62941.0,
-    "third_dose":0.0,
-    "daily_vaccinations":4917.0
+    "date": "2021-03-18",
+    "first_dose": 62941.0,
+    "second_dose": 0.0,
+    "total_doses": 62941.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 4917.0
   },
   {
-    "date":"2021-03-19",
-    "first_dose":67223.0,
-    "second_dose":0.0,
-    "total_doses":67223.0,
-    "third_dose":0.0,
-    "daily_vaccinations":4282.0
+    "date": "2021-03-19",
+    "first_dose": 67223.0,
+    "second_dose": 0.0,
+    "total_doses": 67223.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 4282.0
   },
   {
-    "date":"2021-03-20",
-    "first_dose":69927.0,
-    "second_dose":0.0,
-    "total_doses":69927.0,
-    "third_dose":0.0,
-    "daily_vaccinations":2704.0
+    "date": "2021-03-20",
+    "first_dose": 69927.0,
+    "second_dose": 0.0,
+    "total_doses": 69927.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 2704.0
   },
   {
-    "date":"2021-03-21",
-    "first_dose":73517.0,
-    "second_dose":0.0,
-    "total_doses":73517.0,
-    "third_dose":0.0,
-    "daily_vaccinations":3590.0
+    "date": "2021-03-21",
+    "first_dose": 73517.0,
+    "second_dose": 0.0,
+    "total_doses": 73517.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 3590.0
   },
   {
-    "date":"2021-03-22",
-    "first_dose":82812.0,
-    "second_dose":2429.0,
-    "total_doses":85241.0,
-    "third_dose":0.0,
-    "daily_vaccinations":11724.0
+    "date": "2021-03-22",
+    "first_dose": 82812.0,
+    "second_dose": 2429.0,
+    "total_doses": 85241.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 11724.0
   },
   {
-    "date":"2021-03-23",
-    "first_dose":0.0,
-    "second_dose":0.0,
-    "total_doses":0.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
+    "date": "2021-03-23",
+    "first_dose": 0.0,
+    "second_dose": 0.0,
+    "total_doses": 0.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
   },
   {
-    "date":"2021-03-24",
-    "first_dose":109153.0,
-    "second_dose":11448.0,
-    "total_doses":120601.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
+    "date": "2021-03-24",
+    "first_dose": 109153.0,
+    "second_dose": 11448.0,
+    "total_doses": 120601.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
   },
   {
-    "date":"2021-03-25",
-    "first_dose":121392.0,
-    "second_dose":14798.0,
-    "total_doses":136190.0,
-    "third_dose":0.0,
-    "daily_vaccinations":15589.0
+    "date": "2021-03-25",
+    "first_dose": 121392.0,
+    "second_dose": 14798.0,
+    "total_doses": 136190.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 15589.0
   },
   {
-    "date":"2021-03-26",
-    "first_dose":129509.0,
-    "second_dose":19396.0,
-    "total_doses":148905.0,
-    "third_dose":0.0,
-    "daily_vaccinations":12715.0
+    "date": "2021-03-26",
+    "first_dose": 129509.0,
+    "second_dose": 19396.0,
+    "total_doses": 148905.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 12715.0
   },
   {
-    "date":"2021-03-27",
-    "first_dose":130187.0,
-    "second_dose":19920.0,
-    "total_doses":150107.0,
-    "third_dose":0.0,
-    "daily_vaccinations":1202.0
+    "date": "2021-03-27",
+    "first_dose": 130187.0,
+    "second_dose": 19920.0,
+    "total_doses": 150107.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 1202.0
   },
   {
-    "date":"2021-03-28",
-    "first_dose":133110.0,
-    "second_dose":21183.0,
-    "total_doses":154293.0,
-    "third_dose":0.0,
-    "daily_vaccinations":4186.0
+    "date": "2021-03-28",
+    "first_dose": 133110.0,
+    "second_dose": 21183.0,
+    "total_doses": 154293.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 4186.0
   },
   {
-    "date":"2021-03-29",
-    "first_dose":141081.0,
-    "second_dose":25277.0,
-    "total_doses":166358.0,
-    "third_dose":0.0,
-    "daily_vaccinations":12065.0
+    "date": "2021-03-29",
+    "first_dose": 141081.0,
+    "second_dose": 25277.0,
+    "total_doses": 166358.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 12065.0
   },
   {
-    "date":"2021-03-30",
-    "first_dose":151413.0,
-    "second_dose":29064.0,
-    "total_doses":180477.0,
-    "third_dose":0.0,
-    "daily_vaccinations":14119.0
+    "date": "2021-03-30",
+    "first_dose": 151413.0,
+    "second_dose": 29064.0,
+    "total_doses": 180477.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 14119.0
   },
   {
-    "date":"2021-03-31",
-    "first_dose":158497.0,
-    "second_dose":33248.0,
-    "total_doses":191745.0,
-    "third_dose":0.0,
-    "daily_vaccinations":11268.0
+    "date": "2021-03-31",
+    "first_dose": 158497.0,
+    "second_dose": 33248.0,
+    "total_doses": 191745.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 11268.0
   },
   {
-    "date":"2021-04-01",
-    "first_dose":165975.0,
-    "second_dose":36176.0,
-    "total_doses":202151.0,
-    "third_dose":0.0,
-    "daily_vaccinations":10406.0
+    "date": "2021-04-01",
+    "first_dose": 165975.0,
+    "second_dose": 36176.0,
+    "total_doses": 202151.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 10406.0
   },
   {
-    "date":"2021-04-02",
-    "first_dose":189666.0,
-    "second_dose":42216.0,
-    "total_doses":231882.0,
-    "third_dose":0.0,
-    "daily_vaccinations":29731.0
+    "date": "2021-04-02",
+    "first_dose": 189666.0,
+    "second_dose": 42216.0,
+    "total_doses": 231882.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 29731.0
   },
   {
-    "date":"2021-04-03",
-    "first_dose":201864.0,
-    "second_dose":42390.0,
-    "total_doses":244254.0,
-    "third_dose":0.0,
-    "daily_vaccinations":12372.0
+    "date": "2021-04-03",
+    "first_dose": 201864.0,
+    "second_dose": 42390.0,
+    "total_doses": 244254.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 12372.0
   },
   {
-    "date":"2021-04-04",
-    "first_dose":213948.0,
-    "second_dose":43536.0,
-    "total_doses":257484.0,
-    "third_dose":0.0,
-    "daily_vaccinations":13230.0
+    "date": "2021-04-04",
+    "first_dose": 213948.0,
+    "second_dose": 43536.0,
+    "total_doses": 257484.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 13230.0
   },
   {
-    "date":"2021-04-05",
-    "first_dose":247850.0,
-    "second_dose":47031.0,
-    "total_doses":294881.0,
-    "third_dose":0.0,
-    "daily_vaccinations":37397.0
+    "date": "2021-04-05",
+    "first_dose": 247850.0,
+    "second_dose": 47031.0,
+    "total_doses": 294881.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 37397.0
   },
   {
-    "date":"2021-04-06",
-    "first_dose":274354.0,
-    "second_dose":49635.0,
-    "total_doses":323989.0,
-    "third_dose":0.0,
-    "daily_vaccinations":29108.0
+    "date": "2021-04-06",
+    "first_dose": 274354.0,
+    "second_dose": 49635.0,
+    "total_doses": 323989.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 29108.0
   },
   {
-    "date":"2021-04-07",
-    "first_dose":336808.0,
-    "second_dose":54944.0,
-    "total_doses":391752.0,
-    "third_dose":0.0,
-    "daily_vaccinations":67763.0
+    "date": "2021-04-07",
+    "first_dose": 336808.0,
+    "second_dose": 54944.0,
+    "total_doses": 391752.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 67763.0
   },
   {
-    "date":"2021-04-08",
-    "first_dose":405911.0,
-    "second_dose":60463.0,
-    "total_doses":466374.0,
-    "third_dose":0.0,
-    "daily_vaccinations":74622.0
+    "date": "2021-04-08",
+    "first_dose": 405911.0,
+    "second_dose": 60463.0,
+    "total_doses": 466374.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 74622.0
   },
   {
-    "date":"2021-04-09",
-    "first_dose":470301.0,
-    "second_dose":67079.0,
-    "total_doses":537380.0,
-    "third_dose":0.0,
-    "daily_vaccinations":71006.0
+    "date": "2021-04-09",
+    "first_dose": 470301.0,
+    "second_dose": 67079.0,
+    "total_doses": 537380.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 71006.0
   },
   {
-    "date":"2021-04-10",
-    "first_dose":485957.0,
-    "second_dose":69439.0,
-    "total_doses":555396.0,
-    "third_dose":0.0,
-    "daily_vaccinations":18016.0
+    "date": "2021-04-10",
+    "first_dose": 485957.0,
+    "second_dose": 69439.0,
+    "total_doses": 555396.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 18016.0
   },
   {
-    "date":"2021-04-11",
-    "first_dose":498791.0,
-    "second_dose":71261.0,
-    "total_doses":570052.0,
-    "third_dose":0.0,
-    "daily_vaccinations":14656.0
+    "date": "2021-04-11",
+    "first_dose": 498791.0,
+    "second_dose": 71261.0,
+    "total_doses": 570052.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 14656.0
   },
   {
-    "date":"2021-04-12",
-    "first_dose":505215.0,
-    "second_dose":73317.0,
-    "total_doses":578532.0,
-    "third_dose":0.0,
-    "daily_vaccinations":8480.0
+    "date": "2021-04-12",
+    "first_dose": 505215.0,
+    "second_dose": 73317.0,
+    "total_doses": 578532.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 8480.0
   },
   {
-    "date":"2021-04-13",
-    "first_dose":505744.0,
-    "second_dose":73561.0,
-    "total_doses":579305.0,
-    "third_dose":0.0,
-    "daily_vaccinations":773.0
+    "date": "2021-04-13",
+    "first_dose": 505744.0,
+    "second_dose": 73561.0,
+    "total_doses": 579305.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 773.0
   },
   {
-    "date":"2021-04-14",
-    "first_dose":0.0,
-    "second_dose":0.0,
-    "total_doses":0.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
+    "date": "2021-04-14",
+    "first_dose": 0.0,
+    "second_dose": 0.0,
+    "total_doses": 0.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
   },
   {
-    "date":"2021-04-15",
-    "first_dose":510456.0,
-    "second_dose":75576.0,
-    "total_doses":586032.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
+    "date": "2021-04-15",
+    "first_dose": 510456.0,
+    "second_dose": 75576.0,
+    "total_doses": 586032.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
   },
   {
-    "date":"2021-04-16",
-    "first_dose":523830.0,
-    "second_dose":81429.0,
-    "total_doses":605259.0,
-    "third_dose":0.0,
-    "daily_vaccinations":19227.0
+    "date": "2021-04-16",
+    "first_dose": 523830.0,
+    "second_dose": 81429.0,
+    "total_doses": 605259.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 19227.0
   },
   {
-    "date":"2021-04-17",
-    "first_dose":526706.0,
-    "second_dose":81815.0,
-    "total_doses":608521.0,
-    "third_dose":0.0,
-    "daily_vaccinations":3262.0
+    "date": "2021-04-17",
+    "first_dose": 526706.0,
+    "second_dose": 81815.0,
+    "total_doses": 608521.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 3262.0
   },
   {
-    "date":"2021-04-18",
-    "first_dose":535925.0,
-    "second_dose":82658.0,
-    "total_doses":618583.0,
-    "third_dose":0.0,
-    "daily_vaccinations":10062.0
+    "date": "2021-04-18",
+    "first_dose": 535925.0,
+    "second_dose": 82658.0,
+    "total_doses": 618583.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 10062.0
   },
   {
-    "date":"2021-04-19",
-    "first_dose":571825.0,
-    "second_dose":94385.0,
-    "total_doses":666210.0,
-    "third_dose":0.0,
-    "daily_vaccinations":47627.0
+    "date": "2021-04-19",
+    "first_dose": 571825.0,
+    "second_dose": 94385.0,
+    "total_doses": 666210.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 47627.0
   },
   {
-    "date":"2021-04-20",
-    "first_dose":604947.0,
-    "second_dose":107663.0,
-    "total_doses":712610.0,
-    "third_dose":0.0,
-    "daily_vaccinations":46400.0
+    "date": "2021-04-20",
+    "first_dose": 604947.0,
+    "second_dose": 107663.0,
+    "total_doses": 712610.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 46400.0
   },
   {
-    "date":"2021-04-21",
-    "first_dose":746617.0,
-    "second_dose":118223.0,
-    "total_doses":864840.0,
-    "third_dose":0.0,
-    "daily_vaccinations":152230.0
+    "date": "2021-04-21",
+    "first_dose": 746617.0,
+    "second_dose": 118223.0,
+    "total_doses": 864840.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 152230.0
   },
   {
-    "date":"2021-04-22",
-    "first_dose":834082.0,
-    "second_dose":130743.0,
-    "total_doses":964825.0,
-    "third_dose":0.0,
-    "daily_vaccinations":99985.0
+    "date": "2021-04-22",
+    "first_dose": 834082.0,
+    "second_dose": 130743.0,
+    "total_doses": 964825.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 99985.0
   },
   {
-    "date":"2021-04-23",
-    "first_dose":934449.0,
-    "second_dose":160996.0,
-    "total_doses":1095445.0,
-    "third_dose":0.0,
-    "daily_vaccinations":130620.0
+    "date": "2021-04-23",
+    "first_dose": 934449.0,
+    "second_dose": 160996.0,
+    "total_doses": 1095445.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 130620.0
   },
   {
-    "date":"2021-04-24",
-    "first_dose":949124.0,
-    "second_dose":175029.0,
-    "total_doses":1124153.0,
-    "third_dose":0.0,
-    "daily_vaccinations":28708.0
+    "date": "2021-04-24",
+    "first_dose": 949124.0,
+    "second_dose": 175029.0,
+    "total_doses": 1124153.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 28708.0
   },
   {
-    "date":"2021-04-25",
-    "first_dose":972204.0,
-    "second_dose":177462.0,
-    "total_doses":1149666.0,
-    "third_dose":0.0,
-    "daily_vaccinations":25513.0
+    "date": "2021-04-25",
+    "first_dose": 972204.0,
+    "second_dose": 177462.0,
+    "total_doses": 1149666.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 25513.0
   },
   {
-    "date":"2021-04-26",
-    "first_dose":1012388.0,
-    "second_dose":214644.0,
-    "total_doses":1227032.0,
-    "third_dose":0.0,
-    "daily_vaccinations":77366.0
+    "date": "2021-04-26",
+    "first_dose": 1012388.0,
+    "second_dose": 214644.0,
+    "total_doses": 1227032.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 77366.0
   },
   {
-    "date":"2021-04-27",
-    "first_dose":1038960.0,
-    "second_dose":240753.0,
-    "total_doses":1279713.0,
-    "third_dose":0.0,
-    "daily_vaccinations":52681.0
+    "date": "2021-04-27",
+    "first_dose": 1038960.0,
+    "second_dose": 240753.0,
+    "total_doses": 1279713.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 52681.0
   },
   {
-    "date":"2021-04-28",
-    "first_dose":1059721.0,
-    "second_dose":284925.0,
-    "total_doses":1344646.0,
-    "third_dose":0.0,
-    "daily_vaccinations":64933.0
+    "date": "2021-04-28",
+    "first_dose": 1059721.0,
+    "second_dose": 284925.0,
+    "total_doses": 1344646.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 64933.0
   },
   {
-    "date":"2021-04-29",
-    "first_dose":1075756.0,
-    "second_dose":335858.0,
-    "total_doses":1411614.0,
-    "third_dose":0.0,
-    "daily_vaccinations":66968.0
+    "date": "2021-04-29",
+    "first_dose": 1075756.0,
+    "second_dose": 335858.0,
+    "total_doses": 1411614.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 66968.0
   },
   {
-    "date":"2021-04-30",
-    "first_dose":1095230.0,
-    "second_dose":381848.0,
-    "total_doses":1477078.0,
-    "third_dose":0.0,
-    "daily_vaccinations":65464.0
+    "date": "2021-04-30",
+    "first_dose": 1095230.0,
+    "second_dose": 381848.0,
+    "total_doses": 1477078.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 65464.0
   },
   {
-    "date":"2021-05-01",
-    "first_dose":1097862.0,
-    "second_dose":386703.0,
-    "total_doses":1484565.0,
-    "third_dose":0.0,
-    "daily_vaccinations":7487.0
+    "date": "2021-05-01",
+    "first_dose": 1097862.0,
+    "second_dose": 386703.0,
+    "total_doses": 1484565.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 7487.0
   },
   {
-    "date":"2021-05-02",
-    "first_dose":1099460.0,
-    "second_dose":387447.0,
-    "total_doses":1486907.0,
-    "third_dose":0.0,
-    "daily_vaccinations":2342.0
+    "date": "2021-05-02",
+    "first_dose": 1099460.0,
+    "second_dose": 387447.0,
+    "total_doses": 1486907.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 2342.0
   },
   {
-    "date":"2021-05-03",
-    "first_dose":1106071.0,
-    "second_dose":392546.0,
-    "total_doses":1498617.0,
-    "third_dose":0.0,
-    "daily_vaccinations":11710.0
+    "date": "2021-05-03",
+    "first_dose": 1106071.0,
+    "second_dose": 392546.0,
+    "total_doses": 1498617.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 11710.0
   },
   {
-    "date":"2021-05-04",
-    "first_dose":1145696.0,
-    "second_dose":422511.0,
-    "total_doses":1568207.0,
-    "third_dose":0.0,
-    "daily_vaccinations":69590.0
+    "date": "2021-05-04",
+    "first_dose": 1145696.0,
+    "second_dose": 422511.0,
+    "total_doses": 1568207.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 69590.0
   },
   {
-    "date":"2021-05-05",
-    "first_dose":1167719.0,
-    "second_dose":434114.0,
-    "total_doses":1601833.0,
-    "third_dose":0.0,
-    "daily_vaccinations":33626.0
+    "date": "2021-05-05",
+    "first_dose": 1167719.0,
+    "second_dose": 434114.0,
+    "total_doses": 1601833.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 33626.0
   },
   {
-    "date":"2021-05-06",
-    "first_dose":1201258.0,
-    "second_dose":450524.0,
-    "total_doses":1651782.0,
-    "third_dose":0.0,
-    "daily_vaccinations":49949.0
+    "date": "2021-05-06",
+    "first_dose": 1201258.0,
+    "second_dose": 450524.0,
+    "total_doses": 1651782.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 49949.0
   },
   {
-    "date":"2021-05-07",
-    "first_dose":1262703.0,
-    "second_dose":467785.0,
-    "total_doses":1730488.0,
-    "third_dose":0.0,
-    "daily_vaccinations":78706.0
+    "date": "2021-05-07",
+    "first_dose": 1262703.0,
+    "second_dose": 467785.0,
+    "total_doses": 1730488.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 78706.0
   },
   {
-    "date":"2021-05-08",
-    "first_dose":1273666.0,
-    "second_dose":470054.0,
-    "total_doses":1743720.0,
-    "third_dose":0.0,
-    "daily_vaccinations":13232.0
+    "date": "2021-05-08",
+    "first_dose": 1273666.0,
+    "second_dose": 470054.0,
+    "total_doses": 1743720.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 13232.0
   },
   {
-    "date":"2021-05-09",
-    "first_dose":1296440.0,
-    "second_dose":513454.0,
-    "total_doses":1809894.0,
-    "third_dose":0.0,
-    "daily_vaccinations":66174.0
+    "date": "2021-05-09",
+    "first_dose": 1296440.0,
+    "second_dose": 513454.0,
+    "total_doses": 1809894.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 66174.0
   },
   {
-    "date":"2021-05-10",
-    "first_dose":1365992.0,
-    "second_dose":532462.0,
-    "total_doses":1898454.0,
-    "third_dose":0.0,
-    "daily_vaccinations":88560.0
+    "date": "2021-05-10",
+    "first_dose": 1365992.0,
+    "second_dose": 532462.0,
+    "total_doses": 1898454.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 88560.0
   },
   {
-    "date":"2021-05-11",
-    "first_dose":1372013.0,
-    "second_dose":563552.0,
-    "total_doses":1935565.0,
-    "third_dose":0.0,
-    "daily_vaccinations":37111.0
+    "date": "2021-05-11",
+    "first_dose": 1372013.0,
+    "second_dose": 563552.0,
+    "total_doses": 1935565.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 37111.0
   },
   {
-    "date":"2021-05-12",
-    "first_dose":1395130.0,
-    "second_dose":645233.0,
-    "total_doses":2040363.0,
-    "third_dose":0.0,
-    "daily_vaccinations":104798.0
+    "date": "2021-05-12",
+    "first_dose": 1395130.0,
+    "second_dose": 645233.0,
+    "total_doses": 2040363.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 104798.0
   },
   {
-    "date":"2021-05-13",
-    "first_dose":1416732.0,
-    "second_dose":708300.0,
-    "total_doses":2125032.0,
-    "third_dose":0.0,
-    "daily_vaccinations":84669.0
+    "date": "2021-05-13",
+    "first_dose": 1416732.0,
+    "second_dose": 708300.0,
+    "total_doses": 2125032.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 84669.0
   },
   {
-    "date":"2021-05-14",
-    "first_dose":1462762.0,
-    "second_dose":779388.0,
-    "total_doses":2242150.0,
-    "third_dose":0.0,
-    "daily_vaccinations":117118.0
+    "date": "2021-05-14",
+    "first_dose": 1462762.0,
+    "second_dose": 779388.0,
+    "total_doses": 2242150.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 117118.0
   },
   {
-    "date":"2021-05-15",
-    "first_dose":1462762.0,
-    "second_dose":779388.0,
-    "total_doses":2242150.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
+    "date": "2021-05-15",
+    "first_dose": 1462762.0,
+    "second_dose": 779388.0,
+    "total_doses": 2242150.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
   },
   {
-    "date":"2021-05-16",
-    "first_dose":1482702.0,
-    "second_dose":781606.0,
-    "total_doses":2264308.0,
-    "third_dose":0.0,
-    "daily_vaccinations":22158.0
+    "date": "2021-05-16",
+    "first_dose": 1482702.0,
+    "second_dose": 781606.0,
+    "total_doses": 2264308.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 22158.0
   },
   {
-    "date":"2021-05-17",
-    "first_dose":1521034.0,
-    "second_dose":819961.0,
-    "total_doses":2340995.0,
-    "third_dose":0.0,
-    "daily_vaccinations":76687.0
+    "date": "2021-05-17",
+    "first_dose": 1521034.0,
+    "second_dose": 819961.0,
+    "total_doses": 2340995.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 76687.0
   },
   {
-    "date":"2021-05-18",
-    "first_dose":1585773.0,
-    "second_dose":859872.0,
-    "total_doses":2445645.0,
-    "third_dose":0.0,
-    "daily_vaccinations":104650.0
+    "date": "2021-05-18",
+    "first_dose": 1585773.0,
+    "second_dose": 859872.0,
+    "total_doses": 2445645.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 104650.0
   },
   {
-    "date":"2021-05-19",
-    "first_dose":1647871.0,
-    "second_dose":892245.0,
-    "total_doses":2540116.0,
-    "third_dose":0.0,
-    "daily_vaccinations":94471.0
+    "date": "2021-05-19",
+    "first_dose": 1647871.0,
+    "second_dose": 892245.0,
+    "total_doses": 2540116.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 94471.0
   },
   {
-    "date":"2021-05-20",
-    "first_dose":1726431.0,
-    "second_dose":921825.0,
-    "total_doses":2648256.0,
-    "third_dose":0.0,
-    "daily_vaccinations":108140.0
+    "date": "2021-05-20",
+    "first_dose": 1726431.0,
+    "second_dose": 921825.0,
+    "total_doses": 2648256.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 108140.0
   },
   {
-    "date":"2021-05-21",
-    "first_dose":1849393.0,
-    "second_dose":962156.0,
-    "total_doses":2811549.0,
-    "third_dose":0.0,
-    "daily_vaccinations":163293.0
+    "date": "2021-05-21",
+    "first_dose": 1849393.0,
+    "second_dose": 962156.0,
+    "total_doses": 2811549.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 163293.0
   },
   {
-    "date":"2021-05-22",
-    "first_dose":1898332.0,
-    "second_dose":966759.0,
-    "total_doses":2865091.0,
-    "third_dose":0.0,
-    "daily_vaccinations":53542.0
+    "date": "2021-05-22",
+    "first_dose": 1898332.0,
+    "second_dose": 966759.0,
+    "total_doses": 2865091.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 53542.0
   },
   {
-    "date":"2021-05-23",
-    "first_dose":1941565.0,
-    "second_dose":969099.0,
-    "total_doses":2910664.0,
-    "third_dose":0.0,
-    "daily_vaccinations":45573.0
+    "date": "2021-05-23",
+    "first_dose": 1941565.0,
+    "second_dose": 969099.0,
+    "total_doses": 2910664.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 45573.0
   },
   {
-    "date":"2021-05-24",
-    "first_dose":2044123.0,
-    "second_dose":980190.0,
-    "total_doses":3024313.0,
-    "third_dose":0.0,
-    "daily_vaccinations":113649.0
+    "date": "2021-05-24",
+    "first_dose": 2044123.0,
+    "second_dose": 980190.0,
+    "total_doses": 3024313.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 113649.0
   },
   {
-    "date":"2021-05-25",
-    "first_dose":2157609.0,
-    "second_dose":989618.0,
-    "total_doses":3147227.0,
-    "third_dose":0.0,
-    "daily_vaccinations":122914.0
+    "date": "2021-05-25",
+    "first_dose": 2157609.0,
+    "second_dose": 989618.0,
+    "total_doses": 3147227.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 122914.0
   },
   {
-    "date":"2021-05-26",
-    "first_dose":2214721.0,
-    "second_dose":994161.0,
-    "total_doses":3208882.0,
-    "third_dose":0.0,
-    "daily_vaccinations":61655.0
+    "date": "2021-05-26",
+    "first_dose": 2214721.0,
+    "second_dose": 994161.0,
+    "total_doses": 3208882.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 61655.0
   },
   {
-    "date":"2021-05-27",
-    "first_dose":2319304.0,
-    "second_dose":1027746.0,
-    "total_doses":3347050.0,
-    "third_dose":0.0,
-    "daily_vaccinations":138168.0
+    "date": "2021-05-27",
+    "first_dose": 2319304.0,
+    "second_dose": 1027746.0,
+    "total_doses": 3347050.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 138168.0
   },
   {
-    "date":"2021-05-28",
-    "first_dose":2415903.0,
-    "second_dose":1088222.0,
-    "total_doses":3504125.0,
-    "third_dose":0.0,
-    "daily_vaccinations":157075.0
+    "date": "2021-05-28",
+    "first_dose": 2415903.0,
+    "second_dose": 1088222.0,
+    "total_doses": 3504125.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 157075.0
   },
   {
-    "date":"2021-05-29",
-    "first_dose":2453807.0,
-    "second_dose":1094523.0,
-    "total_doses":3548330.0,
-    "third_dose":0.0,
-    "daily_vaccinations":44205.0
+    "date": "2021-05-29",
+    "first_dose": 2453807.0,
+    "second_dose": 1094523.0,
+    "total_doses": 3548330.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 44205.0
   },
   {
-    "date":"2021-05-30",
-    "first_dose":2498929.0,
-    "second_dose":1110953.0,
-    "total_doses":3609882.0,
-    "third_dose":0.0,
-    "daily_vaccinations":61552.0
+    "date": "2021-05-30",
+    "first_dose": 2498929.0,
+    "second_dose": 1110953.0,
+    "total_doses": 3609882.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 61552.0
   },
   {
-    "date":"2021-05-31",
-    "first_dose":2539491.0,
-    "second_dose":1125368.0,
-    "total_doses":3664859.0,
-    "third_dose":0.0,
-    "daily_vaccinations":54977.0
+    "date": "2021-05-31",
+    "first_dose": 2539491.0,
+    "second_dose": 1125368.0,
+    "total_doses": 3664859.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 54977.0
   },
   {
-    "date":"2021-06-01",
-    "first_dose":2591372.0,
-    "second_dose":1162346.0,
-    "total_doses":3753718.0,
-    "third_dose":0.0,
-    "daily_vaccinations":88859.0
+    "date": "2021-06-01",
+    "first_dose": 2591372.0,
+    "second_dose": 1162346.0,
+    "total_doses": 3753718.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 88859.0
   },
   {
-    "date":"2021-06-02",
-    "first_dose":2738289.0,
-    "second_dose":1221067.0,
-    "total_doses":3959356.0,
-    "third_dose":0.0,
-    "daily_vaccinations":205638.0
+    "date": "2021-06-02",
+    "first_dose": 2738289.0,
+    "second_dose": 1221067.0,
+    "total_doses": 3959356.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 205638.0
   },
   {
-    "date":"2021-06-03",
-    "first_dose":2727759.0,
-    "second_dose":1233830.0,
-    "total_doses":3961589.0,
-    "third_dose":0.0,
-    "daily_vaccinations":2233.0
+    "date": "2021-06-03",
+    "first_dose": 2727759.0,
+    "second_dose": 1233830.0,
+    "total_doses": 3961589.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 2233.0
   },
   {
-    "date":"2021-06-04",
-    "first_dose":2818676.0,
-    "second_dose":1324268.0,
-    "total_doses":4142944.0,
-    "third_dose":0.0,
-    "daily_vaccinations":181355.0
+    "date": "2021-06-04",
+    "first_dose": 2818676.0,
+    "second_dose": 1324268.0,
+    "total_doses": 4142944.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 181355.0
   },
   {
-    "date":"2021-06-05",
-    "first_dose":2845287.0,
-    "second_dose":1345216.0,
-    "total_doses":4190503.0,
-    "third_dose":0.0,
-    "daily_vaccinations":47559.0
+    "date": "2021-06-05",
+    "first_dose": 2845287.0,
+    "second_dose": 1345216.0,
+    "total_doses": 4190503.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 47559.0
   },
   {
-    "date":"2021-06-06",
-    "first_dose":2855041.0,
-    "second_dose":1363053.0,
-    "total_doses":4218094.0,
-    "third_dose":0.0,
-    "daily_vaccinations":27591.0
+    "date": "2021-06-06",
+    "first_dose": 2855041.0,
+    "second_dose": 1363053.0,
+    "total_doses": 4218094.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 27591.0
   },
   {
-    "date":"2021-06-07",
-    "first_dose":3243913.0,
-    "second_dose":1391028.0,
-    "total_doses":4634941.0,
-    "third_dose":0.0,
-    "daily_vaccinations":416847.0
+    "date": "2021-06-07",
+    "first_dose": 3243913.0,
+    "second_dose": 1391028.0,
+    "total_doses": 4634941.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 416847.0
   },
   {
-    "date":"2021-06-08",
-    "first_dose":3672372.0,
-    "second_dose":1434697.0,
-    "total_doses":5107069.0,
-    "third_dose":0.0,
-    "daily_vaccinations":472128.0
+    "date": "2021-06-08",
+    "first_dose": 3672372.0,
+    "second_dose": 1434697.0,
+    "total_doses": 5107069.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 472128.0
   },
   {
-    "date":"2021-06-09",
-    "first_dose":0.0,
-    "second_dose":0.0,
-    "total_doses":0.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
+    "date": "2021-06-09",
+    "first_dose": 0.0,
+    "second_dose": 0.0,
+    "total_doses": 0.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
   },
   {
-    "date":"2021-06-10",
-    "first_dose":4143444.0,
-    "second_dose":1523614.0,
-    "total_doses":5667058.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
+    "date": "2021-06-10",
+    "first_dose": 4143444.0,
+    "second_dose": 1523614.0,
+    "total_doses": 5667058.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
   },
   {
-    "date":"2021-06-11",
-    "first_dose":4362685.0,
-    "second_dose":1612835.0,
-    "total_doses":5975520.0,
-    "third_dose":0.0,
-    "daily_vaccinations":308462.0
+    "date": "2021-06-11",
+    "first_dose": 4362685.0,
+    "second_dose": 1612835.0,
+    "total_doses": 5975520.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 308462.0
   },
   {
-    "date":"2021-06-12",
-    "first_dose":4456786.0,
-    "second_dose":1624456.0,
-    "total_doses":6081242.0,
-    "third_dose":0.0,
-    "daily_vaccinations":105722.0
+    "date": "2021-06-12",
+    "first_dose": 4456786.0,
+    "second_dose": 1624456.0,
+    "total_doses": 6081242.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 105722.0
   },
   {
-    "date":"2021-06-13",
-    "first_dose":4531914.0,
-    "second_dose":1656210.0,
-    "total_doses":6188124.0,
-    "third_dose":0.0,
-    "daily_vaccinations":106882.0
+    "date": "2021-06-13",
+    "first_dose": 4531914.0,
+    "second_dose": 1656210.0,
+    "total_doses": 6188124.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 106882.0
   },
   {
-    "date":"2021-06-14",
-    "first_dose":4762063.0,
-    "second_dose":1749121.0,
-    "total_doses":6511184.0,
-    "third_dose":0.0,
-    "daily_vaccinations":323060.0
+    "date": "2021-06-14",
+    "first_dose": 4762063.0,
+    "second_dose": 1749121.0,
+    "total_doses": 6511184.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 323060.0
   },
   {
-    "date":"2021-06-15",
-    "first_dose":4948227.0,
-    "second_dose":1832589.0,
-    "total_doses":6780816.0,
-    "third_dose":0.0,
-    "daily_vaccinations":269632.0
+    "date": "2021-06-15",
+    "first_dose": 4948227.0,
+    "second_dose": 1832589.0,
+    "total_doses": 6780816.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 269632.0
   },
   {
-    "date":"2021-06-16",
-    "first_dose":5114755.0,
-    "second_dose":1889028.0,
-    "total_doses":7003783.0,
-    "third_dose":0.0,
-    "daily_vaccinations":222967.0
+    "date": "2021-06-16",
+    "first_dose": 5114755.0,
+    "second_dose": 1889028.0,
+    "total_doses": 7003783.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 222967.0
   },
   {
-    "date":"2021-06-17",
-    "first_dose":5252531.0,
-    "second_dose":1967137.0,
-    "total_doses":7219668.0,
-    "third_dose":0.0,
-    "daily_vaccinations":215885.0
+    "date": "2021-06-17",
+    "first_dose": 5252531.0,
+    "second_dose": 1967137.0,
+    "total_doses": 7219668.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 215885.0
   },
   {
-    "date":"2021-06-18",
-    "first_dose":5434119.0,
-    "second_dose":2048964.0,
-    "total_doses":7483083.0,
-    "third_dose":0.0,
-    "daily_vaccinations":263415.0
+    "date": "2021-06-18",
+    "first_dose": 5434119.0,
+    "second_dose": 2048964.0,
+    "total_doses": 7483083.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 263415.0
   },
   {
-    "date":"2021-06-19",
-    "first_dose":5486092.0,
-    "second_dose":2101086.0,
-    "total_doses":7587178.0,
-    "third_dose":0.0,
-    "daily_vaccinations":104095.0
+    "date": "2021-06-19",
+    "first_dose": 5486092.0,
+    "second_dose": 2101086.0,
+    "total_doses": 7587178.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 104095.0
   },
   {
-    "date":"2021-06-20",
-    "first_dose":0.0,
-    "second_dose":0.0,
-    "total_doses":0.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
+    "date": "2021-06-20",
+    "first_dose": 0.0,
+    "second_dose": 0.0,
+    "total_doses": 0.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
   },
   {
-    "date":"2021-06-21",
-    "first_dose":5678848.0,
-    "second_dose":2227848.0,
-    "total_doses":7906696.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
+    "date": "2021-06-21",
+    "first_dose": 5678848.0,
+    "second_dose": 2227848.0,
+    "total_doses": 7906696.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
   },
   {
-    "date":"2021-06-22",
-    "first_dose":5844521.0,
-    "second_dose":2303814.0,
-    "total_doses":8148335.0,
-    "third_dose":0.0,
-    "daily_vaccinations":241639.0
+    "date": "2021-06-22",
+    "first_dose": 5844521.0,
+    "second_dose": 2303814.0,
+    "total_doses": 8148335.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 241639.0
   },
   {
-    "date":"2021-06-23",
-    "first_dose":6017424.0,
-    "second_dose":2382896.0,
-    "total_doses":8400320.0,
-    "third_dose":0.0,
-    "daily_vaccinations":251985.0
+    "date": "2021-06-23",
+    "first_dose": 6017424.0,
+    "second_dose": 2382896.0,
+    "total_doses": 8400320.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 251985.0
   },
   {
-    "date":"2021-06-24",
-    "first_dose":6206353.0,
-    "second_dose":2451070.0,
-    "total_doses":8657423.0,
-    "third_dose":0.0,
-    "daily_vaccinations":257103.0
+    "date": "2021-06-24",
+    "first_dose": 6206353.0,
+    "second_dose": 2451070.0,
+    "total_doses": 8657423.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 257103.0
   },
   {
-    "date":"2021-06-25",
-    "first_dose":6435308.0,
-    "second_dose":2546170.0,
-    "total_doses":8981478.0,
-    "third_dose":0.0,
-    "daily_vaccinations":324055.0
+    "date": "2021-06-25",
+    "first_dose": 6435308.0,
+    "second_dose": 2546170.0,
+    "total_doses": 8981478.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 324055.0
   },
   {
-    "date":"2021-06-26",
-    "first_dose":6475826.0,
-    "second_dose":2579315.0,
-    "total_doses":9055141.0,
-    "third_dose":0.0,
-    "daily_vaccinations":73663.0
+    "date": "2021-06-26",
+    "first_dose": 6475826.0,
+    "second_dose": 2579315.0,
+    "total_doses": 9055141.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 73663.0
   },
   {
-    "date":"2021-06-27",
-    "first_dose":6537851.0,
-    "second_dose":2609662.0,
-    "total_doses":9147513.0,
-    "third_dose":0.0,
-    "daily_vaccinations":92372.0
+    "date": "2021-06-27",
+    "first_dose": 6537851.0,
+    "second_dose": 2609662.0,
+    "total_doses": 9147513.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 92372.0
   },
   {
-    "date":"2021-06-28",
-    "first_dose":6721038.0,
-    "second_dose":2695394.0,
-    "total_doses":9416432.0,
-    "third_dose":0.0,
-    "daily_vaccinations":268919.0
+    "date": "2021-06-28",
+    "first_dose": 6721038.0,
+    "second_dose": 2695394.0,
+    "total_doses": 9416432.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 268919.0
   },
   {
-    "date":"2021-06-29",
-    "first_dose":6910169.0,
-    "second_dose":2762537.0,
-    "total_doses":9672706.0,
-    "third_dose":0.0,
-    "daily_vaccinations":256274.0
+    "date": "2021-06-29",
+    "first_dose": 6910169.0,
+    "second_dose": 2762537.0,
+    "total_doses": 9672706.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 256274.0
   },
   {
-    "date":"2021-06-30",
-    "first_dose":7110854.0,
-    "second_dose":2816844.0,
-    "total_doses":9927698.0,
-    "third_dose":0.0,
-    "daily_vaccinations":254992.0
+    "date": "2021-06-30",
+    "first_dose": 7110854.0,
+    "second_dose": 2816844.0,
+    "total_doses": 9927698.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 254992.0
   },
   {
-    "date":"2021-07-01",
-    "first_dose":7364585.0,
-    "second_dose":2862598.0,
-    "total_doses":10227183.0,
-    "third_dose":0.0,
-    "daily_vaccinations":299485.0
+    "date": "2021-07-01",
+    "first_dose": 7364585.0,
+    "second_dose": 2862598.0,
+    "total_doses": 10227183.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 299485.0
   },
   {
-    "date":"2021-07-02",
-    "first_dose":0.0,
-    "second_dose":0.0,
-    "total_doses":0.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
+    "date": "2021-07-02",
+    "first_dose": 0.0,
+    "second_dose": 0.0,
+    "total_doses": 0.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
   },
   {
-    "date":"2021-07-03",
-    "first_dose":7721150.0,
-    "second_dose":2949747.0,
-    "total_doses":10670897.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
+    "date": "2021-07-03",
+    "first_dose": 7721150.0,
+    "second_dose": 2949747.0,
+    "total_doses": 10670897.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
   },
   {
-    "date":"2021-07-04",
-    "first_dose":7804654.0,
-    "second_dose":2973094.0,
-    "total_doses":10777748.0,
-    "third_dose":0.0,
-    "daily_vaccinations":106851.0
+    "date": "2021-07-04",
+    "first_dose": 7804654.0,
+    "second_dose": 2973094.0,
+    "total_doses": 10777748.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 106851.0
   },
   {
-    "date":"2021-07-05",
-    "first_dose":8022029.0,
-    "second_dose":3036361.0,
-    "total_doses":11058390.0,
-    "third_dose":0.0,
-    "daily_vaccinations":280642.0
+    "date": "2021-07-05",
+    "first_dose": 8022029.0,
+    "second_dose": 3036361.0,
+    "total_doses": 11058390.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 280642.0
   },
   {
-    "date":"2021-07-06",
-    "first_dose":8245297.0,
-    "second_dose":3082746.0,
-    "total_doses":11328043.0,
-    "third_dose":0.0,
-    "daily_vaccinations":269653.0
+    "date": "2021-07-06",
+    "first_dose": 8245297.0,
+    "second_dose": 3082746.0,
+    "total_doses": 11328043.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 269653.0
   },
   {
-    "date":"2021-07-07",
-    "first_dose":8494230.0,
-    "second_dose":3125388.0,
-    "total_doses":11619618.0,
-    "third_dose":0.0,
-    "daily_vaccinations":291575.0
+    "date": "2021-07-07",
+    "first_dose": 8494230.0,
+    "second_dose": 3125388.0,
+    "total_doses": 11619618.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 291575.0
   },
   {
-    "date":"2021-07-08",
-    "first_dose":8800155.0,
-    "second_dose":3175841.0,
-    "total_doses":11975996.0,
-    "third_dose":0.0,
-    "daily_vaccinations":356378.0
+    "date": "2021-07-08",
+    "first_dose": 8800155.0,
+    "second_dose": 3175841.0,
+    "total_doses": 11975996.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 356378.0
   },
   {
-    "date":"2021-07-09",
-    "first_dose":9130526.0,
-    "second_dose":3245378.0,
-    "total_doses":12375904.0,
-    "third_dose":0.0,
-    "daily_vaccinations":399908.0
+    "date": "2021-07-09",
+    "first_dose": 9130526.0,
+    "second_dose": 3245378.0,
+    "total_doses": 12375904.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 399908.0
   },
   {
-    "date":"2021-07-10",
-    "first_dose":9213598.0,
-    "second_dose":3255590.0,
-    "total_doses":12469188.0,
-    "third_dose":0.0,
-    "daily_vaccinations":93284.0
+    "date": "2021-07-10",
+    "first_dose": 9213598.0,
+    "second_dose": 3255590.0,
+    "total_doses": 12469188.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 93284.0
   },
   {
-    "date":"2021-07-11",
-    "first_dose":9301407.0,
-    "second_dose":3267806.0,
-    "total_doses":12569213.0,
-    "third_dose":0.0,
-    "daily_vaccinations":100025.0
+    "date": "2021-07-11",
+    "first_dose": 9301407.0,
+    "second_dose": 3267806.0,
+    "total_doses": 12569213.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 100025.0
   },
   {
-    "date":"2021-07-12",
-    "first_dose":9598949.0,
-    "second_dose":3309244.0,
-    "total_doses":12908193.0,
-    "third_dose":0.0,
-    "daily_vaccinations":338980.0
+    "date": "2021-07-12",
+    "first_dose": 9598949.0,
+    "second_dose": 3309244.0,
+    "total_doses": 12908193.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 338980.0
   },
   {
-    "date":"2021-07-13",
-    "first_dose":9888124.0,
-    "second_dose":3342557.0,
-    "total_doses":13230681.0,
-    "third_dose":0.0,
-    "daily_vaccinations":322488.0
+    "date": "2021-07-13",
+    "first_dose": 9888124.0,
+    "second_dose": 3342557.0,
+    "total_doses": 13230681.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 322488.0
   },
   {
-    "date":"2021-07-14",
-    "first_dose":10163340.0,
-    "second_dose":3370377.0,
-    "total_doses":13533717.0,
-    "third_dose":0.0,
-    "daily_vaccinations":303036.0
+    "date": "2021-07-14",
+    "first_dose": 10163340.0,
+    "second_dose": 3370377.0,
+    "total_doses": 13533717.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 303036.0
   },
   {
-    "date":"2021-07-15",
-    "first_dose":10424355.0,
-    "second_dose":3398430.0,
-    "total_doses":13822785.0,
-    "third_dose":0.0,
-    "daily_vaccinations":289068.0
+    "date": "2021-07-15",
+    "first_dose": 10424355.0,
+    "second_dose": 3398430.0,
+    "total_doses": 13822785.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 289068.0
   },
   {
-    "date":"2021-07-16",
-    "first_dose":10697578.0,
-    "second_dose":3432911.0,
-    "total_doses":14130489.0,
-    "third_dose":0.0,
-    "daily_vaccinations":307704.0
+    "date": "2021-07-16",
+    "first_dose": 10697578.0,
+    "second_dose": 3432911.0,
+    "total_doses": 14130489.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 307704.0
   },
   {
-    "date":"2021-07-17",
-    "first_dose":10780432.0,
-    "second_dose":3443330.0,
-    "total_doses":14223762.0,
-    "third_dose":0.0,
-    "daily_vaccinations":93273.0
+    "date": "2021-07-17",
+    "first_dose": 10780432.0,
+    "second_dose": 3443330.0,
+    "total_doses": 14223762.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 93273.0
   },
   {
-    "date":"2021-07-18",
-    "first_dose":10850099.0,
-    "second_dose":3448497.0,
-    "total_doses":14298596.0,
-    "third_dose":0.0,
-    "daily_vaccinations":74834.0
+    "date": "2021-07-18",
+    "first_dose": 10850099.0,
+    "second_dose": 3448497.0,
+    "total_doses": 14298596.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 74834.0
   },
   {
-    "date":"2021-07-19",
-    "first_dose":11067518.0,
-    "second_dose":3479726.0,
-    "total_doses":14547244.0,
-    "third_dose":0.0,
-    "daily_vaccinations":248648.0
+    "date": "2021-07-19",
+    "first_dose": 11067518.0,
+    "second_dose": 3479726.0,
+    "total_doses": 14547244.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 248648.0
   },
   {
-    "date":"2021-07-20",
-    "first_dose":11292579.0,
-    "second_dose":3512541.0,
-    "total_doses":14805120.0,
-    "third_dose":0.0,
-    "daily_vaccinations":257876.0
+    "date": "2021-07-20",
+    "first_dose": 11292579.0,
+    "second_dose": 3512541.0,
+    "total_doses": 14805120.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 257876.0
   },
   {
-    "date":"2021-07-21",
-    "first_dose":11538866.0,
-    "second_dose":3545830.0,
-    "total_doses":15084696.0,
-    "third_dose":0.0,
-    "daily_vaccinations":279576.0
-  },
-  {
-    "date":"2021-07-22",
-    "first_dose":11805180.0,
-    "second_dose":3583759.0,
-    "total_doses":15388939.0,
-    "third_dose":0.0,
-    "daily_vaccinations":304243.0
-  },
-  {
-    "date":"2021-07-23",
-    "first_dose":12109424.0,
-    "second_dose":3632394.0,
-    "total_doses":15741818.0,
-    "third_dose":0.0,
-    "daily_vaccinations":352879.0
-  },
-  {
-    "date":"2021-07-24",
-    "first_dose":12226845.0,
-    "second_dose":3642999.0,
-    "total_doses":15869844.0,
-    "third_dose":0.0,
-    "daily_vaccinations":128026.0
-  },
-  {
-    "date":"2021-07-25",
-    "first_dose":12307788.0,
-    "second_dose":3652990.0,
-    "total_doses":15960778.0,
-    "third_dose":0.0,
-    "daily_vaccinations":90934.0
-  },
-  {
-    "date":"2021-07-27",
-    "first_dose":12858570.0,
-    "second_dose":3732759.0,
-    "total_doses":16591329.0,
-    "third_dose":0.0,
-    "daily_vaccinations":630551.0
-  },
-  {
-    "date":"2021-07-28",
-    "first_dose":12858570.0,
-    "second_dose":3732759.0,
-    "total_doses":16591329.0,
-    "third_dose":0.0,
-    "daily_vaccinations":0.0
-  },
-  {
-    "date":"2021-07-29",
-    "first_dose":13225233.0,
-    "second_dose":3786244.0,
-    "total_doses":17011477.0,
-    "third_dose":0.0,
-    "daily_vaccinations":420148.0
-  },
-  {
-    "date":"2021-07-30",
-    "first_dose":13640179.0,
-    "second_dose":3851453.0,
-    "total_doses":17491632.0,
-    "third_dose":0.0,
-    "daily_vaccinations":480155.0
-  },
-  {
-    "date":"2021-07-31",
-    "first_dose":13802916.0,
-    "second_dose":3883058.0,
-    "total_doses":17685974.0,
-    "third_dose":0.0,
-    "daily_vaccinations":194342.0
-  },
-  {
-    "date":"2021-08-01",
-    "first_dose":13955087.0,
-    "second_dose":3911439.0,
-    "total_doses":17866526.0,
-    "third_dose":0.0,
-    "daily_vaccinations":180552.0
-  },
-  {
-    "date":"2021-08-02",
-    "first_dose":14207477.0,
-    "second_dose":3991348.0,
-    "total_doses":18198825.0,
-    "third_dose":0.0,
-    "daily_vaccinations":332299.0
-  },
-  {
-    "date":"2021-08-03",
-    "first_dose":14504923.0,
-    "second_dose":4086494.0,
-    "total_doses":18721566.0,
-    "third_dose":130149.0,
-    "daily_vaccinations":522741.0
+    "date": "2021-07-21",
+    "first_dose": 11538866.0,
+    "second_dose": 3545830.0,
+    "total_doses": 15084696.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 279576.0
+  },
+  {
+    "date": "2021-07-22",
+    "first_dose": 11805180.0,
+    "second_dose": 3583759.0,
+    "total_doses": 15388939.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 304243.0
+  },
+  {
+    "date": "2021-07-23",
+    "first_dose": 12109424.0,
+    "second_dose": 3632394.0,
+    "total_doses": 15741818.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 352879.0
+  },
+  {
+    "date": "2021-07-24",
+    "first_dose": 12226845.0,
+    "second_dose": 3642999.0,
+    "total_doses": 15869844.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 128026.0
+  },
+  {
+    "date": "2021-07-25",
+    "first_dose": 12307788.0,
+    "second_dose": 3652990.0,
+    "total_doses": 15960778.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 90934.0
+  },
+  {
+    "date": "2021-07-27",
+    "first_dose": 12858570.0,
+    "second_dose": 3732759.0,
+    "total_doses": 16591329.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 630551.0
+  },
+  {
+    "date": "2021-07-28",
+    "first_dose": 12858570.0,
+    "second_dose": 3732759.0,
+    "total_doses": 16591329.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 0.0
+  },
+  {
+    "date": "2021-07-29",
+    "first_dose": 13225233.0,
+    "second_dose": 3786244.0,
+    "total_doses": 17011477.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 420148.0
+  },
+  {
+    "date": "2021-07-30",
+    "first_dose": 13640179.0,
+    "second_dose": 3851453.0,
+    "total_doses": 17491632.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 480155.0
+  },
+  {
+    "date": "2021-07-31",
+    "first_dose": 13802916.0,
+    "second_dose": 3883058.0,
+    "total_doses": 17685974.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 194342.0
+  },
+  {
+    "date": "2021-08-01",
+    "first_dose": 13955087.0,
+    "second_dose": 3911439.0,
+    "total_doses": 17866526.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 180552.0
+  },
+  {
+    "date": "2021-08-02",
+    "first_dose": 14207477.0,
+    "second_dose": 3991348.0,
+    "total_doses": 18198825.0,
+    "third_dose": 0.0,
+    "daily_vaccinations": 332299.0
+  },
+  {
+    "date": "2021-08-03",
+    "first_dose": 14504923.0,
+    "second_dose": 4086494.0,
+    "total_doses": 18721566.0,
+    "third_dose": 130149.0,
+    "daily_vaccinations": 522741.0,
+    "data_anomaly": "เริ่มนับวัคซีนเข็ม 3 และวัคซีน Johnson & Johnson กับ Sinopharm"
   }
 ]
