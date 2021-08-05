@@ -3,1004 +3,311 @@
   "data": [
     {
       "province": "กรุงเทพมหานคร",
-      "AstraZeneca": 3828216,
-      "Johnson & Johnson": 1741,
-      "Sinopharm": 598080,
-      "Sinovac": 1986283,
-      "total_doses": 0,
-      ">80": 120000,
-      "61-80": 1077000,
-      "41-60": 2349000,
-      "21-40": 2729000,
-      "18-20": 138000
+      "total_2nd_dose": 1143253
     },
     {
       "province": "สมุทรปราการ",
-      "AstraZeneca": 452711,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 47495,
-      "Sinovac": 240571,
-      "total_doses": 0,
-      ">80": 6000,
-      "61-80": 99000,
-      "41-60": 293000,
-      "21-40": 331000,
-      "18-20": 12000
+      "total_2nd_dose": 113152
     },
     {
       "province": "นนทบุรี",
-      "AstraZeneca": 321546,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 23808,
-      "Sinovac": 354999,
-      "total_doses": 0,
-      ">80": 8000,
-      "61-80": 105000,
-      "41-60": 287000,
-      "21-40": 283000,
-      "18-20": 15000
+      "total_2nd_dose": 176341
     },
     {
       "province": "ปทุมธานี",
-      "AstraZeneca": 239104,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 85062,
-      "Sinovac": 165409,
-      "total_doses": 0,
-      ">80": 5984,
-      "61-80": 85689,
-      "41-60": 191364,
-      "21-40": 190095,
-      "18-20": 16265
+      "total_2nd_dose": 90409
     },
     {
       "province": "พระนครศรีอยุธยา",
-      "AstraZeneca": 65732,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 23871,
-      "Sinovac": 61052,
-      "total_doses": 0,
-      ">80": 3380,
-      "61-80": 42584,
-      "41-60": 57630,
-      "21-40": 45446,
-      "18-20": 1587
+      "total_2nd_dose": 4231633
     },
     {
       "province": "อ่างทอง",
-      "AstraZeneca": 16053,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 329,
-      "Sinovac": 28976,
-      "total_doses": 0,
-      ">80": 1095,
-      "61-80": 14767,
-      "41-60": 19080,
-      "21-40": 9920,
-      "18-20": 493
+      "total_2nd_dose": 11375
     },
     {
       "province": "ลพบุรี",
-      "AstraZeneca": 26364,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 8921,
-      "Sinovac": 55994,
-      "total_doses": 0,
-      ">80": 1884,
-      "61-80": 23821,
-      "41-60": 32178,
-      "21-40": 32496,
-      "18-20": 882
+      "total_2nd_dose": 21957
     },
     {
       "province": "สิงห์บุรี",
-      "AstraZeneca": 16350,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 3731,
-      "Sinovac": 28495,
-      "total_doses": 0,
-      ">80": 1280,
-      "61-80": 16366,
-      "41-60": 19259,
-      "21-40": 11097,
-      "18-20": 572
+      "total_2nd_dose": 10418
     },
     {
       "province": "ชัยนาท",
-      "AstraZeneca": 13263,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 876,
-      "Sinovac": 22777,
-      "total_doses": 0,
-      ">80": 853,
-      "61-80": 12327,
-      "41-60": 14659,
-      "21-40": 8833,
-      "18-20": 241
+      "total_2nd_dose": 7299
     },
     {
       "province": "สระบุรี",
-      "AstraZeneca": 31845,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 31401,
-      "Sinovac": 82257,
-      "total_doses": 0,
-      ">80": 2269,
-      "61-80": 31986,
-      "41-60": 55537,
-      "21-40": 53418,
-      "18-20": 2241
+      "total_2nd_dose": 35921
     },
     {
       "province": "ชลบุรี",
-      "AstraZeneca": 252259,
-      "Johnson & Johnson": 1093,
-      "Sinopharm": 92092,
-      "Sinovac": 299538,
-      "total_doses": 0,
-      ">80": 7000,
-      "61-80": 101000,
-      "41-60": 243000,
-      "21-40": 282000,
-      "18-20": 12000
+      "total_2nd_dose": 149345
     },
     {
       "province": "ระยอง",
-      "AstraZeneca": 77200,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 44874,
-      "Sinovac": 107210,
-      "total_doses": 0,
-      ">80": 2681,
-      "61-80": 36569,
-      "41-60": 86447,
-      "21-40": 100121,
-      "18-20": 3426
+      "total_2nd_dose": 48095
     },
     {
       "province": "จันทบุรี",
-      "AstraZeneca": 52335,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 2733,
-      "Sinovac": 77082,
-      "total_doses": 0,
-      ">80": 2167,
-      "61-80": 28356,
-      "41-60": 53452,
-      "21-40": 46434,
-      "18-20": 2131
+      "total_2nd_dose": 4231633
     },
     {
       "province": "ตราด",
-      "AstraZeneca": 17553,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 3767,
-      "Sinovac": 26444,
-      "total_doses": 0,
-      ">80": 947,
-      "61-80": 11628,
-      "41-60": 19723,
-      "21-40": 14877,
-      "18-20": 586
+      "total_2nd_dose": 8806
     },
     {
       "province": "ฉะเชิงเทรา",
-      "AstraZeneca": 174442,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 12211,
-      "Sinovac": 80145,
-      "total_doses": 0,
-      ">80": 3997,
-      "61-80": 48680,
-      "41-60": 104759,
-      "21-40": 104937,
-      "18-20": 4403
+      "total_2nd_dose": 30124
     },
     {
       "province": "ปราจีนบุรี",
-      "AstraZeneca": 24853,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 17278,
-      "Sinovac": 62526,
-      "total_doses": 0,
-      ">80": 2057,
-      "61-80": 26290,
-      "41-60": 40119,
-      "21-40": 35138,
-      "18-20": 1031
+      "total_2nd_dose": 28154
     },
     {
       "province": "นครนายก",
-      "AstraZeneca": 19561,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 1160,
-      "Sinovac": 36073,
-      "total_doses": 0,
-      ">80": 1400,
-      "61-80": 17135,
-      "41-60": 18939,
-      "21-40": 17167,
-      "18-20": 2144
+      "total_2nd_dose": 14714
     },
     {
       "province": "สระแก้ว",
-      "AstraZeneca": 50631,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 398,
-      "Sinovac": 61153,
-      "total_doses": 0,
-      ">80": 1000,
-      "61-80": 19363,
-      "41-60": 48442,
-      "21-40": 41335,
-      "18-20": 2015
+      "total_2nd_dose": 21905
     },
     {
       "province": "ราชบุรี",
-      "AstraZeneca": 43644,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 5603,
-      "Sinovac": 64754,
-      "total_doses": 0,
-      ">80": 2576,
-      "61-80": 33440,
-      "41-60": 43681,
-      "21-40": 32714,
-      "18-20": 1572
+      "total_2nd_dose": 23773
     },
     {
       "province": "กาญจนบุรี",
-      "AstraZeneca": 30497,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 2538,
-      "Sinovac": 52438,
-      "total_doses": 0,
-      ">80": 1065,
-      "61-80": 16877,
-      "41-60": 33762,
-      "21-40": 32736,
-      "18-20": 1021
+      "total_2nd_dose": 20594
     },
     {
       "province": "สุพรรณบุรี",
-      "AstraZeneca": 38731,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 4105,
-      "Sinovac": 66799,
-      "total_doses": 0,
-      ">80": 2019,
-      "61-80": 27877,
-      "41-60": 45915,
-      "21-40": 32316,
-      "18-20": 1500
+      "total_2nd_dose": 25385
     },
     {
       "province": "นครปฐม",
-      "AstraZeneca": 112299,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 29827,
-      "Sinovac": 87215,
-      "total_doses": 0,
-      ">80": 5002,
-      "61-80": 52863,
-      "41-60": 80114,
-      "21-40": 82706,
-      "18-20": 8551
+      "total_2nd_dose": 40338
     },
     {
       "province": "สมุทรสาคร",
-      "AstraZeneca": 165501,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 5522,
-      "Sinovac": 240562,
-      "total_doses": 0,
-      ">80": 3411,
-      "61-80": 55881,
-      "41-60": 175319,
-      "21-40": 169289,
-      "18-20": 7640
+      "total_2nd_dose": 125168
     },
     {
       "province": "สมุทรสงคราม",
-      "AstraZeneca": 12828,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 2924,
-      "Sinovac": 25882,
-      "total_doses": 0,
-      ">80": 1094,
-      "61-80": 12973,
-      "41-60": 17172,
-      "21-40": 9985,
-      "18-20": 372
+      "total_2nd_dose": 9668
     },
     {
       "province": "เพชรบุรี",
-      "AstraZeneca": 59933,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 4503,
-      "Sinovac": 81045,
-      "total_doses": 0,
-      ">80": 2303,
-      "61-80": 32498,
-      "41-60": 60285,
-      "21-40": 47868,
-      "18-20": 2504
+      "total_2nd_dose": 32101
     },
     {
       "province": "ประจวบคีรีขันธ์",
-      "AstraZeneca": 41494,
-      "Johnson & Johnson": 474,
-      "Sinopharm": 9927,
-      "Sinovac": 86396,
-      "total_doses": 0,
-      ">80": 2303,
-      "61-80": 32498,
-      "41-60": 60285,
-      "21-40": 47868,
-      "18-20": 2504
+      "total_2nd_dose": 35127
     },
     {
       "province": "เชียงใหม่",
-      "AstraZeneca": 117670,
-      "Johnson & Johnson": 527,
-      "Sinopharm": 20348,
-      "Sinovac": 252735,
-      "total_doses": 0,
-      ">80": 6593,
-      "61-80": 104288,
-      "41-60": 150620,
-      "21-40": 124882,
-      "18-20": 4811
+      "total_2nd_dose": 99774
     },
     {
       "province": "ลำพูน",
-      "AstraZeneca": 17668,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 3083,
-      "Sinovac": 32753,
-      "total_doses": 0,
-      ">80": 939,
-      "61-80": 18141,
-      "41-60": 21089,
-      "21-40": 12986,
-      "18-20": 334
+      "total_2nd_dose": 10199
     },
     {
       "province": "ลำปาง",
-      "AstraZeneca": 21039,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 4501,
-      "Sinovac": 47727,
-      "total_doses": 0,
-      ">80": 1286,
-      "61-80": 22665,
-      "41-60": 31504,
-      "21-40": 17267,
-      "18-20": 535
+      "total_2nd_dose": 16885
     },
     {
       "province": "อุตรดิตถ์",
-      "AstraZeneca": 20517,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 631,
-      "Sinovac": 34121,
-      "total_doses": 0,
-      ">80": 812,
-      "61-80": 13843,
-      "41-60": 22991,
-      "21-40": 16977,
-      "18-20": 639
+      "total_2nd_dose": 13963
     },
     {
       "province": "แพร่",
-      "AstraZeneca": 17842,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 1473,
-      "Sinovac": 30407,
-      "total_doses": 0,
-      ">80": 797,
-      "61-80": 16208,
-      "41-60": 21222,
-      "21-40": 10951,
-      "18-20": 540
+      "total_2nd_dose": 9984
     },
     {
       "province": "น่าน",
-      "AstraZeneca": 24175,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 3261,
-      "Sinovac": 35298,
-      "total_doses": 0,
-      ">80": 1089,
-      "61-80": 19310,
-      "41-60": 25724,
-      "21-40": 15885,
-      "18-20": 715
+      "total_2nd_dose": 10135
     },
     {
       "province": "พะเยา",
-      "AstraZeneca": 23618,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 615,
-      "Sinovac": 32147,
-      "total_doses": 0,
-      ">80": 464,
-      "61-80": 12166,
-      "41-60": 26441,
-      "21-40": 16687,
-      "18-20": 616
+      "total_2nd_dose": 13713
     },
     {
       "province": "เชียงราย",
-      "AstraZeneca": 92942,
-      "Johnson & Johnson": 14,
-      "Sinopharm": 4947,
-      "Sinovac": 104213,
-      "total_doses": 0,
-      ">80": 3243,
-      "61-80": 61142,
-      "41-60": 74918,
-      "21-40": 60808,
-      "18-20": 1959
+      "total_2nd_dose": 41106
     },
     {
       "province": "แม่ฮ่องสอน",
-      "AstraZeneca": 10055,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 0,
-      "Sinovac": 20569,
-      "total_doses": 0,
-      ">80": 263,
-      "61-80": 4792,
-      "41-60": 12147,
-      "21-40": 13139,
-      "18-20": 280
+      "total_2nd_dose": 8324
     },
     {
       "province": "นครสวรรค์",
-      "AstraZeneca": 38119,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 5597,
-      "Sinovac": 69396,
-      "total_doses": 0,
-      ">80": 2517,
-      "61-80": 33009,
-      "41-60": 43104,
-      "21-40": 33393,
-      "18-20": 1058
+      "total_2nd_dose": 25974
     },
     {
       "province": "อุทัยธานี",
-      "AstraZeneca": 18081,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 180,
-      "Sinovac": 32434,
-      "total_doses": 0,
-      ">80": 1117,
-      "61-80": 14882,
-      "41-60": 22431,
-      "21-40": 11826,
-      "18-20": 435
+      "total_2nd_dose": 11370
     },
     {
       "province": "กำแพงเพชร",
-      "AstraZeneca": 25505,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 2,
-      "Sinovac": 42659,
-      "total_doses": 0,
-      ">80": 900,
-      "61-80": 16262,
-      "41-60": 30486,
-      "21-40": 19828,
-      "18-20": 676
+      "total_2nd_dose": 14063
     },
     {
       "province": "ตาก",
-      "AstraZeneca": 46829,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 96,
-      "Sinovac": 130795,
-      "total_doses": 0,
-      ">80": 4124,
-      "61-80": 24050,
-      "41-60": 75180,
-      "21-40": 69492,
-      "18-20": 4807
+      "total_2nd_dose": 59234
     },
     {
       "province": "สุโขทัย",
-      "AstraZeneca": 22757,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 0,
-      "Sinovac": 46277,
-      "total_doses": 0,
-      ">80": 1357,
-      "61-80": 23866,
-      "41-60": 27851,
-      "21-40": 15429,
-      "18-20": 527
+      "total_2nd_dose": 17095
     },
     {
       "province": "พิษณุโลก",
-      "AstraZeneca": 37467,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 5645,
-      "Sinovac": 96649,
-      "total_doses": 0,
-      ">80": 2639,
-      "61-80": 41082,
-      "41-60": 52355,
-      "21-40": 42197,
-      "18-20": 1469
+      "total_2nd_dose": 32198
     },
     {
       "province": "พิจิตร",
-      "AstraZeneca": 22197,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 3291,
-      "Sinovac": 27162,
-      "total_doses": 0,
-      ">80": 1124,
-      "61-80": 16677,
-      "41-60": 22122,
-      "21-40": 12497,
-      "18-20": 224
+      "total_2nd_dose": 12410
     },
     {
       "province": "เพชรบูรณ์",
-      "AstraZeneca": 50674,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 530,
-      "Sinovac": 86061,
-      "total_doses": 0,
-      ">80": 1758,
-      "61-80": 35541,
-      "41-60": 61093,
-      "21-40": 37539,
-      "18-20": 1300
+      "total_2nd_dose": 30577
     },
     {
       "province": "นครราชสีมา",
-      "AstraZeneca": 91640,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 27999,
-      "Sinovac": 353315,
-      "total_doses": 0,
-      ">80": 5602,
-      "61-80": 83060,
-      "41-60": 197549,
-      "21-40": 178093,
-      "18-20": 8449
+      "total_2nd_dose": 137430
     },
     {
       "province": "บุรีรัมย์",
-      "AstraZeneca": 129066,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 822,
-      "Sinovac": 327683,
-      "total_doses": 0,
-      ">80": 4027,
-      "61-80": 69386,
-      "41-60": 203930,
-      "21-40": 164430,
-      "18-20": 15690
+      "total_2nd_dose": 130423
     },
     {
       "province": "สุรินทร์",
-      "AstraZeneca": 52026,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 2455,
-      "Sinovac": 88358,
-      "total_doses": 0,
-      ">80": 1967,
-      "61-80": 30592,
-      "41-60": 65732,
-      "21-40": 43008,
-      "18-20": 1528
+      "total_2nd_dose": 30894
     },
     {
       "province": "ศรีสะเกษ",
-      "AstraZeneca": 55546,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 4913,
-      "Sinovac": 105469,
-      "total_doses": 0,
-      ">80": 2451,
-      "61-80": 40057,
-      "41-60": 78028,
-      "21-40": 43835,
-      "18-20": 1530
+      "total_2nd_dose": 33426
     },
     {
       "province": "อุบลราชธานี",
-      "AstraZeneca": 71739,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 6846,
-      "Sinovac": 133673,
-      "total_doses": 0,
-      ">80": 2230,
-      "61-80": 43855,
-      "41-60": 89832,
-      "21-40": 73079,
-      "18-20": 3213
+      "total_2nd_dose": 43974
     },
     {
       "province": "ยโสธร",
-      "AstraZeneca": 19901,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 0,
-      "Sinovac": 35042,
-      "total_doses": 0,
-      ">80": 445,
-      "61-80": 11085,
-      "41-60": 25846,
-      "21-40": 16884,
-      "18-20": 671
+      "total_2nd_dose": 10897
     },
     {
       "province": "ชัยภูมิ",
-      "AstraZeneca": 36940,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 2675,
-      "Sinovac": 77485,
-      "total_doses": 0,
-      ">80": 1273,
-      "61-80": 26509,
-      "41-60": 55501,
-      "21-40": 32724,
-      "18-20": 1079
+      "total_2nd_dose": 25238
     },
     {
       "province": "อำนาจเจริญ",
-      "AstraZeneca": 27058,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 0,
-      "Sinovac": 29880,
-      "total_doses": 0,
-      ">80": 485,
-      "61-80": 10056,
-      "41-60": 26730,
-      "21-40": 18729,
-      "18-20": 937
+      "total_2nd_dose": 9986
     },
     {
       "province": "บึงกาฬ",
-      "AstraZeneca": 19833,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 156,
-      "Sinovac": 30870,
-      "total_doses": 0,
-      ">80": 267,
-      "61-80": 7733,
-      "41-60": 23605,
-      "21-40": 18340,
-      "18-20": 911
+      "total_2nd_dose": 9844
     },
     {
       "province": "หนองบัวลำภู",
-      "AstraZeneca": 19150,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 0,
-      "Sinovac": 33298,
-      "total_doses": 0,
-      ">80": 212,
-      "61-80": 7502,
-      "41-60": 25885,
-      "21-40": 18113,
-      "18-20": 730
+      "total_2nd_dose": 8620
     },
     {
       "province": "ขอนแก่น",
-      "AstraZeneca": 65815,
-      "Johnson & Johnson": 215,
-      "Sinopharm": 11184,
-      "Sinovac": 122220,
-      "total_doses": 0,
-      ">80": 2538,
-      "61-80": 40167,
-      "41-60": 80430,
-      "21-40": 72588,
-      "18-20": 3659
+      "total_2nd_dose": 45512
     },
     {
       "province": "อุดรธานี",
-      "AstraZeneca": 66698,
-      "Johnson & Johnson": 188,
-      "Sinopharm": 5262,
-      "Sinovac": 124025,
-      "total_doses": 0,
-      ">80": 1716,
-      "61-80": 33913,
-      "41-60": 87943,
-      "21-40": 69103,
-      "18-20": 3402
+      "total_2nd_dose": 49371
     },
     {
       "province": "เลย",
-      "AstraZeneca": 31133,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 1146,
-      "Sinovac": 53329,
-      "total_doses": 0,
-      ">80": 653,
-      "61-80": 15542,
-      "41-60": 40679,
-      "21-40": 27719,
-      "18-20": 1004
+      "total_2nd_dose": 18743
     },
     {
       "province": "หนองคาย",
-      "AstraZeneca": 58750,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 363,
-      "Sinovac": 49149,
-      "total_doses": 0,
-      ">80": 971,
-      "61-80": 20174,
-      "41-60": 49147,
-      "21-40": 35913,
-      "18-20": 2050
+      "total_2nd_dose": 20941
     },
     {
       "province": "มหาสารคาม",
-      "AstraZeneca": 36112,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 324,
-      "Sinovac": 68467,
-      "total_doses": 0,
-      ">80": 993,
-      "61-80": 23431,
-      "41-60": 49436,
-      "21-40": 29611,
-      "18-20": 1422
+      "total_2nd_dose": 21365
     },
     {
       "province": "ร้อยเอ็ด",
-      "AstraZeneca": 42353,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 3910,
-      "Sinovac": 78808,
-      "total_doses": 0,
-      ">80": 1025,
-      "61-80": 23431,
-      "41-60": 57112,
-      "21-40": 41669,
-      "18-20": 1822
+      "total_2nd_dose": 4231633
     },
     {
       "province": "กาฬสินธุ์",
-      "AstraZeneca": 29010,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 1315,
-      "Sinovac": 48056,
-      "total_doses": 0,
-      ">80": 825,
-      "61-80": 20160,
-      "41-60": 36623,
-      "21-40": 20241,
-      "18-20": 519
+      "total_2nd_dose": 16582
     },
     {
       "province": "สกลนคร",
-      "AstraZeneca": 43583,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 1027,
-      "Sinovac": 81611,
-      "total_doses": 0,
-      ">80": 831,
-      "61-80": 18746,
-      "41-60": 55867,
-      "21-40": 48597,
-      "18-20": 2162
+      "total_2nd_dose": 29782
     },
     {
       "province": "นครพนม",
-      "AstraZeneca": 28815,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 41,
-      "Sinovac": 57624,
-      "total_doses": 0,
-      ">80": 655,
-      "61-80": 14682,
-      "41-60": 39663,
-      "21-40": 29593,
-      "18-20": 1879
+      "total_2nd_dose": 20825
     },
     {
       "province": "มุกดาหาร",
-      "AstraZeneca": 46570,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 266,
-      "Sinovac": 40306,
-      "total_doses": 0,
-      ">80": 608,
-      "61-80": 12490,
-      "41-60": 39958,
-      "21-40": 32006,
-      "18-20": 2062
+      "total_2nd_dose": 18548
     },
     {
       "province": "นครศรีธรรมราช",
-      "AstraZeneca": 73665,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 9312,
-      "Sinovac": 134120,
-      "total_doses": 0,
-      ">80": 6651,
-      "61-80": 63887,
-      "41-60": 86134,
-      "21-40": 58673,
-      "18-20": 1718
+      "total_2nd_dose": 46476
     },
     {
       "province": "กระบี่",
-      "AstraZeneca": 56091,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 2293,
-      "Sinovac": 78551,
-      "total_doses": 0,
-      ">80": 1464,
-      "61-80": 20094,
-      "41-60": 56055,
-      "21-40": 56051,
-      "18-20": 3227
+      "total_2nd_dose": 30368
     },
     {
       "province": "พังงา",
-      "AstraZeneca": 52685,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 1411,
-      "Sinovac": 89302,
-      "total_doses": 0,
-      ">80": 2245,
-      "61-80": 23491,
-      "41-60": 59483,
-      "21-40": 52980,
-      "18-20": 5162
+      "total_2nd_dose": 30946
     },
     {
       "province": "ภูเก็ต",
-      "AstraZeneca": 74706,
-      "Johnson & Johnson": 591,
-      "Sinopharm": 112,
-      "Sinovac": 669006,
-      "total_doses": 0,
-      ">80": 3000,
-      "61-80": 41000,
-      "41-60": 285000,
-      "21-40": 389000,
-      "18-20": 27000
+      "total_2nd_dose": 325830
     },
     {
       "province": "สุราษฎร์ธานี",
-      "AstraZeneca": 114865,
-      "Johnson & Johnson": 503,
-      "Sinopharm": 5430,
-      "Sinovac": 218681,
-      "total_doses": 0,
-      ">80": 5710,
-      "61-80": 54776,
-      "41-60": 135512,
-      "21-40": 136564,
-      "18-20": 6821
+      "total_2nd_dose": 96609
     },
     {
       "province": "ระนอง",
-      "AstraZeneca": 53430,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 3364,
-      "Sinovac": 64012,
-      "total_doses": 0,
-      ">80": 1467,
-      "61-80": 17179,
-      "41-60": 50763,
-      "21-40": 47262,
-      "18-20": 4102
+      "total_2nd_dose": 28577
     },
     {
       "province": "ชุมพร",
-      "AstraZeneca": 32642,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 4790,
-      "Sinovac": 48761,
-      "total_doses": 0,
-      ">80": 1947,
-      "61-80": 21415,
-      "41-60": 35536,
-      "21-40": 26092,
-      "18-20": 1175
+      "total_2nd_dose": 18864
     },
     {
       "province": "สงขลา",
-      "AstraZeneca": 162585,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 32509,
-      "Sinovac": 164275,
-      "total_doses": 0,
-      ">80": 8896,
-      "61-80": 90166,
-      "41-60": 136900,
-      "21-40": 118934,
-      "18-20": 4396
+      "total_2nd_dose": 77113
     },
     {
       "province": "สตูล",
-      "AstraZeneca": 14985,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 994,
-      "Sinovac": 37149,
-      "total_doses": 0,
-      ">80": 709,
-      "61-80": 10076,
-      "41-60": 23847,
-      "21-40": 17712,
-      "18-20": 780
+      "total_2nd_dose": 15348
     },
     {
       "province": "ตรัง",
-      "AstraZeneca": 36252,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 30669,
-      "Sinovac": 51323,
-      "total_doses": 0,
-      ">80": 2547,
-      "61-80": 28016,
-      "41-60": 46441,
-      "21-40": 39878,
-      "18-20": 1346
+      "total_2nd_dose": 23334
     },
     {
       "province": "พัทลุง",
-      "AstraZeneca": 24749,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 0,
-      "Sinovac": 53705,
-      "total_doses": 0,
-      ">80": 2782,
-      "61-80": 30377,
-      "41-60": 30055,
-      "21-40": 14451,
-      "18-20": 767
+      "total_2nd_dose": 20366
     },
     {
       "province": "ปัตตานี",
-      "AstraZeneca": 83515,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 668,
-      "Sinovac": 71451,
-      "total_doses": 0,
-      ">80": 2131,
-      "61-80": 19642,
-      "41-60": 57651,
-      "21-40": 71422,
-      "18-20": 4744
+      "total_2nd_dose": 30081
     },
     {
       "province": "ยะลา",
-      "AstraZeneca": 76886,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 3768,
-      "Sinovac": 67350,
-      "total_doses": 0,
-      ">80": 1796,
-      "61-80": 18358,
-      "41-60": 53831,
-      "21-40": 69686,
-      "18-20": 4318
+      "total_2nd_dose": 33640
     },
     {
       "province": "นราธิวาส",
-      "AstraZeneca": 75453,
-      "Johnson & Johnson": 0,
-      "Sinopharm": 637,
-      "Sinovac": 81489,
-      "total_doses": 0,
-      ">80": 1613,
-      "61-80": 18124,
-      "41-60": 57597,
-      "21-40": 74942,
-      "18-20": 5278
+      "total_2nd_dose": 29752
     }
   ]
 }
