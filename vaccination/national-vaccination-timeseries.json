@@ -1450,11 +1450,20 @@
   },
   {
     "date": "2021-08-04",
-    "daily_vaccinations": 322504,
+    "daily_vaccinations": 421154.0,
     "data_anomaly": 0,
     "first_dose": 14522648.0,
     "second_dose": 4089054.0,
     "third_dose": 130277.0,
-    "total_doses": 18741979.0
+    "total_doses": 19142720.0
+  },
+  {
+    "date": "2021-08-05",
+    "daily_vaccinations": 214715.0,
+    "data_anomaly": 0,
+    "first_dose": 14972202.0,
+    "second_dose": 4231631.0,
+    "third_dose": 153602.0,
+    "total_doses": 19357435.0
   }
 ]
