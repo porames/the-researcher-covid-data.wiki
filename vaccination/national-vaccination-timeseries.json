@@ -1,7 +1,7 @@
 [
   {
     "date":"2021-02-24",
-    "daily_vaccinations":null,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":0,
     "second_dose":0,
@@ -10,7 +10,7 @@
   },
   {
     "date":"2021-02-25",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":0,
     "second_dose":0,
@@ -19,7 +19,7 @@
   },
   {
     "date":"2021-02-26",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":0,
     "second_dose":0,
@@ -28,7 +28,7 @@
   },
   {
     "date":"2021-02-27",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":0,
     "second_dose":0,
@@ -37,7 +37,7 @@
   },
   {
     "date":"2021-02-28",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":0,
     "second_dose":0,
@@ -46,7 +46,7 @@
   },
   {
     "date":"2021-03-01",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":0,
     "second_dose":0,
@@ -55,7 +55,7 @@
   },
   {
     "date":"2021-03-02",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":0,
     "second_dose":0,
@@ -64,7 +64,7 @@
   },
   {
     "date":"2021-03-03",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":0,
     "second_dose":0,
@@ -73,7 +73,7 @@
   },
   {
     "date":"2021-03-04",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":0,
     "second_dose":0,
@@ -82,7 +82,7 @@
   },
   {
     "date":"2021-03-05",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":0,
     "second_dose":0,
@@ -91,7 +91,7 @@
   },
   {
     "date":"2021-03-06",
-    "daily_vaccinations":27497.0,
+    "daily_vaccinations":27497,
     "data_anomaly":0,
     "first_dose":27497,
     "second_dose":0,
@@ -100,7 +100,7 @@
   },
   {
     "date":"2021-03-07",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":27497,
     "second_dose":0,
@@ -109,7 +109,7 @@
   },
   {
     "date":"2021-03-08",
-    "daily_vaccinations":2403.0,
+    "daily_vaccinations":2403,
     "data_anomaly":0,
     "first_dose":29900,
     "second_dose":0,
@@ -118,7 +118,7 @@
   },
   {
     "date":"2021-03-09",
-    "daily_vaccinations":3721.0,
+    "daily_vaccinations":3721,
     "data_anomaly":0,
     "first_dose":33621,
     "second_dose":0,
@@ -127,7 +127,7 @@
   },
   {
     "date":"2021-03-10",
-    "daily_vaccinations":3176.0,
+    "daily_vaccinations":3176,
     "data_anomaly":0,
     "first_dose":36797,
     "second_dose":0,
@@ -136,7 +136,7 @@
   },
   {
     "date":"2021-03-11",
-    "daily_vaccinations":3343.0,
+    "daily_vaccinations":3343,
     "data_anomaly":0,
     "first_dose":40140,
     "second_dose":0,
@@ -145,7 +145,7 @@
   },
   {
     "date":"2021-03-12",
-    "daily_vaccinations":4269.0,
+    "daily_vaccinations":4269,
     "data_anomaly":0,
     "first_dose":44409,
     "second_dose":0,
@@ -154,7 +154,7 @@
   },
   {
     "date":"2021-03-13",
-    "daily_vaccinations":554.0,
+    "daily_vaccinations":554,
     "data_anomaly":0,
     "first_dose":44963,
     "second_dose":0,
@@ -163,7 +163,7 @@
   },
   {
     "date":"2021-03-14",
-    "daily_vaccinations":1635.0,
+    "daily_vaccinations":1635,
     "data_anomaly":0,
     "first_dose":46598,
     "second_dose":0,
@@ -172,7 +172,7 @@
   },
   {
     "date":"2021-03-15",
-    "daily_vaccinations":3790.0,
+    "daily_vaccinations":3790,
     "data_anomaly":0,
     "first_dose":50388,
     "second_dose":0,
@@ -181,7 +181,7 @@
   },
   {
     "date":"2021-03-16",
-    "daily_vaccinations":3454.0,
+    "daily_vaccinations":3454,
     "data_anomaly":0,
     "first_dose":53842,
     "second_dose":0,
@@ -190,7 +190,7 @@
   },
   {
     "date":"2021-03-17",
-    "daily_vaccinations":4182.0,
+    "daily_vaccinations":4182,
     "data_anomaly":0,
     "first_dose":58024,
     "second_dose":0,
@@ -199,7 +199,7 @@
   },
   {
     "date":"2021-03-18",
-    "daily_vaccinations":4917.0,
+    "daily_vaccinations":4917,
     "data_anomaly":0,
     "first_dose":62941,
     "second_dose":0,
@@ -208,7 +208,7 @@
   },
   {
     "date":"2021-03-19",
-    "daily_vaccinations":4282.0,
+    "daily_vaccinations":4282,
     "data_anomaly":0,
     "first_dose":67223,
     "second_dose":0,
@@ -217,7 +217,7 @@
   },
   {
     "date":"2021-03-20",
-    "daily_vaccinations":2704.0,
+    "daily_vaccinations":2704,
     "data_anomaly":0,
     "first_dose":69927,
     "second_dose":0,
@@ -226,7 +226,7 @@
   },
   {
     "date":"2021-03-21",
-    "daily_vaccinations":3590.0,
+    "daily_vaccinations":3590,
     "data_anomaly":0,
     "first_dose":73517,
     "second_dose":0,
@@ -235,7 +235,7 @@
   },
   {
     "date":"2021-03-22",
-    "daily_vaccinations":11724.0,
+    "daily_vaccinations":11724,
     "data_anomaly":0,
     "first_dose":82812,
     "second_dose":2429,
@@ -244,7 +244,7 @@
   },
   {
     "date":"2021-03-23",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":82812,
     "second_dose":2429,
@@ -253,7 +253,7 @@
   },
   {
     "date":"2021-03-24",
-    "daily_vaccinations":35360.0,
+    "daily_vaccinations":35360,
     "data_anomaly":0,
     "first_dose":109153,
     "second_dose":11448,
@@ -262,7 +262,7 @@
   },
   {
     "date":"2021-03-25",
-    "daily_vaccinations":15589.0,
+    "daily_vaccinations":15589,
     "data_anomaly":0,
     "first_dose":121392,
     "second_dose":14798,
@@ -271,7 +271,7 @@
   },
   {
     "date":"2021-03-26",
-    "daily_vaccinations":12715.0,
+    "daily_vaccinations":12715,
     "data_anomaly":0,
     "first_dose":129509,
     "second_dose":19396,
@@ -280,7 +280,7 @@
   },
   {
     "date":"2021-03-27",
-    "daily_vaccinations":1202.0,
+    "daily_vaccinations":1202,
     "data_anomaly":0,
     "first_dose":130187,
     "second_dose":19920,
@@ -289,7 +289,7 @@
   },
   {
     "date":"2021-03-28",
-    "daily_vaccinations":4186.0,
+    "daily_vaccinations":4186,
     "data_anomaly":0,
     "first_dose":133110,
     "second_dose":21183,
@@ -298,7 +298,7 @@
   },
   {
     "date":"2021-03-29",
-    "daily_vaccinations":12065.0,
+    "daily_vaccinations":12065,
     "data_anomaly":0,
     "first_dose":141081,
     "second_dose":25277,
@@ -307,7 +307,7 @@
   },
   {
     "date":"2021-03-30",
-    "daily_vaccinations":14119.0,
+    "daily_vaccinations":14119,
     "data_anomaly":0,
     "first_dose":151413,
     "second_dose":29064,
@@ -316,7 +316,7 @@
   },
   {
     "date":"2021-03-31",
-    "daily_vaccinations":11268.0,
+    "daily_vaccinations":11268,
     "data_anomaly":0,
     "first_dose":158497,
     "second_dose":33248,
@@ -325,7 +325,7 @@
   },
   {
     "date":"2021-04-01",
-    "daily_vaccinations":10406.0,
+    "daily_vaccinations":10406,
     "data_anomaly":0,
     "first_dose":165975,
     "second_dose":36176,
@@ -334,7 +334,7 @@
   },
   {
     "date":"2021-04-02",
-    "daily_vaccinations":29731.0,
+    "daily_vaccinations":29731,
     "data_anomaly":0,
     "first_dose":189666,
     "second_dose":42216,
@@ -343,7 +343,7 @@
   },
   {
     "date":"2021-04-03",
-    "daily_vaccinations":12372.0,
+    "daily_vaccinations":12372,
     "data_anomaly":0,
     "first_dose":201864,
     "second_dose":42390,
@@ -352,7 +352,7 @@
   },
   {
     "date":"2021-04-04",
-    "daily_vaccinations":13230.0,
+    "daily_vaccinations":13230,
     "data_anomaly":0,
     "first_dose":213948,
     "second_dose":43536,
@@ -361,7 +361,7 @@
   },
   {
     "date":"2021-04-05",
-    "daily_vaccinations":37397.0,
+    "daily_vaccinations":37397,
     "data_anomaly":0,
     "first_dose":247850,
     "second_dose":47031,
@@ -370,7 +370,7 @@
   },
   {
     "date":"2021-04-06",
-    "daily_vaccinations":29108.0,
+    "daily_vaccinations":29108,
     "data_anomaly":0,
     "first_dose":274354,
     "second_dose":49635,
@@ -379,7 +379,7 @@
   },
   {
     "date":"2021-04-07",
-    "daily_vaccinations":67763.0,
+    "daily_vaccinations":67763,
     "data_anomaly":0,
     "first_dose":336808,
     "second_dose":54944,
@@ -388,7 +388,7 @@
   },
   {
     "date":"2021-04-08",
-    "daily_vaccinations":74622.0,
+    "daily_vaccinations":74622,
     "data_anomaly":0,
     "first_dose":405911,
     "second_dose":60463,
@@ -397,7 +397,7 @@
   },
   {
     "date":"2021-04-09",
-    "daily_vaccinations":71006.0,
+    "daily_vaccinations":71006,
     "data_anomaly":0,
     "first_dose":470301,
     "second_dose":67079,
@@ -406,7 +406,7 @@
   },
   {
     "date":"2021-04-10",
-    "daily_vaccinations":18016.0,
+    "daily_vaccinations":18016,
     "data_anomaly":0,
     "first_dose":485957,
     "second_dose":69439,
@@ -415,7 +415,7 @@
   },
   {
     "date":"2021-04-11",
-    "daily_vaccinations":14656.0,
+    "daily_vaccinations":14656,
     "data_anomaly":0,
     "first_dose":498791,
     "second_dose":71261,
@@ -424,7 +424,7 @@
   },
   {
     "date":"2021-04-12",
-    "daily_vaccinations":8480.0,
+    "daily_vaccinations":8480,
     "data_anomaly":0,
     "first_dose":505215,
     "second_dose":73317,
@@ -433,7 +433,7 @@
   },
   {
     "date":"2021-04-13",
-    "daily_vaccinations":773.0,
+    "daily_vaccinations":773,
     "data_anomaly":0,
     "first_dose":505744,
     "second_dose":73561,
@@ -442,7 +442,7 @@
   },
   {
     "date":"2021-04-14",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":505744,
     "second_dose":73561,
@@ -451,7 +451,7 @@
   },
   {
     "date":"2021-04-15",
-    "daily_vaccinations":6727.0,
+    "daily_vaccinations":6727,
     "data_anomaly":0,
     "first_dose":510456,
     "second_dose":75576,
@@ -460,7 +460,7 @@
   },
   {
     "date":"2021-04-16",
-    "daily_vaccinations":19227.0,
+    "daily_vaccinations":19227,
     "data_anomaly":0,
     "first_dose":523830,
     "second_dose":81429,
@@ -469,7 +469,7 @@
   },
   {
     "date":"2021-04-17",
-    "daily_vaccinations":3262.0,
+    "daily_vaccinations":3262,
     "data_anomaly":0,
     "first_dose":526706,
     "second_dose":81815,
@@ -478,7 +478,7 @@
   },
   {
     "date":"2021-04-18",
-    "daily_vaccinations":10062.0,
+    "daily_vaccinations":10062,
     "data_anomaly":0,
     "first_dose":535925,
     "second_dose":82658,
@@ -487,7 +487,7 @@
   },
   {
     "date":"2021-04-19",
-    "daily_vaccinations":47627.0,
+    "daily_vaccinations":47627,
     "data_anomaly":0,
     "first_dose":571825,
     "second_dose":94385,
@@ -496,7 +496,7 @@
   },
   {
     "date":"2021-04-20",
-    "daily_vaccinations":46400.0,
+    "daily_vaccinations":46400,
     "data_anomaly":0,
     "first_dose":604947,
     "second_dose":107663,
@@ -505,7 +505,7 @@
   },
   {
     "date":"2021-04-21",
-    "daily_vaccinations":152230.0,
+    "daily_vaccinations":152230,
     "data_anomaly":0,
     "first_dose":746617,
     "second_dose":118223,
@@ -514,7 +514,7 @@
   },
   {
     "date":"2021-04-22",
-    "daily_vaccinations":99985.0,
+    "daily_vaccinations":99985,
     "data_anomaly":0,
     "first_dose":834082,
     "second_dose":130743,
@@ -523,7 +523,7 @@
   },
   {
     "date":"2021-04-23",
-    "daily_vaccinations":130620.0,
+    "daily_vaccinations":130620,
     "data_anomaly":0,
     "first_dose":934449,
     "second_dose":160996,
@@ -532,7 +532,7 @@
   },
   {
     "date":"2021-04-24",
-    "daily_vaccinations":28708.0,
+    "daily_vaccinations":28708,
     "data_anomaly":0,
     "first_dose":949124,
     "second_dose":175029,
@@ -541,7 +541,7 @@
   },
   {
     "date":"2021-04-25",
-    "daily_vaccinations":25513.0,
+    "daily_vaccinations":25513,
     "data_anomaly":0,
     "first_dose":972204,
     "second_dose":177462,
@@ -550,7 +550,7 @@
   },
   {
     "date":"2021-04-26",
-    "daily_vaccinations":77366.0,
+    "daily_vaccinations":77366,
     "data_anomaly":0,
     "first_dose":1012388,
     "second_dose":214644,
@@ -559,7 +559,7 @@
   },
   {
     "date":"2021-04-27",
-    "daily_vaccinations":52681.0,
+    "daily_vaccinations":52681,
     "data_anomaly":0,
     "first_dose":1038960,
     "second_dose":240753,
@@ -568,7 +568,7 @@
   },
   {
     "date":"2021-04-28",
-    "daily_vaccinations":64933.0,
+    "daily_vaccinations":64933,
     "data_anomaly":0,
     "first_dose":1059721,
     "second_dose":284925,
@@ -577,7 +577,7 @@
   },
   {
     "date":"2021-04-29",
-    "daily_vaccinations":66968.0,
+    "daily_vaccinations":66968,
     "data_anomaly":0,
     "first_dose":1075756,
     "second_dose":335858,
@@ -586,7 +586,7 @@
   },
   {
     "date":"2021-04-30",
-    "daily_vaccinations":65464.0,
+    "daily_vaccinations":65464,
     "data_anomaly":0,
     "first_dose":1095230,
     "second_dose":381848,
@@ -595,7 +595,7 @@
   },
   {
     "date":"2021-05-01",
-    "daily_vaccinations":7487.0,
+    "daily_vaccinations":7487,
     "data_anomaly":0,
     "first_dose":1097862,
     "second_dose":386703,
@@ -604,7 +604,7 @@
   },
   {
     "date":"2021-05-02",
-    "daily_vaccinations":2342.0,
+    "daily_vaccinations":2342,
     "data_anomaly":0,
     "first_dose":1099460,
     "second_dose":387447,
@@ -613,7 +613,7 @@
   },
   {
     "date":"2021-05-03",
-    "daily_vaccinations":11710.0,
+    "daily_vaccinations":11710,
     "data_anomaly":0,
     "first_dose":1106071,
     "second_dose":392546,
@@ -622,7 +622,7 @@
   },
   {
     "date":"2021-05-04",
-    "daily_vaccinations":69590.0,
+    "daily_vaccinations":69590,
     "data_anomaly":0,
     "first_dose":1145696,
     "second_dose":422511,
@@ -631,7 +631,7 @@
   },
   {
     "date":"2021-05-05",
-    "daily_vaccinations":33626.0,
+    "daily_vaccinations":33626,
     "data_anomaly":0,
     "first_dose":1167719,
     "second_dose":434114,
@@ -640,7 +640,7 @@
   },
   {
     "date":"2021-05-06",
-    "daily_vaccinations":49949.0,
+    "daily_vaccinations":49949,
     "data_anomaly":0,
     "first_dose":1201258,
     "second_dose":450524,
@@ -649,7 +649,7 @@
   },
   {
     "date":"2021-05-07",
-    "daily_vaccinations":78706.0,
+    "daily_vaccinations":78706,
     "data_anomaly":0,
     "first_dose":1262703,
     "second_dose":467785,
@@ -658,7 +658,7 @@
   },
   {
     "date":"2021-05-08",
-    "daily_vaccinations":13232.0,
+    "daily_vaccinations":13232,
     "data_anomaly":0,
     "first_dose":1273666,
     "second_dose":470054,
@@ -667,7 +667,7 @@
   },
   {
     "date":"2021-05-09",
-    "daily_vaccinations":66174.0,
+    "daily_vaccinations":66174,
     "data_anomaly":0,
     "first_dose":1296440,
     "second_dose":513454,
@@ -676,7 +676,7 @@
   },
   {
     "date":"2021-05-10",
-    "daily_vaccinations":88560.0,
+    "daily_vaccinations":88560,
     "data_anomaly":0,
     "first_dose":1365992,
     "second_dose":532462,
@@ -685,7 +685,7 @@
   },
   {
     "date":"2021-05-11",
-    "daily_vaccinations":37111.0,
+    "daily_vaccinations":37111,
     "data_anomaly":0,
     "first_dose":1372013,
     "second_dose":563552,
@@ -694,7 +694,7 @@
   },
   {
     "date":"2021-05-12",
-    "daily_vaccinations":104798.0,
+    "daily_vaccinations":104798,
     "data_anomaly":0,
     "first_dose":1395130,
     "second_dose":645233,
@@ -703,7 +703,7 @@
   },
   {
     "date":"2021-05-13",
-    "daily_vaccinations":84669.0,
+    "daily_vaccinations":84669,
     "data_anomaly":0,
     "first_dose":1416732,
     "second_dose":708300,
@@ -712,7 +712,7 @@
   },
   {
     "date":"2021-05-14",
-    "daily_vaccinations":117118.0,
+    "daily_vaccinations":117118,
     "data_anomaly":0,
     "first_dose":1462762,
     "second_dose":779388,
@@ -721,7 +721,7 @@
   },
   {
     "date":"2021-05-15",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":1462762,
     "second_dose":779388,
@@ -730,7 +730,7 @@
   },
   {
     "date":"2021-05-16",
-    "daily_vaccinations":22158.0,
+    "daily_vaccinations":22158,
     "data_anomaly":0,
     "first_dose":1482702,
     "second_dose":781606,
@@ -739,7 +739,7 @@
   },
   {
     "date":"2021-05-17",
-    "daily_vaccinations":76687.0,
+    "daily_vaccinations":76687,
     "data_anomaly":0,
     "first_dose":1521034,
     "second_dose":819961,
@@ -748,7 +748,7 @@
   },
   {
     "date":"2021-05-18",
-    "daily_vaccinations":104650.0,
+    "daily_vaccinations":104650,
     "data_anomaly":0,
     "first_dose":1585773,
     "second_dose":859872,
@@ -757,7 +757,7 @@
   },
   {
     "date":"2021-05-19",
-    "daily_vaccinations":94471.0,
+    "daily_vaccinations":94471,
     "data_anomaly":0,
     "first_dose":1647871,
     "second_dose":892245,
@@ -766,7 +766,7 @@
   },
   {
     "date":"2021-05-20",
-    "daily_vaccinations":108140.0,
+    "daily_vaccinations":108140,
     "data_anomaly":0,
     "first_dose":1726431,
     "second_dose":921825,
@@ -775,7 +775,7 @@
   },
   {
     "date":"2021-05-21",
-    "daily_vaccinations":163293.0,
+    "daily_vaccinations":163293,
     "data_anomaly":0,
     "first_dose":1849393,
     "second_dose":962156,
@@ -784,7 +784,7 @@
   },
   {
     "date":"2021-05-22",
-    "daily_vaccinations":53542.0,
+    "daily_vaccinations":53542,
     "data_anomaly":0,
     "first_dose":1898332,
     "second_dose":966759,
@@ -793,7 +793,7 @@
   },
   {
     "date":"2021-05-23",
-    "daily_vaccinations":45573.0,
+    "daily_vaccinations":45573,
     "data_anomaly":0,
     "first_dose":1941565,
     "second_dose":969099,
@@ -802,7 +802,7 @@
   },
   {
     "date":"2021-05-24",
-    "daily_vaccinations":113649.0,
+    "daily_vaccinations":113649,
     "data_anomaly":0,
     "first_dose":2044123,
     "second_dose":980190,
@@ -811,7 +811,7 @@
   },
   {
     "date":"2021-05-25",
-    "daily_vaccinations":122914.0,
+    "daily_vaccinations":122914,
     "data_anomaly":0,
     "first_dose":2157609,
     "second_dose":989618,
@@ -820,7 +820,7 @@
   },
   {
     "date":"2021-05-26",
-    "daily_vaccinations":61655.0,
+    "daily_vaccinations":61655,
     "data_anomaly":0,
     "first_dose":2214721,
     "second_dose":994161,
@@ -829,7 +829,7 @@
   },
   {
     "date":"2021-05-27",
-    "daily_vaccinations":138168.0,
+    "daily_vaccinations":138168,
     "data_anomaly":0,
     "first_dose":2319304,
     "second_dose":1027746,
@@ -838,7 +838,7 @@
   },
   {
     "date":"2021-05-28",
-    "daily_vaccinations":157075.0,
+    "daily_vaccinations":157075,
     "data_anomaly":0,
     "first_dose":2415903,
     "second_dose":1088222,
@@ -847,7 +847,7 @@
   },
   {
     "date":"2021-05-29",
-    "daily_vaccinations":44205.0,
+    "daily_vaccinations":44205,
     "data_anomaly":0,
     "first_dose":2453807,
     "second_dose":1094523,
@@ -856,7 +856,7 @@
   },
   {
     "date":"2021-05-30",
-    "daily_vaccinations":61552.0,
+    "daily_vaccinations":61552,
     "data_anomaly":0,
     "first_dose":2498929,
     "second_dose":1110953,
@@ -865,7 +865,7 @@
   },
   {
     "date":"2021-05-31",
-    "daily_vaccinations":54977.0,
+    "daily_vaccinations":54977,
     "data_anomaly":0,
     "first_dose":2539491,
     "second_dose":1125368,
@@ -874,7 +874,7 @@
   },
   {
     "date":"2021-06-01",
-    "daily_vaccinations":88859.0,
+    "daily_vaccinations":88859,
     "data_anomaly":0,
     "first_dose":2591372,
     "second_dose":1162346,
@@ -883,7 +883,7 @@
   },
   {
     "date":"2021-06-02",
-    "daily_vaccinations":205638.0,
+    "daily_vaccinations":205638,
     "data_anomaly":0,
     "first_dose":2738289,
     "second_dose":1221067,
@@ -892,7 +892,7 @@
   },
   {
     "date":"2021-06-03",
-    "daily_vaccinations":2233.0,
+    "daily_vaccinations":2233,
     "data_anomaly":0,
     "first_dose":2727759,
     "second_dose":1233830,
@@ -901,7 +901,7 @@
   },
   {
     "date":"2021-06-04",
-    "daily_vaccinations":181355.0,
+    "daily_vaccinations":181355,
     "data_anomaly":0,
     "first_dose":2818676,
     "second_dose":1324268,
@@ -910,7 +910,7 @@
   },
   {
     "date":"2021-06-05",
-    "daily_vaccinations":47559.0,
+    "daily_vaccinations":47559,
     "data_anomaly":0,
     "first_dose":2845287,
     "second_dose":1345216,
@@ -919,7 +919,7 @@
   },
   {
     "date":"2021-06-06",
-    "daily_vaccinations":27591.0,
+    "daily_vaccinations":27591,
     "data_anomaly":0,
     "first_dose":2855041,
     "second_dose":1363053,
@@ -928,7 +928,7 @@
   },
   {
     "date":"2021-06-07",
-    "daily_vaccinations":416847.0,
+    "daily_vaccinations":416847,
     "data_anomaly":0,
     "first_dose":3243913,
     "second_dose":1391028,
@@ -937,7 +937,7 @@
   },
   {
     "date":"2021-06-08",
-    "daily_vaccinations":472128.0,
+    "daily_vaccinations":472128,
     "data_anomaly":0,
     "first_dose":3672372,
     "second_dose":1434697,
@@ -946,7 +946,7 @@
   },
   {
     "date":"2021-06-09",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":3672372,
     "second_dose":1434697,
@@ -955,7 +955,7 @@
   },
   {
     "date":"2021-06-10",
-    "daily_vaccinations":559989.0,
+    "daily_vaccinations":559989,
     "data_anomaly":0,
     "first_dose":4143444,
     "second_dose":1523614,
@@ -964,7 +964,7 @@
   },
   {
     "date":"2021-06-11",
-    "daily_vaccinations":308462.0,
+    "daily_vaccinations":308462,
     "data_anomaly":0,
     "first_dose":4362685,
     "second_dose":1612835,
@@ -973,7 +973,7 @@
   },
   {
     "date":"2021-06-12",
-    "daily_vaccinations":105722.0,
+    "daily_vaccinations":105722,
     "data_anomaly":0,
     "first_dose":4456786,
     "second_dose":1624456,
@@ -982,7 +982,7 @@
   },
   {
     "date":"2021-06-13",
-    "daily_vaccinations":106882.0,
+    "daily_vaccinations":106882,
     "data_anomaly":0,
     "first_dose":4531914,
     "second_dose":1656210,
@@ -991,7 +991,7 @@
   },
   {
     "date":"2021-06-14",
-    "daily_vaccinations":323060.0,
+    "daily_vaccinations":323060,
     "data_anomaly":0,
     "first_dose":4762063,
     "second_dose":1749121,
@@ -1000,7 +1000,7 @@
   },
   {
     "date":"2021-06-15",
-    "daily_vaccinations":269632.0,
+    "daily_vaccinations":269632,
     "data_anomaly":0,
     "first_dose":4948227,
     "second_dose":1832589,
@@ -1009,7 +1009,7 @@
   },
   {
     "date":"2021-06-16",
-    "daily_vaccinations":222967.0,
+    "daily_vaccinations":222967,
     "data_anomaly":0,
     "first_dose":5114755,
     "second_dose":1889028,
@@ -1018,7 +1018,7 @@
   },
   {
     "date":"2021-06-17",
-    "daily_vaccinations":215885.0,
+    "daily_vaccinations":215885,
     "data_anomaly":0,
     "first_dose":5252531,
     "second_dose":1967137,
@@ -1027,7 +1027,7 @@
   },
   {
     "date":"2021-06-18",
-    "daily_vaccinations":263415.0,
+    "daily_vaccinations":263415,
     "data_anomaly":0,
     "first_dose":5434119,
     "second_dose":2048964,
@@ -1036,7 +1036,7 @@
   },
   {
     "date":"2021-06-19",
-    "daily_vaccinations":104095.0,
+    "daily_vaccinations":104095,
     "data_anomaly":0,
     "first_dose":5486092,
     "second_dose":2101086,
@@ -1045,7 +1045,7 @@
   },
   {
     "date":"2021-06-20",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":5486092,
     "second_dose":2101086,
@@ -1054,7 +1054,7 @@
   },
   {
     "date":"2021-06-21",
-    "daily_vaccinations":319518.0,
+    "daily_vaccinations":319518,
     "data_anomaly":0,
     "first_dose":5678848,
     "second_dose":2227848,
@@ -1063,7 +1063,7 @@
   },
   {
     "date":"2021-06-22",
-    "daily_vaccinations":241639.0,
+    "daily_vaccinations":241639,
     "data_anomaly":0,
     "first_dose":5844521,
     "second_dose":2303814,
@@ -1072,7 +1072,7 @@
   },
   {
     "date":"2021-06-23",
-    "daily_vaccinations":251985.0,
+    "daily_vaccinations":251985,
     "data_anomaly":0,
     "first_dose":6017424,
     "second_dose":2382896,
@@ -1081,7 +1081,7 @@
   },
   {
     "date":"2021-06-24",
-    "daily_vaccinations":257103.0,
+    "daily_vaccinations":257103,
     "data_anomaly":0,
     "first_dose":6206353,
     "second_dose":2451070,
@@ -1090,7 +1090,7 @@
   },
   {
     "date":"2021-06-25",
-    "daily_vaccinations":324055.0,
+    "daily_vaccinations":324055,
     "data_anomaly":0,
     "first_dose":6435308,
     "second_dose":2546170,
@@ -1099,7 +1099,7 @@
   },
   {
     "date":"2021-06-26",
-    "daily_vaccinations":73663.0,
+    "daily_vaccinations":73663,
     "data_anomaly":0,
     "first_dose":6475826,
     "second_dose":2579315,
@@ -1108,7 +1108,7 @@
   },
   {
     "date":"2021-06-27",
-    "daily_vaccinations":92372.0,
+    "daily_vaccinations":92372,
     "data_anomaly":0,
     "first_dose":6537851,
     "second_dose":2609662,
@@ -1117,7 +1117,7 @@
   },
   {
     "date":"2021-06-28",
-    "daily_vaccinations":268919.0,
+    "daily_vaccinations":268919,
     "data_anomaly":0,
     "first_dose":6721038,
     "second_dose":2695394,
@@ -1126,7 +1126,7 @@
   },
   {
     "date":"2021-06-29",
-    "daily_vaccinations":256274.0,
+    "daily_vaccinations":256274,
     "data_anomaly":0,
     "first_dose":6910169,
     "second_dose":2762537,
@@ -1135,7 +1135,7 @@
   },
   {
     "date":"2021-06-30",
-    "daily_vaccinations":254992.0,
+    "daily_vaccinations":254992,
     "data_anomaly":0,
     "first_dose":7110854,
     "second_dose":2816844,
@@ -1144,7 +1144,7 @@
   },
   {
     "date":"2021-07-01",
-    "daily_vaccinations":299485.0,
+    "daily_vaccinations":299485,
     "data_anomaly":0,
     "first_dose":7364585,
     "second_dose":2862598,
@@ -1153,7 +1153,7 @@
   },
   {
     "date":"2021-07-02",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":7364585,
     "second_dose":2862598,
@@ -1162,7 +1162,7 @@
   },
   {
     "date":"2021-07-03",
-    "daily_vaccinations":443714.0,
+    "daily_vaccinations":443714,
     "data_anomaly":0,
     "first_dose":7721150,
     "second_dose":2949747,
@@ -1171,7 +1171,7 @@
   },
   {
     "date":"2021-07-04",
-    "daily_vaccinations":106851.0,
+    "daily_vaccinations":106851,
     "data_anomaly":0,
     "first_dose":7804654,
     "second_dose":2973094,
@@ -1180,7 +1180,7 @@
   },
   {
     "date":"2021-07-05",
-    "daily_vaccinations":280642.0,
+    "daily_vaccinations":280642,
     "data_anomaly":0,
     "first_dose":8022029,
     "second_dose":3036361,
@@ -1189,7 +1189,7 @@
   },
   {
     "date":"2021-07-06",
-    "daily_vaccinations":269653.0,
+    "daily_vaccinations":269653,
     "data_anomaly":0,
     "first_dose":8245297,
     "second_dose":3082746,
@@ -1198,7 +1198,7 @@
   },
   {
     "date":"2021-07-07",
-    "daily_vaccinations":291575.0,
+    "daily_vaccinations":291575,
     "data_anomaly":0,
     "first_dose":8494230,
     "second_dose":3125388,
@@ -1207,7 +1207,7 @@
   },
   {
     "date":"2021-07-08",
-    "daily_vaccinations":356378.0,
+    "daily_vaccinations":356378,
     "data_anomaly":0,
     "first_dose":8800155,
     "second_dose":3175841,
@@ -1216,7 +1216,7 @@
   },
   {
     "date":"2021-07-09",
-    "daily_vaccinations":399908.0,
+    "daily_vaccinations":399908,
     "data_anomaly":0,
     "first_dose":9130526,
     "second_dose":3245378,
@@ -1225,7 +1225,7 @@
   },
   {
     "date":"2021-07-10",
-    "daily_vaccinations":93284.0,
+    "daily_vaccinations":93284,
     "data_anomaly":0,
     "first_dose":9213598,
     "second_dose":3255590,
@@ -1234,7 +1234,7 @@
   },
   {
     "date":"2021-07-11",
-    "daily_vaccinations":100025.0,
+    "daily_vaccinations":100025,
     "data_anomaly":0,
     "first_dose":9301407,
     "second_dose":3267806,
@@ -1243,7 +1243,7 @@
   },
   {
     "date":"2021-07-12",
-    "daily_vaccinations":338980.0,
+    "daily_vaccinations":338980,
     "data_anomaly":0,
     "first_dose":9598949,
     "second_dose":3309244,
@@ -1252,7 +1252,7 @@
   },
   {
     "date":"2021-07-13",
-    "daily_vaccinations":322488.0,
+    "daily_vaccinations":322488,
     "data_anomaly":0,
     "first_dose":9888124,
     "second_dose":3342557,
@@ -1261,7 +1261,7 @@
   },
   {
     "date":"2021-07-14",
-    "daily_vaccinations":303036.0,
+    "daily_vaccinations":303036,
     "data_anomaly":0,
     "first_dose":10163340,
     "second_dose":3370377,
@@ -1270,7 +1270,7 @@
   },
   {
     "date":"2021-07-15",
-    "daily_vaccinations":289068.0,
+    "daily_vaccinations":289068,
     "data_anomaly":0,
     "first_dose":10424355,
     "second_dose":3398430,
@@ -1279,7 +1279,7 @@
   },
   {
     "date":"2021-07-16",
-    "daily_vaccinations":307704.0,
+    "daily_vaccinations":307704,
     "data_anomaly":0,
     "first_dose":10697578,
     "second_dose":3432911,
@@ -1288,7 +1288,7 @@
   },
   {
     "date":"2021-07-17",
-    "daily_vaccinations":93273.0,
+    "daily_vaccinations":93273,
     "data_anomaly":0,
     "first_dose":10780432,
     "second_dose":3443330,
@@ -1297,7 +1297,7 @@
   },
   {
     "date":"2021-07-18",
-    "daily_vaccinations":74834.0,
+    "daily_vaccinations":74834,
     "data_anomaly":0,
     "first_dose":10850099,
     "second_dose":3448497,
@@ -1306,7 +1306,7 @@
   },
   {
     "date":"2021-07-19",
-    "daily_vaccinations":248648.0,
+    "daily_vaccinations":248648,
     "data_anomaly":0,
     "first_dose":11067518,
     "second_dose":3479726,
@@ -1315,7 +1315,7 @@
   },
   {
     "date":"2021-07-20",
-    "daily_vaccinations":257876.0,
+    "daily_vaccinations":257876,
     "data_anomaly":0,
     "first_dose":11292579,
     "second_dose":3512541,
@@ -1324,7 +1324,7 @@
   },
   {
     "date":"2021-07-21",
-    "daily_vaccinations":279576.0,
+    "daily_vaccinations":279576,
     "data_anomaly":0,
     "first_dose":11538866,
     "second_dose":3545830,
@@ -1333,7 +1333,7 @@
   },
   {
     "date":"2021-07-22",
-    "daily_vaccinations":304243.0,
+    "daily_vaccinations":304243,
     "data_anomaly":0,
     "first_dose":11805180,
     "second_dose":3583759,
@@ -1342,7 +1342,7 @@
   },
   {
     "date":"2021-07-23",
-    "daily_vaccinations":352879.0,
+    "daily_vaccinations":352879,
     "data_anomaly":0,
     "first_dose":12109424,
     "second_dose":3632394,
@@ -1351,7 +1351,7 @@
   },
   {
     "date":"2021-07-24",
-    "daily_vaccinations":128026.0,
+    "daily_vaccinations":128026,
     "data_anomaly":0,
     "first_dose":12226845,
     "second_dose":3642999,
@@ -1360,7 +1360,7 @@
   },
   {
     "date":"2021-07-25",
-    "daily_vaccinations":90934.0,
+    "daily_vaccinations":90934,
     "data_anomaly":0,
     "first_dose":12307788,
     "second_dose":3652990,
@@ -1369,7 +1369,7 @@
   },
   {
     "date":"2021-07-26",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":12307788,
     "second_dose":3652990,
@@ -1378,7 +1378,7 @@
   },
   {
     "date":"2021-07-27",
-    "daily_vaccinations":630551.0,
+    "daily_vaccinations":630551,
     "data_anomaly":0,
     "first_dose":12858570,
     "second_dose":3732759,
@@ -1387,7 +1387,7 @@
   },
   {
     "date":"2021-07-28",
-    "daily_vaccinations":0.0,
+    "daily_vaccinations":0,
     "data_anomaly":0,
     "first_dose":12858570,
     "second_dose":3732759,
@@ -1396,7 +1396,7 @@
   },
   {
     "date":"2021-07-29",
-    "daily_vaccinations":420148.0,
+    "daily_vaccinations":420148,
     "data_anomaly":0,
     "first_dose":13225233,
     "second_dose":3786244,
@@ -1405,7 +1405,7 @@
   },
   {
     "date":"2021-07-30",
-    "daily_vaccinations":480155.0,
+    "daily_vaccinations":480155,
     "data_anomaly":0,
     "first_dose":13640179,
     "second_dose":3851453,
@@ -1414,7 +1414,7 @@
   },
   {
     "date":"2021-07-31",
-    "daily_vaccinations":194342.0,
+    "daily_vaccinations":194342,
     "data_anomaly":0,
     "first_dose":13802916,
     "second_dose":3883058,
@@ -1423,7 +1423,7 @@
   },
   {
     "date":"2021-08-01",
-    "daily_vaccinations":180552.0,
+    "daily_vaccinations":180552,
     "data_anomaly":0,
     "first_dose":13955087,
     "second_dose":3911439,
@@ -1432,7 +1432,7 @@
   },
   {
     "date":"2021-08-02",
-    "daily_vaccinations":332299.0,
+    "daily_vaccinations":332299,
     "data_anomaly":0,
     "first_dose":14207477,
     "second_dose":3991348,
@@ -1441,7 +1441,7 @@
   },
   {
     "date":"2021-08-03",
-    "daily_vaccinations":522741.0,
+    "daily_vaccinations":522741,
     "data_anomaly":"เริ่มนับวัคซีนเข็ม 3 และวัคซีน Johnson & Johnson กับ Sinopharm",
     "first_dose":14504923,
     "second_dose":4086494,
@@ -1450,7 +1450,7 @@
   },
   {
     "date":"2021-08-04",
-    "daily_vaccinations":421154.0,
+    "daily_vaccinations":421154,
     "data_anomaly":0,
     "first_dose":14522648,
     "second_dose":4089054,
@@ -1459,11 +1459,11 @@
   },
   {
     "date":"2021-08-05",
-    "daily_vaccinations":214715.0,
-    "data_anomaly":0,
-    "first_dose":14972202,
-    "second_dose":4231631,
-    "third_dose":153602,
-    "total_doses":19357435
+    "daily_vaccinations":511395,
+    "data_anomaly":null,
+    "first_dose":15213503,
+    "second_dose":4282354,
+    "third_dose":158258,
+    "total_doses":19654115
   }
 ]
