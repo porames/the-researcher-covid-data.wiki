@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2021-08-11T02:10:55.726496</dc:date>
+    <dc:date>2021-08-11T06:18:33.381807</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -48,49 +48,49 @@ L 505.573427 -39.6
 L 544.594406 -39.6 
 L 583.615385 -39.6 
 L 622.636364 -39.6 
-L 622.636364 -134.64 
-L 622.636364 -134.64 
-L 583.615385 -126.72 
-L 544.594406 -142.56 
+L 622.636364 -130.68 
+L 622.636364 -130.68 
+L 583.615385 -134.64 
+L 544.594406 -126.72 
 L 505.573427 -142.56 
-L 466.552448 -146.52 
-L 427.531469 -130.68 
-L 388.51049 -154.44 
-L 349.48951 -146.52 
-L 310.468531 -142.56 
-L 271.447552 -122.76 
-L 232.426573 -134.64 
-L 193.405594 -142.56 
+L 466.552448 -142.56 
+L 427.531469 -146.52 
+L 388.51049 -130.68 
+L 349.48951 -154.44 
+L 310.468531 -146.52 
+L 271.447552 -142.56 
+L 232.426573 -122.76 
+L 193.405594 -134.64 
 L 154.384615 -142.56 
 L 115.363636 -142.56 
 z
-" id="m067c220bac" style="stroke:#dc3545;stroke-opacity:0.3;"/>
+" id="m98b01e2b96" style="stroke:#dc3545;stroke-opacity:0.3;"/>
     </defs>
-    <g clip-path="url(#pa8cf4f8bf6)">
-     <use style="fill:#dc3545;fill-opacity:0.3;stroke:#dc3545;stroke-opacity:0.3;" x="0" xlink:href="#m067c220bac" y="360"/>
+    <g clip-path="url(#p4da88f2649)">
+     <use style="fill:#dc3545;fill-opacity:0.3;stroke:#dc3545;stroke-opacity:0.3;" x="0" xlink:href="#m98b01e2b96" y="360"/>
     </g>
    </g>
    <g id="line2d_1">
-    <path clip-path="url(#pa8cf4f8bf6)" d="M 115.363636 217.44 
+    <path clip-path="url(#p4da88f2649)" d="M 115.363636 217.44 
 L 154.384615 217.44 
-L 193.405594 217.44 
-L 232.426573 225.36 
-L 271.447552 237.24 
-L 310.468531 217.44 
-L 349.48951 213.48 
-L 388.51049 205.56 
-L 427.531469 229.32 
-L 466.552448 213.48 
+L 193.405594 225.36 
+L 232.426573 237.24 
+L 271.447552 217.44 
+L 310.468531 213.48 
+L 349.48951 205.56 
+L 388.51049 229.32 
+L 427.531469 213.48 
+L 466.552448 217.44 
 L 505.573427 217.44 
-L 544.594406 217.44 
-L 583.615385 233.28 
-L 622.636364 225.36 
+L 544.594406 233.28 
+L 583.615385 225.36 
+L 622.636364 229.32 
 " style="fill:none;stroke:#dc3545;stroke-linecap:square;stroke-width:35;"/>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pa8cf4f8bf6">
+  <clipPath id="p4da88f2649">
    <rect height="277.2" width="558" x="90" y="43.2"/>
   </clipPath>
  </defs>
