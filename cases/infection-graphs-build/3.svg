@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2021-08-16T02:10:57.918963</dc:date>
+    <dc:date>2021-08-16T03:31:41.582286</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -54,32 +54,32 @@ L 583.615385 -298.665421
 L 544.594406 -281.639546 
 L 505.573427 -261.892472 
 L 466.552448 -224.126654 
-L 427.531469 -223.060239 
-L 388.51049 -200.665513 
-L 349.48951 -204.306035 
-L 310.468531 -203.423485 
-L 271.447552 -200.99647 
-L 232.426573 -198.532682 
-L 193.405594 -190.001358 
+L 427.531469 -223.097012 
+L 388.51049 -200.702286 
+L 349.48951 -204.342808 
+L 310.468531 -203.460257 
+L 271.447552 -201.033243 
+L 232.426573 -198.569455 
+L 193.405594 -190.038131 
 L 154.384615 -191.214866 
 L 115.363636 -195.296663 
 z
-" id="me5f2ee271c" style="stroke:#dc3545;stroke-opacity:0.3;"/>
+" id="mcc2eca8a67" style="stroke:#dc3545;stroke-opacity:0.3;"/>
     </defs>
-    <g clip-path="url(#p5c0b28cd1c)">
-     <use style="fill:#dc3545;fill-opacity:0.3;stroke:#dc3545;stroke-opacity:0.3;" x="0" xlink:href="#me5f2ee271c" y="360"/>
+    <g clip-path="url(#pf11dd19367)">
+     <use style="fill:#dc3545;fill-opacity:0.3;stroke:#dc3545;stroke-opacity:0.3;" x="0" xlink:href="#mcc2eca8a67" y="360"/>
     </g>
    </g>
    <g id="line2d_1">
-    <path clip-path="url(#p5c0b28cd1c)" d="M 115.363636 164.703337 
+    <path clip-path="url(#pf11dd19367)" d="M 115.363636 164.703337 
 L 154.384615 168.785134 
-L 193.405594 169.998642 
-L 232.426573 161.467318 
-L 271.447552 159.00353 
-L 310.468531 156.576515 
-L 349.48951 155.693965 
-L 388.51049 159.334487 
-L 427.531469 136.939761 
+L 193.405594 169.961869 
+L 232.426573 161.430545 
+L 271.447552 158.966757 
+L 310.468531 156.539743 
+L 349.48951 155.657192 
+L 388.51049 159.297714 
+L 427.531469 136.902988 
 L 466.552448 135.873346 
 L 505.573427 98.107528 
 L 544.594406 78.360454 
@@ -90,7 +90,7 @@ L 622.636364 62.915816
   </g>
  </g>
  <defs>
-  <clipPath id="p5c0b28cd1c">
+  <clipPath id="pf11dd19367">
    <rect height="277.2" width="558" x="90" y="43.2"/>
   </clipPath>
  </defs>

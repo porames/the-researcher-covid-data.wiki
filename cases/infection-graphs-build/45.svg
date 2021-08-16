@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2021-08-16T02:10:58.323080</dc:date>
+    <dc:date>2021-08-16T03:31:41.990344</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -48,11 +48,11 @@ L 505.573427 -39.6
 L 544.594406 -39.6 
 L 583.615385 -39.6 
 L 622.636364 -39.6 
-L 622.636364 -201.719556 
-L 622.636364 -201.719556 
-L 583.615385 -204.163569 
-L 544.594406 -195.202187 
-L 505.573427 -235.121072 
+L 622.636364 -270.966602 
+L 622.636364 -270.966602 
+L 583.615385 -273.410615 
+L 544.594406 -264.449233 
+L 505.573427 -279.113313 
 L 466.552448 -266.078575 
 L 427.531469 -274.225287 
 L 388.51049 -280.742656 
@@ -64,14 +64,14 @@ L 193.405594 -286.445354
 L 154.384615 -275.854629 
 L 115.363636 -270.966602 
 z
-" id="md852121468" style="stroke:#dc3545;stroke-opacity:0.3;"/>
+" id="m7b32e6d846" style="stroke:#dc3545;stroke-opacity:0.3;"/>
     </defs>
-    <g clip-path="url(#pf24d541e8a)">
-     <use style="fill:#dc3545;fill-opacity:0.3;stroke:#dc3545;stroke-opacity:0.3;" x="0" xlink:href="#md852121468" y="360"/>
+    <g clip-path="url(#p49da2ca0a7)">
+     <use style="fill:#dc3545;fill-opacity:0.3;stroke:#dc3545;stroke-opacity:0.3;" x="0" xlink:href="#m7b32e6d846" y="360"/>
     </g>
    </g>
    <g id="line2d_1">
-    <path clip-path="url(#pf24d541e8a)" d="M 115.363636 89.033398 
+    <path clip-path="url(#p49da2ca0a7)" d="M 115.363636 89.033398 
 L 154.384615 84.145371 
 L 193.405594 73.554646 
 L 232.426573 78.442673 
@@ -81,16 +81,16 @@ L 349.48951 81.701358
 L 388.51049 79.257344 
 L 427.531469 85.774713 
 L 466.552448 93.921425 
-L 505.573427 124.878928 
-L 544.594406 164.797813 
-L 583.615385 155.836431 
-L 622.636364 158.280444 
+L 505.573427 80.886687 
+L 544.594406 95.550767 
+L 583.615385 86.589385 
+L 622.636364 89.033398 
 " style="fill:none;stroke:#dc3545;stroke-linecap:square;stroke-width:35;"/>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pf24d541e8a">
+  <clipPath id="p49da2ca0a7">
    <rect height="277.2" width="558" x="90" y="43.2"/>
   </clipPath>
  </defs>
