@@ -1865,10 +1865,18 @@
   },
   {
     "date":"2021-08-22",
-    "Hospitalized":202230,
-    "NewConfirmed":20571,
-    "NewDeaths":261,
-    "Deaths":9347,
-    "Confirmed":1050851
+    "Hospitalized":200339,
+    "NewConfirmed":19014,
+    "NewDeaths":233,
+    "Deaths":9319,
+    "Confirmed":1049294
+  },
+  {
+    "date":"2021-08-23",
+    "Hospitalized":195454,
+    "NewConfirmed":17491,
+    "NewDeaths":242,
+    "Deaths":9561,
+    "Confirmed":1066785
   }
 ]
