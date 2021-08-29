@@ -1914,9 +1914,17 @@
   {
     "date":"2021-08-28",
     "Hospitalized":185200,
-    "NewConfirmed":18702,
-    "NewDeaths":273,
-    "Deaths":10860,
-    "Confirmed":1158272
+    "NewConfirmed":17984,
+    "NewDeaths":292,
+    "Deaths":10879,
+    "Confirmed":1157554
+  },
+  {
+    "date":"2021-08-29",
+    "Hospitalized":182357,
+    "NewConfirmed":17984,
+    "NewDeaths":292,
+    "Deaths":11171,
+    "Confirmed":1175538
   }
 ]
