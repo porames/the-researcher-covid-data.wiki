@@ -31,9 +31,9 @@
       "health_area": "1",
       "population": 468292,
       "delivered_sinovac": 105080,
-      "delivered_astrazeneca": 43100,
+      "delivered_astrazeneca": 59100,
       "delivered_pfizer": 3840,
-      "delivered_total": 152020,
+      "delivered_total": 168020,
       "province": "พะเยา"
     },
     {
@@ -166,27 +166,27 @@
       "health_area": "4",
       "population": 271739,
       "delivered_sinovac": 54873,
-      "delivered_astrazeneca": 46890,
+      "delivered_astrazeneca": 51890,
       "delivered_pfizer": 5520,
-      "delivered_total": 107283,
+      "delivered_total": 112283,
       "province": "นครนายก"
     },
     {
       "health_area": "4",
       "population": 1609192,
       "delivered_sinovac": 558941,
-      "delivered_astrazeneca": 548686,
+      "delivered_astrazeneca": 548986,
       "delivered_pfizer": 103140,
-      "delivered_total": 1210767,
+      "delivered_total": 1211067,
       "province": "นนทบุรี"
     },
     {
       "health_area": "4",
       "population": 1533781,
       "delivered_sinovac": 321784,
-      "delivered_astrazeneca": 391520,
+      "delivered_astrazeneca": 396520,
       "delivered_pfizer": 50520,
-      "delivered_total": 763824,
+      "delivered_total": 768824,
       "province": "ปทุมธานี"
     },
     {
@@ -202,18 +202,18 @@
       "health_area": "4",
       "population": 760478,
       "delivered_sinovac": 116200,
-      "delivered_astrazeneca": 61930,
+      "delivered_astrazeneca": 65930,
       "delivered_pfizer": 6480,
-      "delivered_total": 184610,
+      "delivered_total": 188610,
       "province": "ลพบุรี"
     },
     {
       "health_area": "4",
       "population": 720145,
       "delivered_sinovac": 120930,
-      "delivered_astrazeneca": 74510,
+      "delivered_astrazeneca": 79510,
       "delivered_pfizer": 8160,
-      "delivered_total": 203600,
+      "delivered_total": 208600,
       "province": "สระบุรี"
     },
     {
@@ -256,9 +256,9 @@
       "health_area": "5",
       "population": 578094,
       "delivered_sinovac": 138960,
-      "delivered_astrazeneca": 8,
-      "delivered_pfizer": 1610,
-      "delivered_total": 6240,
+      "delivered_astrazeneca": 81610,
+      "delivered_pfizer": 6240,
+      "delivered_total": 226810,
       "province": "ประจวบคีรีขันธ์"
     },
     {
@@ -292,9 +292,9 @@
       "health_area": "5",
       "population": 953167,
       "delivered_sinovac": 360840,
-      "delivered_astrazeneca": 329760,
+      "delivered_astrazeneca": 351260,
       "delivered_pfizer": 28800,
-      "delivered_total": 719400,
+      "delivered_total": 740900,
       "province": "สมุทรสาคร"
     },
     {
@@ -319,18 +319,18 @@
       "health_area": "6",
       "population": 750784,
       "delivered_sinovac": 198280,
-      "delivered_astrazeneca": 265800,
+      "delivered_astrazeneca": 275800,
       "delivered_pfizer": 48480,
-      "delivered_total": 512560,
+      "delivered_total": 522560,
       "province": "ฉะเชิงเทรา"
     },
     {
       "health_area": "6",
       "population": 2047622,
       "delivered_sinovac": 527860,
-      "delivered_astrazeneca": 450290,
+      "delivered_astrazeneca": 492290,
       "delivered_pfizer": 104640,
-      "delivered_total": 1082790,
+      "delivered_total": 1124790,
       "province": "ชลบุรี"
     },
     {
@@ -355,18 +355,18 @@
       "health_area": "6",
       "population": 966932,
       "delivered_sinovac": 181320,
-      "delivered_astrazeneca": 167000,
+      "delivered_astrazeneca": 172000,
       "delivered_pfizer": 5760,
-      "delivered_total": 354080,
+      "delivered_total": 359080,
       "province": "ระยอง"
     },
     {
       "health_area": "6",
       "population": 1931727,
       "delivered_sinovac": 404834,
-      "delivered_astrazeneca": 742090,
+      "delivered_astrazeneca": 777390,
       "delivered_pfizer": 66240,
-      "delivered_total": 1213164,
+      "delivered_total": 1248464,
       "province": "สมุทรปราการ"
     },
     {
@@ -426,37 +426,37 @@
     {
       "health_area": "8",
       "population": 425427,
-      "delivered_sinovac": 65560,
+      "delivered_sinovac": 66480,
       "delivered_astrazeneca": 46610,
       "delivered_pfizer": 2880,
-      "delivered_total": 115050,
+      "delivered_total": 115970,
       "province": "บึงกาฬ"
     },
     {
       "health_area": "8",
       "population": 640283,
       "delivered_sinovac": 114680,
-      "delivered_astrazeneca": 77610,
+      "delivered_astrazeneca": 96110,
       "delivered_pfizer": 4680,
-      "delivered_total": 196970,
+      "delivered_total": 215470,
       "province": "เลย"
     },
     {
       "health_area": "8",
       "population": 1145848,
-      "delivered_sinovac": 179700,
+      "delivered_sinovac": 181620,
       "delivered_astrazeneca": 116100,
       "delivered_pfizer": 8400,
-      "delivered_total": 304200,
+      "delivered_total": 306120,
       "province": "สกลนคร"
     },
     {
       "health_area": "8",
       "population": 519027,
-      "delivered_sinovac": 97000,
+      "delivered_sinovac": 99400,
       "delivered_astrazeneca": 91110,
       "delivered_pfizer": 4080,
-      "delivered_total": 192190,
+      "delivered_total": 194590,
       "province": "หนองคาย"
     },
     {
@@ -471,10 +471,10 @@
     {
       "health_area": "8",
       "population": 1565740,
-      "delivered_sinovac": 265280,
+      "delivered_sinovac": 266760,
       "delivered_astrazeneca": 181620,
       "delivered_pfizer": 14160,
-      "delivered_total": 461060,
+      "delivered_total": 462540,
       "province": "อุดรธานี"
     },
     {
@@ -498,10 +498,10 @@
     {
       "health_area": "9",
       "population": 1587359,
-      "delivered_sinovac": 449320,
-      "delivered_astrazeneca": 327000,
+      "delivered_sinovac": 459320,
+      "delivered_astrazeneca": 351400,
       "delivered_pfizer": 9600,
-      "delivered_total": 785920,
+      "delivered_total": 820320,
       "province": "บุรีรัมย์"
     },
     {
@@ -687,12 +687,12 @@
     {
       "health_area": "13",
       "population": 7699175,
-      "delivered_sinovac": 2575006,
-      "delivered_astrazeneca": 6283230,
+      "delivered_sinovac": 2599006,
+      "delivered_astrazeneca": 6540940,
       "delivered_pfizer": 232656,
-      "delivered_total": 9090892,
+      "delivered_total": 9372602,
       "province": "กรุงเทพมหานคร"
     }
   ],
-  "update_date": "2021-09-03"
+  "update_date": "2021-09-06"
 }
