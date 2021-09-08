@@ -1994,9 +1994,17 @@
   {
     "date":"2021-09-07",
     "Hospitalized":148622,
-    "NewConfirmed":13988,
-    "NewDeaths":187,
-    "Deaths":13229,
-    "Confirmed":1308509
+    "NewConfirmed":13821,
+    "NewDeaths":241,
+    "Deaths":13283,
+    "Confirmed":1308342
+  },
+  {
+    "date":"2021-09-08",
+    "Hospitalized":142644,
+    "NewConfirmed":14176,
+    "NewDeaths":228,
+    "Deaths":13511,
+    "Confirmed":1322518
   }
 ]
