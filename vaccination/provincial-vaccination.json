@@ -1,544 +1,544 @@
 {
-  "update_date": "2021-09-14T23:02",
+  "update_date": "2021-09-15T18:04",
   "data": [
     {
       "province": "กระบี่",
-      "over_60_1st_dose": 30983,
-      "total_1st_dose": 147219,
-      "total_2nd_dose": 98597,
-      "total_3rd_dose": 3900
+      "over_60_1st_dose": 31100,
+      "total_1st_dose": 148071,
+      "total_2nd_dose": 102237,
+      "total_3rd_dose": 3912
     },
     {
       "province": "กรุงเทพมหานคร",
-      "over_60_1st_dose": 1137072,
-      "total_1st_dose": 7382710,
-      "total_2nd_dose": 2940319,
-      "total_3rd_dose": 169973
+      "over_60_1st_dose": 1138034,
+      "total_1st_dose": 7399244,
+      "total_2nd_dose": 2988196,
+      "total_3rd_dose": 171976
     },
     {
       "province": "กาญจนบุรี",
-      "over_60_1st_dose": 47865,
-      "total_1st_dose": 253903,
-      "total_2nd_dose": 89175,
-      "total_3rd_dose": 5361
+      "over_60_1st_dose": 48506,
+      "total_1st_dose": 257983,
+      "total_2nd_dose": 96607,
+      "total_3rd_dose": 5375
     },
     {
       "province": "กาฬสินธุ์",
-      "over_60_1st_dose": 78743,
-      "total_1st_dose": 194428,
-      "total_2nd_dose": 85046,
-      "total_3rd_dose": 4866
+      "over_60_1st_dose": 79569,
+      "total_1st_dose": 195731,
+      "total_2nd_dose": 91720,
+      "total_3rd_dose": 4874
     },
     {
       "province": "กำแพงเพชร",
-      "over_60_1st_dose": 56900,
-      "total_1st_dose": 167463,
-      "total_2nd_dose": 62235,
-      "total_3rd_dose": 4124
+      "over_60_1st_dose": 57436,
+      "total_1st_dose": 172230,
+      "total_2nd_dose": 65660,
+      "total_3rd_dose": 4128
     },
     {
       "province": "ขอนแก่น",
-      "over_60_1st_dose": 128830,
-      "total_1st_dose": 496890,
-      "total_2nd_dose": 178344,
-      "total_3rd_dose": 23137
+      "over_60_1st_dose": 131041,
+      "total_1st_dose": 503925,
+      "total_2nd_dose": 192469,
+      "total_3rd_dose": 23512
     },
     {
       "province": "จันทบุรี",
-      "over_60_1st_dose": 48191,
-      "total_1st_dose": 163503,
-      "total_2nd_dose": 98080,
-      "total_3rd_dose": 7818
+      "over_60_1st_dose": 48480,
+      "total_1st_dose": 164739,
+      "total_2nd_dose": 103057,
+      "total_3rd_dose": 7870
     },
     {
       "province": "ฉะเชิงเทรา",
-      "over_60_1st_dose": 79865,
-      "total_1st_dose": 448316,
-      "total_2nd_dose": 176618,
-      "total_3rd_dose": 4663
+      "over_60_1st_dose": 81357,
+      "total_1st_dose": 450943,
+      "total_2nd_dose": 183697,
+      "total_3rd_dose": 4666
     },
     {
       "province": "ชลบุรี",
-      "over_60_1st_dose": 136178,
-      "total_1st_dose": 1131161,
-      "total_2nd_dose": 491363,
-      "total_3rd_dose": 24403
+      "over_60_1st_dose": 136982,
+      "total_1st_dose": 1147509,
+      "total_2nd_dose": 504326,
+      "total_3rd_dose": 24425
     },
     {
       "province": "ชัยนาท",
-      "over_60_1st_dose": 32025,
-      "total_1st_dose": 88042,
-      "total_2nd_dose": 39557,
-      "total_3rd_dose": 2840
+      "over_60_1st_dose": 32184,
+      "total_1st_dose": 89185,
+      "total_2nd_dose": 42694,
+      "total_3rd_dose": 2888
     },
     {
       "province": "ชัยภูมิ",
-      "over_60_1st_dose": 73508,
-      "total_1st_dose": 248706,
-      "total_2nd_dose": 128908,
-      "total_3rd_dose": 7765
+      "over_60_1st_dose": 74317,
+      "total_1st_dose": 252296,
+      "total_2nd_dose": 135836,
+      "total_3rd_dose": 7877
     },
     {
       "province": "ชุมพร",
-      "over_60_1st_dose": 47663,
-      "total_1st_dose": 131212,
-      "total_2nd_dose": 72089,
-      "total_3rd_dose": 4020
+      "over_60_1st_dose": 47777,
+      "total_1st_dose": 132684,
+      "total_2nd_dose": 74783,
+      "total_3rd_dose": 4026
     },
     {
       "province": "ตรัง",
-      "over_60_1st_dose": 61732,
-      "total_1st_dose": 221174,
-      "total_2nd_dose": 130594,
-      "total_3rd_dose": 7712
+      "over_60_1st_dose": 62637,
+      "total_1st_dose": 223988,
+      "total_2nd_dose": 137907,
+      "total_3rd_dose": 8015
     },
     {
       "province": "ตราด",
-      "over_60_1st_dose": 21387,
-      "total_1st_dose": 78682,
-      "total_2nd_dose": 37327,
+      "over_60_1st_dose": 21397,
+      "total_1st_dose": 79179,
+      "total_2nd_dose": 38395,
       "total_3rd_dose": 2320
     },
     {
       "province": "ตาก",
-      "over_60_1st_dose": 32557,
-      "total_1st_dose": 164049,
-      "total_2nd_dose": 110644,
-      "total_3rd_dose": 5985
+      "over_60_1st_dose": 32641,
+      "total_1st_dose": 164605,
+      "total_2nd_dose": 112769,
+      "total_3rd_dose": 6063
     },
     {
       "province": "นครนายก",
-      "over_60_1st_dose": 24419,
-      "total_1st_dose": 79904,
-      "total_2nd_dose": 45754,
-      "total_3rd_dose": 4023
+      "over_60_1st_dose": 24532,
+      "total_1st_dose": 81023,
+      "total_2nd_dose": 47717,
+      "total_3rd_dose": 4068
     },
     {
       "province": "นครปฐม",
-      "over_60_1st_dose": 75899,
-      "total_1st_dose": 409836,
-      "total_2nd_dose": 165140,
-      "total_3rd_dose": 12389
+      "over_60_1st_dose": 76037,
+      "total_1st_dose": 412518,
+      "total_2nd_dose": 176197,
+      "total_3rd_dose": 12518
     },
     {
       "province": "นครพนม",
-      "over_60_1st_dose": 32388,
-      "total_1st_dose": 146277,
-      "total_2nd_dose": 91025,
+      "over_60_1st_dose": 33110,
+      "total_1st_dose": 148473,
+      "total_2nd_dose": 91644,
       "total_3rd_dose": 4451
     },
     {
       "province": "นครราชสีมา",
-      "over_60_1st_dose": 203156,
-      "total_1st_dose": 843775,
-      "total_2nd_dose": 399345,
-      "total_3rd_dose": 25596
+      "over_60_1st_dose": 205003,
+      "total_1st_dose": 855849,
+      "total_2nd_dose": 410452,
+      "total_3rd_dose": 25753
     },
     {
       "province": "นครศรีธรรมราช",
-      "over_60_1st_dose": 133433,
-      "total_1st_dose": 360363,
-      "total_2nd_dose": 204104,
-      "total_3rd_dose": 10911
+      "over_60_1st_dose": 135793,
+      "total_1st_dose": 368037,
+      "total_2nd_dose": 211179,
+      "total_3rd_dose": 10945
     },
     {
       "province": "นครสวรรค์",
-      "over_60_1st_dose": 96339,
-      "total_1st_dose": 265106,
-      "total_2nd_dose": 129041,
-      "total_3rd_dose": 10287
+      "over_60_1st_dose": 96834,
+      "total_1st_dose": 267838,
+      "total_2nd_dose": 136422,
+      "total_3rd_dose": 10483
     },
     {
       "province": "นนทบุรี",
-      "over_60_1st_dose": 114499,
-      "total_1st_dose": 767553,
-      "total_2nd_dose": 387677,
-      "total_3rd_dose": 18575
+      "over_60_1st_dose": 114712,
+      "total_1st_dose": 769867,
+      "total_2nd_dose": 406597,
+      "total_3rd_dose": 18658
     },
     {
       "province": "นราธิวาส",
-      "over_60_1st_dose": 42811,
-      "total_1st_dose": 249912,
-      "total_2nd_dose": 123268,
-      "total_3rd_dose": 5936
+      "over_60_1st_dose": 42932,
+      "total_1st_dose": 250181,
+      "total_2nd_dose": 127980,
+      "total_3rd_dose": 5982
     },
     {
       "province": "น่าน",
-      "over_60_1st_dose": 45047,
-      "total_1st_dose": 125310,
-      "total_2nd_dose": 62528,
-      "total_3rd_dose": 3881
+      "over_60_1st_dose": 45318,
+      "total_1st_dose": 126063,
+      "total_2nd_dose": 65677,
+      "total_3rd_dose": 3886
     },
     {
       "province": "บึงกาฬ",
-      "over_60_1st_dose": 16457,
-      "total_1st_dose": 84607,
-      "total_2nd_dose": 50022,
+      "over_60_1st_dose": 17382,
+      "total_1st_dose": 86850,
+      "total_2nd_dose": 50576,
       "total_3rd_dose": 2462
     },
     {
       "province": "บุรีรัมย์",
-      "over_60_1st_dose": 145680,
-      "total_1st_dose": 615800,
-      "total_2nd_dose": 346348,
-      "total_3rd_dose": 8261
+      "over_60_1st_dose": 146962,
+      "total_1st_dose": 625611,
+      "total_2nd_dose": 355565,
+      "total_3rd_dose": 8267
     },
     {
       "province": "ปทุมธานี",
-      "over_60_1st_dose": 117919,
-      "total_1st_dose": 896603,
-      "total_2nd_dose": 345297,
-      "total_3rd_dose": 12481
+      "over_60_1st_dose": 118232,
+      "total_1st_dose": 902661,
+      "total_2nd_dose": 360934,
+      "total_3rd_dose": 12625
     },
     {
       "province": "ประจวบคีรีขันธ์",
-      "over_60_1st_dose": 48220,
-      "total_1st_dose": 214830,
-      "total_2nd_dose": 118805,
-      "total_3rd_dose": 4592
+      "over_60_1st_dose": 48352,
+      "total_1st_dose": 217353,
+      "total_2nd_dose": 125802,
+      "total_3rd_dose": 4627
     },
     {
       "province": "ปราจีนบุรี",
-      "over_60_1st_dose": 37426,
-      "total_1st_dose": 154294,
-      "total_2nd_dose": 99685,
-      "total_3rd_dose": 4143
+      "over_60_1st_dose": 37866,
+      "total_1st_dose": 156712,
+      "total_2nd_dose": 100933,
+      "total_3rd_dose": 4213
     },
     {
       "province": "ปัตตานี",
-      "over_60_1st_dose": 36025,
-      "total_1st_dose": 236695,
-      "total_2nd_dose": 97330,
-      "total_3rd_dose": 8207
+      "over_60_1st_dose": 36363,
+      "total_1st_dose": 240035,
+      "total_2nd_dose": 100693,
+      "total_3rd_dose": 8258
     },
     {
       "province": "พระนครศรีอยุธยา",
-      "over_60_1st_dose": 77141,
-      "total_1st_dose": 436256,
-      "total_2nd_dose": 156866,
-      "total_3rd_dose": 7339
+      "over_60_1st_dose": 77349,
+      "total_1st_dose": 440276,
+      "total_2nd_dose": 169103,
+      "total_3rd_dose": 7415
     },
     {
       "province": "พะเยา",
-      "over_60_1st_dose": 39362,
-      "total_1st_dose": 128169,
-      "total_2nd_dose": 59391,
-      "total_3rd_dose": 4481
+      "over_60_1st_dose": 39910,
+      "total_1st_dose": 130541,
+      "total_2nd_dose": 62341,
+      "total_3rd_dose": 4531
     },
     {
       "province": "พังงา",
-      "over_60_1st_dose": 30288,
-      "total_1st_dose": 142375,
-      "total_2nd_dose": 105417,
-      "total_3rd_dose": 2380
+      "over_60_1st_dose": 30428,
+      "total_1st_dose": 143517,
+      "total_2nd_dose": 108636,
+      "total_3rd_dose": 2406
     },
     {
       "province": "พัทลุง",
-      "over_60_1st_dose": 52069,
-      "total_1st_dose": 127856,
-      "total_2nd_dose": 76153,
-      "total_3rd_dose": 3554
+      "over_60_1st_dose": 52122,
+      "total_1st_dose": 128148,
+      "total_2nd_dose": 78082,
+      "total_3rd_dose": 3564
     },
     {
       "province": "พิจิตร",
-      "over_60_1st_dose": 52239,
-      "total_1st_dose": 120900,
-      "total_2nd_dose": 63420,
-      "total_3rd_dose": 4402
+      "over_60_1st_dose": 52482,
+      "total_1st_dose": 122162,
+      "total_2nd_dose": 66003,
+      "total_3rd_dose": 4478
     },
     {
       "province": "พิษณุโลก",
-      "over_60_1st_dose": 60839,
-      "total_1st_dose": 225666,
-      "total_2nd_dose": 128617,
-      "total_3rd_dose": 12135
+      "over_60_1st_dose": 61692,
+      "total_1st_dose": 233110,
+      "total_2nd_dose": 131066,
+      "total_3rd_dose": 12367
     },
     {
       "province": "ภูเก็ต",
-      "over_60_1st_dose": 42551,
-      "total_1st_dose": 425393,
-      "total_2nd_dose": 387285,
-      "total_3rd_dose": 57654
+      "over_60_1st_dose": 42563,
+      "total_1st_dose": 425514,
+      "total_2nd_dose": 388607,
+      "total_3rd_dose": 64138
     },
     {
       "province": "มหาสารคาม",
-      "over_60_1st_dose": 73124,
-      "total_1st_dose": 210583,
-      "total_2nd_dose": 102626,
-      "total_3rd_dose": 6486
+      "over_60_1st_dose": 74112,
+      "total_1st_dose": 213937,
+      "total_2nd_dose": 106602,
+      "total_3rd_dose": 6517
     },
     {
       "province": "มุกดาหาร",
-      "over_60_1st_dose": 19712,
-      "total_1st_dose": 96751,
-      "total_2nd_dose": 56181,
-      "total_3rd_dose": 3280
+      "over_60_1st_dose": 20005,
+      "total_1st_dose": 97845,
+      "total_2nd_dose": 57777,
+      "total_3rd_dose": 3351
     },
     {
       "province": "ยะลา",
-      "over_60_1st_dose": 31792,
-      "total_1st_dose": 228185,
-      "total_2nd_dose": 96786,
-      "total_3rd_dose": 4995
+      "over_60_1st_dose": 32048,
+      "total_1st_dose": 230337,
+      "total_2nd_dose": 99521,
+      "total_3rd_dose": 5004
     },
     {
       "province": "ยโสธร",
-      "over_60_1st_dose": 41244,
-      "total_1st_dose": 119067,
-      "total_2nd_dose": 57060,
-      "total_3rd_dose": 3568
+      "over_60_1st_dose": 42026,
+      "total_1st_dose": 120674,
+      "total_2nd_dose": 60476,
+      "total_3rd_dose": 3570
     },
     {
       "province": "ระนอง",
-      "over_60_1st_dose": 18779,
-      "total_1st_dose": 110142,
-      "total_2nd_dose": 79416,
-      "total_3rd_dose": 1833
+      "over_60_1st_dose": 18890,
+      "total_1st_dose": 110759,
+      "total_2nd_dose": 81612,
+      "total_3rd_dose": 1941
     },
     {
       "province": "ระยอง",
-      "over_60_1st_dose": 53103,
-      "total_1st_dose": 355095,
-      "total_2nd_dose": 193724,
-      "total_3rd_dose": 5895
+      "over_60_1st_dose": 53500,
+      "total_1st_dose": 358221,
+      "total_2nd_dose": 199962,
+      "total_3rd_dose": 5906
     },
     {
       "province": "ราชบุรี",
-      "over_60_1st_dose": 63098,
-      "total_1st_dose": 248422,
-      "total_2nd_dose": 103345,
-      "total_3rd_dose": 8115
+      "over_60_1st_dose": 63518,
+      "total_1st_dose": 251249,
+      "total_2nd_dose": 109543,
+      "total_3rd_dose": 8295
     },
     {
       "province": "ร้อยเอ็ด",
-      "over_60_1st_dose": 95883,
-      "total_1st_dose": 288746,
-      "total_2nd_dose": 136646,
-      "total_3rd_dose": 8333
+      "over_60_1st_dose": 97866,
+      "total_1st_dose": 293778,
+      "total_2nd_dose": 141966,
+      "total_3rd_dose": 8354
     },
     {
       "province": "ลพบุรี",
-      "over_60_1st_dose": 56254,
-      "total_1st_dose": 177306,
-      "total_2nd_dose": 82271,
-      "total_3rd_dose": 6556
+      "over_60_1st_dose": 56614,
+      "total_1st_dose": 180676,
+      "total_2nd_dose": 87694,
+      "total_3rd_dose": 6710
     },
     {
       "province": "ลำปาง",
-      "over_60_1st_dose": 72367,
-      "total_1st_dose": 217519,
-      "total_2nd_dose": 107821,
-      "total_3rd_dose": 4451
+      "over_60_1st_dose": 73745,
+      "total_1st_dose": 221706,
+      "total_2nd_dose": 114149,
+      "total_3rd_dose": 4457
     },
     {
       "province": "ลำพูน",
-      "over_60_1st_dose": 39334,
-      "total_1st_dose": 109084,
-      "total_2nd_dose": 53994,
-      "total_3rd_dose": 3125
+      "over_60_1st_dose": 39757,
+      "total_1st_dose": 112146,
+      "total_2nd_dose": 55332,
+      "total_3rd_dose": 3284
     },
     {
       "province": "ศรีสะเกษ",
-      "over_60_1st_dose": 105719,
-      "total_1st_dose": 299205,
-      "total_2nd_dose": 168650,
-      "total_3rd_dose": 8280
+      "over_60_1st_dose": 106776,
+      "total_1st_dose": 303559,
+      "total_2nd_dose": 175207,
+      "total_3rd_dose": 8303
     },
     {
       "province": "สกลนคร",
-      "over_60_1st_dose": 43636,
-      "total_1st_dose": 215820,
-      "total_2nd_dose": 129770,
-      "total_3rd_dose": 8090
+      "over_60_1st_dose": 44317,
+      "total_1st_dose": 218742,
+      "total_2nd_dose": 133166,
+      "total_3rd_dose": 8116
     },
     {
       "province": "สงขลา",
-      "over_60_1st_dose": 131564,
-      "total_1st_dose": 528634,
-      "total_2nd_dose": 288624,
-      "total_3rd_dose": 18489
+      "over_60_1st_dose": 131738,
+      "total_1st_dose": 531313,
+      "total_2nd_dose": 300680,
+      "total_3rd_dose": 18523
     },
     {
       "province": "สตูล",
-      "over_60_1st_dose": 19708,
-      "total_1st_dose": 78261,
-      "total_2nd_dose": 47820,
-      "total_3rd_dose": 2767
+      "over_60_1st_dose": 19750,
+      "total_1st_dose": 78707,
+      "total_2nd_dose": 49639,
+      "total_3rd_dose": 2772
     },
     {
       "province": "สมุทรปราการ",
-      "over_60_1st_dose": 125156,
-      "total_1st_dose": 1115094,
-      "total_2nd_dose": 461165,
-      "total_3rd_dose": 15327
+      "over_60_1st_dose": 125615,
+      "total_1st_dose": 1122157,
+      "total_2nd_dose": 479495,
+      "total_3rd_dose": 15830
     },
     {
       "province": "สมุทรสงคราม",
-      "over_60_1st_dose": 19056,
-      "total_1st_dose": 50766,
-      "total_2nd_dose": 33759,
-      "total_3rd_dose": 2481
+      "over_60_1st_dose": 19371,
+      "total_1st_dose": 51841,
+      "total_2nd_dose": 34936,
+      "total_3rd_dose": 2486
     },
     {
       "province": "สมุทรสาคร",
-      "over_60_1st_dose": 57445,
-      "total_1st_dose": 507983,
-      "total_2nd_dose": 265790,
-      "total_3rd_dose": 10501
+      "over_60_1st_dose": 57560,
+      "total_1st_dose": 511528,
+      "total_2nd_dose": 270344,
+      "total_3rd_dose": 11146
     },
     {
       "province": "สระบุรี",
-      "over_60_1st_dose": 44633,
-      "total_1st_dose": 213037,
-      "total_2nd_dose": 128400,
-      "total_3rd_dose": 7809
+      "over_60_1st_dose": 44961,
+      "total_1st_dose": 215616,
+      "total_2nd_dose": 133983,
+      "total_3rd_dose": 7823
     },
     {
       "province": "สระแก้ว",
-      "over_60_1st_dose": 36315,
-      "total_1st_dose": 154845,
-      "total_2nd_dose": 81585,
-      "total_3rd_dose": 3876
+      "over_60_1st_dose": 36542,
+      "total_1st_dose": 155791,
+      "total_2nd_dose": 84214,
+      "total_3rd_dose": 3889
     },
     {
       "province": "สิงห์บุรี",
-      "over_60_1st_dose": 26347,
-      "total_1st_dose": 76086,
-      "total_2nd_dose": 45012,
-      "total_3rd_dose": 1623
+      "over_60_1st_dose": 26405,
+      "total_1st_dose": 76549,
+      "total_2nd_dose": 46511,
+      "total_3rd_dose": 1626
     },
     {
       "province": "สุพรรณบุรี",
-      "over_60_1st_dose": 64854,
-      "total_1st_dose": 224507,
-      "total_2nd_dose": 124306,
-      "total_3rd_dose": 5762
+      "over_60_1st_dose": 65427,
+      "total_1st_dose": 228774,
+      "total_2nd_dose": 130487,
+      "total_3rd_dose": 6047
     },
     {
       "province": "สุราษฎร์ธานี",
-      "over_60_1st_dose": 97983,
-      "total_1st_dose": 392896,
-      "total_2nd_dose": 229949,
-      "total_3rd_dose": 14990
+      "over_60_1st_dose": 98605,
+      "total_1st_dose": 396137,
+      "total_2nd_dose": 234384,
+      "total_3rd_dose": 15054
     },
     {
       "province": "สุรินทร์",
-      "over_60_1st_dose": 95977,
-      "total_1st_dose": 280047,
-      "total_2nd_dose": 160158,
-      "total_3rd_dose": 9567
+      "over_60_1st_dose": 96844,
+      "total_1st_dose": 283128,
+      "total_2nd_dose": 167079,
+      "total_3rd_dose": 9706
     },
     {
       "province": "สุโขทัย",
-      "over_60_1st_dose": 58115,
-      "total_1st_dose": 147724,
-      "total_2nd_dose": 72472,
-      "total_3rd_dose": 2974
+      "over_60_1st_dose": 58388,
+      "total_1st_dose": 149132,
+      "total_2nd_dose": 77396,
+      "total_3rd_dose": 3035
     },
     {
       "province": "หนองคาย",
-      "over_60_1st_dose": 28170,
-      "total_1st_dose": 136149,
-      "total_2nd_dose": 81340,
-      "total_3rd_dose": 3751
+      "over_60_1st_dose": 28390,
+      "total_1st_dose": 137701,
+      "total_2nd_dose": 83199,
+      "total_3rd_dose": 3773
     },
     {
       "province": "หนองบัวลำภู",
-      "over_60_1st_dose": 23316,
-      "total_1st_dose": 104993,
-      "total_2nd_dose": 61416,
+      "over_60_1st_dose": 24032,
+      "total_1st_dose": 106570,
+      "total_2nd_dose": 61496,
       "total_3rd_dose": 2232
     },
     {
       "province": "อำนาจเจริญ",
-      "over_60_1st_dose": 30430,
-      "total_1st_dose": 101583,
-      "total_2nd_dose": 45402,
-      "total_3rd_dose": 3046
+      "over_60_1st_dose": 30962,
+      "total_1st_dose": 102892,
+      "total_2nd_dose": 48778,
+      "total_3rd_dose": 3060
     },
     {
       "province": "อุดรธานี",
-      "over_60_1st_dose": 92283,
-      "total_1st_dose": 344848,
-      "total_2nd_dose": 211836,
-      "total_3rd_dose": 12230
+      "over_60_1st_dose": 93982,
+      "total_1st_dose": 350196,
+      "total_2nd_dose": 216037,
+      "total_3rd_dose": 12249
     },
     {
       "province": "อุตรดิตถ์",
-      "over_60_1st_dose": 46362,
-      "total_1st_dose": 148348,
-      "total_2nd_dose": 52026,
-      "total_3rd_dose": 4586
+      "over_60_1st_dose": 46525,
+      "total_1st_dose": 149074,
+      "total_2nd_dose": 56138,
+      "total_3rd_dose": 4648
     },
     {
       "province": "อุทัยธานี",
-      "over_60_1st_dose": 25600,
-      "total_1st_dose": 97490,
-      "total_2nd_dose": 45758,
-      "total_3rd_dose": 3197
+      "over_60_1st_dose": 25898,
+      "total_1st_dose": 98102,
+      "total_2nd_dose": 47597,
+      "total_3rd_dose": 3239
     },
     {
       "province": "อุบลราชธานี",
-      "over_60_1st_dose": 128699,
-      "total_1st_dose": 412800,
-      "total_2nd_dose": 220054,
-      "total_3rd_dose": 15884
+      "over_60_1st_dose": 130595,
+      "total_1st_dose": 418368,
+      "total_2nd_dose": 228883,
+      "total_3rd_dose": 16080
     },
     {
       "province": "อ่างทอง",
-      "over_60_1st_dose": 26332,
-      "total_1st_dose": 77116,
-      "total_2nd_dose": 38937,
-      "total_3rd_dose": 2726
+      "over_60_1st_dose": 26379,
+      "total_1st_dose": 77629,
+      "total_2nd_dose": 41025,
+      "total_3rd_dose": 2742
     },
     {
       "province": "เชียงราย",
-      "over_60_1st_dose": 110805,
-      "total_1st_dose": 297957,
-      "total_2nd_dose": 146393,
-      "total_3rd_dose": 9524
+      "over_60_1st_dose": 113091,
+      "total_1st_dose": 305298,
+      "total_2nd_dose": 151403,
+      "total_3rd_dose": 9541
     },
     {
       "province": "เชียงใหม่",
-      "over_60_1st_dose": 154608,
-      "total_1st_dose": 518548,
-      "total_2nd_dose": 308688,
-      "total_3rd_dose": 21984
+      "over_60_1st_dose": 156211,
+      "total_1st_dose": 526345,
+      "total_2nd_dose": 317594,
+      "total_3rd_dose": 22051
     },
     {
       "province": "เพชรบุรี",
-      "over_60_1st_dose": 42096,
-      "total_1st_dose": 214060,
-      "total_2nd_dose": 104859,
-      "total_3rd_dose": 4432
+      "over_60_1st_dose": 42324,
+      "total_1st_dose": 216166,
+      "total_2nd_dose": 112465,
+      "total_3rd_dose": 4478
     },
     {
       "province": "เพชรบูรณ์",
-      "over_60_1st_dose": 86551,
-      "total_1st_dose": 232786,
-      "total_2nd_dose": 147551,
-      "total_3rd_dose": 5206
+      "over_60_1st_dose": 86861,
+      "total_1st_dose": 237295,
+      "total_2nd_dose": 149266,
+      "total_3rd_dose": 5253
     },
     {
       "province": "เลย",
-      "over_60_1st_dose": 40016,
-      "total_1st_dose": 150610,
-      "total_2nd_dose": 92899,
-      "total_3rd_dose": 4137
+      "over_60_1st_dose": 40693,
+      "total_1st_dose": 153111,
+      "total_2nd_dose": 93664,
+      "total_3rd_dose": 4140
     },
     {
       "province": "แพร่",
-      "over_60_1st_dose": 30840,
-      "total_1st_dose": 108590,
-      "total_2nd_dose": 51524,
-      "total_3rd_dose": 3506
+      "over_60_1st_dose": 30936,
+      "total_1st_dose": 109246,
+      "total_2nd_dose": 54574,
+      "total_3rd_dose": 3507
     },
     {
       "province": "แม่ฮ่องสอน",
-      "over_60_1st_dose": 8086,
-      "total_1st_dose": 44234,
-      "total_2nd_dose": 23823,
-      "total_3rd_dose": 1937
+      "over_60_1st_dose": 8228,
+      "total_1st_dose": 45214,
+      "total_2nd_dose": 24244,
+      "total_3rd_dose": 1943
     }
   ]
 }
