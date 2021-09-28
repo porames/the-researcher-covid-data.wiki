@@ -2142,5 +2142,21 @@
     "NewDeaths":127,
     "Deaths":16133,
     "Confirmed":1549336
+  },
+  {
+    "date":"2021-09-26",
+    "Hospitalized":122463,
+    "NewConfirmed":12353,
+    "NewDeaths":125,
+    "Deaths":16258,
+    "Confirmed":1561689
+  },
+  {
+    "date":"2021-09-27",
+    "Hospitalized":120156,
+    "NewConfirmed":10288,
+    "NewDeaths":101,
+    "Deaths":16359,
+    "Confirmed":1571977
   }
 ]
