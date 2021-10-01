@@ -1969,5 +1969,14 @@
     "second_dose":19931688,
     "third_dose":1325580,
     "total_doses":53880358
+  },
+  {
+    "date":"2021-10-01",
+    "daily_vaccinations":690877,
+    "data_anomaly":null,
+    "first_dose":32829847,
+    "second_dose":20381132,
+    "third_dose":1360256,
+    "total_doses":54571235
   }
 ]
