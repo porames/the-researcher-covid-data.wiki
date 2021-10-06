@@ -2198,5 +2198,29 @@
     "NewDeaths":87,
     "Deaths":16927,
     "Confirmed":1626655
+  },
+  {
+    "date":"2021-10-03",
+    "Hospitalized":112251,
+    "NewConfirmed":10828,
+    "NewDeaths":77,
+    "Deaths":17004,
+    "Confirmed":1637483
+  },
+  {
+    "date":"2021-10-04",
+    "Hospitalized":109748,
+    "NewConfirmed":9930,
+    "NewDeaths":97,
+    "Deaths":17101,
+    "Confirmed":1647413
+  },
+  {
+    "date":"2021-10-05",
+    "Hospitalized":108373,
+    "NewConfirmed":9869,
+    "NewDeaths":92,
+    "Deaths":17193,
+    "Confirmed":1657282
   }
 ]
