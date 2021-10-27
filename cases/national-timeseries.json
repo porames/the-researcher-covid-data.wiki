@@ -2315,8 +2315,8 @@
     "date":"2021-10-17",
     "Hospitalized":107790,
     "NewConfirmed":10863,
-    "NewDeaths":0,
-    "Deaths":18195,
+    "NewDeaths":68,
+    "Deaths":18263,
     "Confirmed":1783752
   },
   {
@@ -2324,7 +2324,7 @@
     "Hospitalized":107226,
     "NewConfirmed":10111,
     "NewDeaths":63,
-    "Deaths":18258,
+    "Deaths":18326,
     "Confirmed":1793863
   },
   {
@@ -2332,7 +2332,7 @@
     "Hospitalized":105546,
     "NewConfirmed":9122,
     "NewDeaths":71,
-    "Deaths":18329,
+    "Deaths":18397,
     "Confirmed":1802985
   },
   {
@@ -2340,7 +2340,7 @@
     "Hospitalized":103507,
     "NewConfirmed":8918,
     "NewDeaths":79,
-    "Deaths":18408,
+    "Deaths":18476,
     "Confirmed":1811903
   },
   {
@@ -2348,7 +2348,7 @@
     "Hospitalized":103086,
     "NewConfirmed":9727,
     "NewDeaths":73,
-    "Deaths":18481,
+    "Deaths":18549,
     "Confirmed":1821630
   },
   {
@@ -2356,7 +2356,7 @@
     "Hospitalized":102317,
     "NewConfirmed":9810,
     "NewDeaths":66,
-    "Deaths":18547,
+    "Deaths":18615,
     "Confirmed":1831440
   },
   {
@@ -2364,7 +2364,7 @@
     "Hospitalized":101803,
     "NewConfirmed":9742,
     "NewDeaths":74,
-    "Deaths":18621,
+    "Deaths":18689,
     "Confirmed":1841182
   },
   {
@@ -2372,7 +2372,7 @@
     "Hospitalized":101000,
     "NewConfirmed":9351,
     "NewDeaths":56,
-    "Deaths":18677,
+    "Deaths":18745,
     "Confirmed":1850533
   },
   {
@@ -2380,7 +2380,7 @@
     "Hospitalized":100042,
     "NewConfirmed":8675,
     "NewDeaths":44,
-    "Deaths":18721,
+    "Deaths":18789,
     "Confirmed":1859208
   },
   {
@@ -2388,7 +2388,15 @@
     "Hospitalized":98150,
     "NewConfirmed":7706,
     "NewDeaths":66,
-    "Deaths":18787,
+    "Deaths":18855,
     "Confirmed":1866914
+  },
+  {
+    "date":"2021-10-27",
+    "Hospitalized":98096,
+    "NewConfirmed":8452,
+    "NewDeaths":57,
+    "Deaths":18912,
+    "Confirmed":1875366
   }
 ]
