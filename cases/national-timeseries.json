@@ -2406,5 +2406,37 @@
     "NewDeaths":84,
     "Deaths":18996,
     "Confirmed":1885024
+  },
+  {
+    "date":"2021-10-29",
+    "Hospitalized":99301,
+    "NewConfirmed":8968,
+    "NewDeaths":64,
+    "Deaths":19060,
+    "Confirmed":1893992
+  },
+  {
+    "date":"2021-10-30",
+    "Hospitalized":100132,
+    "NewConfirmed":9224,
+    "NewDeaths":88,
+    "Deaths":19148,
+    "Confirmed":1903216
+  },
+  {
+    "date":"2021-10-31",
+    "Hospitalized":100691,
+    "NewConfirmed":8859,
+    "NewDeaths":47,
+    "Deaths":19195,
+    "Confirmed":1912075
+  },
+  {
+    "date":"2021-11-01",
+    "Hospitalized":99227,
+    "NewConfirmed":8165,
+    "NewDeaths":55,
+    "Deaths":19250,
+    "Confirmed":1920240
   }
 ]
