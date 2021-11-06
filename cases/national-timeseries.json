@@ -2462,5 +2462,21 @@
     "NewDeaths":68,
     "Deaths":19452,
     "Confirmed":1943475
+  },
+  {
+    "date":"2021-11-05",
+    "Hospitalized":97300,
+    "NewConfirmed":8148,
+    "NewDeaths":80,
+    "Deaths":19532,
+    "Confirmed":1951623
+  },
+  {
+    "date":"2021-11-06",
+    "Hospitalized":97410,
+    "NewConfirmed":8467,
+    "NewDeaths":69,
+    "Deaths":19601,
+    "Confirmed":1960090
   }
 ]
