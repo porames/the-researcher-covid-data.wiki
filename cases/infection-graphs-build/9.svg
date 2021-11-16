@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2021-11-16T02:14:58.978626</dc:date>
+    <dc:date>2021-11-16T06:21:42.983395</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -64,14 +64,14 @@ L 193.405594 -270.403738
 L 154.384615 -279.824299 
 L 115.363636 -265.693458 
 z
-" id="m6991c4ff33" style="stroke:#dc3545;stroke-opacity:0.3;"/>
+" id="mb73a287475" style="stroke:#dc3545;stroke-opacity:0.3;"/>
     </defs>
-    <g clip-path="url(#p43e6d90c84)">
-     <use style="fill:#dc3545;fill-opacity:0.3;stroke:#dc3545;stroke-opacity:0.3;" x="0" xlink:href="#m6991c4ff33" y="360"/>
+    <g clip-path="url(#p2972f5ba87)">
+     <use style="fill:#dc3545;fill-opacity:0.3;stroke:#dc3545;stroke-opacity:0.3;" x="0" xlink:href="#mb73a287475" y="360"/>
     </g>
    </g>
    <g id="line2d_1">
-    <path clip-path="url(#p43e6d90c84)" d="M 115.363636 94.306542 
+    <path clip-path="url(#p2972f5ba87)" d="M 115.363636 94.306542 
 L 154.384615 80.175701 
 L 193.405594 89.596262 
 L 232.426573 61.334579 
@@ -90,7 +90,7 @@ L 622.636364 179.091589
   </g>
  </g>
  <defs>
-  <clipPath id="p43e6d90c84">
+  <clipPath id="p2972f5ba87">
    <rect height="277.2" width="558" x="90" y="43.2"/>
   </clipPath>
  </defs>
