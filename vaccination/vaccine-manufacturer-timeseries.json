@@ -3443,5 +3443,70 @@
     "Sinovac_rate":6028,
     "Pfizer":9478983,
     "Pfizer_rate":30896
+  },
+  {
+    "date":"2021-11-21",
+    "AstraZeneca":39337379,
+    "AstraZeneca_rate":0,
+    "Johnson & Johnson":6728,
+    "JnJ_rate":0,
+    "Sinopharm":13666248,
+    "Sinopharm_rate":0,
+    "Sinovac":25929853,
+    "Sinovac_rate":0,
+    "Pfizer":9478983,
+    "Pfizer_rate":0
+  },
+  {
+    "date":"2021-11-22",
+    "AstraZeneca":39337379,
+    "AstraZeneca_rate":0,
+    "Johnson & Johnson":6728,
+    "JnJ_rate":0,
+    "Sinopharm":13666248,
+    "Sinopharm_rate":0,
+    "Sinovac":25929853,
+    "Sinovac_rate":0,
+    "Pfizer":9478983,
+    "Pfizer_rate":0
+  },
+  {
+    "date":"2021-11-23",
+    "AstraZeneca":39337379,
+    "AstraZeneca_rate":0,
+    "Johnson & Johnson":6728,
+    "JnJ_rate":0,
+    "Sinopharm":13666248,
+    "Sinopharm_rate":0,
+    "Sinovac":25929853,
+    "Sinovac_rate":0,
+    "Pfizer":9478983,
+    "Pfizer_rate":0
+  },
+  {
+    "date":"2021-11-24",
+    "AstraZeneca":39337379,
+    "AstraZeneca_rate":0,
+    "Johnson & Johnson":6728,
+    "JnJ_rate":0,
+    "Sinopharm":13666248,
+    "Sinopharm_rate":0,
+    "Sinovac":25929853,
+    "Sinovac_rate":0,
+    "Pfizer":9478983,
+    "Pfizer_rate":0
+  },
+  {
+    "date":"2021-11-25",
+    "AstraZeneca":40815995,
+    "AstraZeneca_rate":1478616,
+    "Johnson & Johnson":6767,
+    "JnJ_rate":39,
+    "Sinopharm":13875492,
+    "Sinopharm_rate":209244,
+    "Sinovac":26072871,
+    "Sinovac_rate":143018,
+    "Pfizer":10123790,
+    "Pfizer_rate":644807
   }
 ]
