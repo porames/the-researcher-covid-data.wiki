@@ -3534,5 +3534,18 @@
     "Sinovac_rate":25941886,
     "Pfizer":20686598,
     "Pfizer_rate":10393951
+  },
+  {
+    "date":"2021-11-28",
+    "AstraZeneca":41360025,
+    "AstraZeneca_rate":-41119332,
+    "Johnson & Johnson":6778,
+    "JnJ_rate":-6778,
+    "Sinopharm":13957864,
+    "Sinopharm_rate":-13859224,
+    "Sinovac":26118913,
+    "Sinovac_rate":-25924276,
+    "Pfizer":10396228,
+    "Pfizer_rate":-10290370
   }
 ]
