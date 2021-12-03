@@ -9,31 +9,31 @@
     "id":2,
     "province":"สมุทรสงคราม",
     "name":"อัมพวา",
-    "caseCount":56
+    "caseCount":57
   },
   {
     "id":3,
     "province":"กระบี่",
     "name":"อ่าวลึก",
-    "caseCount":38
+    "caseCount":33
   },
   {
     "id":4,
     "province":"สระแก้ว",
     "name":"อรัญประเทศ",
-    "caseCount":175
+    "caseCount":163
   },
   {
     "id":5,
     "province":"ร้อยเอ็ด",
     "name":"อาจสามารถ",
-    "caseCount":2
+    "caseCount":0
   },
   {
     "id":6,
     "province":"นราธิวาส",
     "name":"บาเจาะ",
-    "caseCount":142
+    "caseCount":114
   },
   {
     "id":7,
@@ -51,7 +51,7 @@
     "id":9,
     "province":"ระยอง",
     "name":"บ้านฉาง",
-    "caseCount":69
+    "caseCount":63
   },
   {
     "id":10,
@@ -87,19 +87,19 @@
     "id":15,
     "province":"ลำพูน",
     "name":"บ้านโฮ่ง",
-    "caseCount":16
+    "caseCount":66
   },
   {
     "id":16,
     "province":"ราชบุรี",
     "name":"บ้านคา",
-    "caseCount":63
+    "caseCount":58
   },
   {
     "id":17,
     "province":"ระยอง",
     "name":"บ้านค่าย",
-    "caseCount":50
+    "caseCount":54
   },
   {
     "id":18,
@@ -123,13 +123,13 @@
     "id":21,
     "province":"เพชรบุรี",
     "name":"บ้านแหลม",
-    "caseCount":29
+    "caseCount":34
   },
   {
     "id":22,
     "province":"เพชรบุรี",
     "name":"บ้านลาด",
-    "caseCount":17
+    "caseCount":21
   },
   {
     "id":23,
@@ -159,7 +159,7 @@
     "id":27,
     "province":"สระบุรี",
     "name":"บ้านหมอ",
-    "caseCount":15
+    "caseCount":13
   },
   {
     "id":28,
@@ -171,49 +171,49 @@
     "id":29,
     "province":"นครนายก",
     "name":"บ้านนา",
-    "caseCount":97
+    "caseCount":101
   },
   {
     "id":30,
     "province":"สุราษฎร์ธานี",
     "name":"บ้านนาเดิม",
-    "caseCount":49
+    "caseCount":51
   },
   {
     "id":31,
     "province":"สุราษฎร์ธานี",
     "name":"บ้านนาสาร",
-    "caseCount":153
+    "caseCount":159
   },
   {
     "id":32,
     "province":"นครพนม",
     "name":"บ้านแพง",
-    "caseCount":14
+    "caseCount":12
   },
   {
     "id":33,
     "province":"สมุทรสาคร",
     "name":"บ้านแพ้ว",
-    "caseCount":64
+    "caseCount":61
   },
   {
     "id":34,
     "province":"ขอนแก่น",
     "name":"บ้านไผ่",
-    "caseCount":8
+    "caseCount":10
   },
   {
     "id":35,
     "province":"ฉะเชิงเทรา",
     "name":"บ้านโพธิ์",
-    "caseCount":35
+    "caseCount":36
   },
   {
     "id":36,
     "province":"พระนครศรีอยุธยา",
     "name":"บ้านแพรก",
-    "caseCount":14
+    "caseCount":17
   },
   {
     "id":37,
@@ -225,7 +225,7 @@
     "id":38,
     "province":"ราชบุรี",
     "name":"บ้านโป่ง",
-    "caseCount":171
+    "caseCount":151
   },
   {
     "id":39,
@@ -237,13 +237,13 @@
     "id":40,
     "province":"ปราจีนบุรี",
     "name":"บ้านสร้าง",
-    "caseCount":16
+    "caseCount":15
   },
   {
     "id":41,
     "province":"สุราษฎร์ธานี",
     "name":"บ้านตาขุน",
-    "caseCount":41
+    "caseCount":44
   },
   {
     "id":42,
@@ -261,31 +261,31 @@
     "id":44,
     "province":"ลำพูน",
     "name":"บ้านธิ",
-    "caseCount":79
+    "caseCount":88
   },
   {
     "id":45,
     "province":"พระนครศรีอยุธยา",
     "name":"บางบาล",
-    "caseCount":37
+    "caseCount":38
   },
   {
     "id":46,
     "province":"สมุทรปราการ",
     "name":"บางบ่อ",
-    "caseCount":115
+    "caseCount":117
   },
   {
     "id":47,
     "province":"กรุงเทพมหานคร",
     "name":"บางบอน",
-    "caseCount":144
+    "caseCount":158
   },
   {
     "id":48,
     "province":"นนทบุรี",
     "name":"บางบัวทอง",
-    "caseCount":346
+    "caseCount":343
   },
   {
     "id":49,
@@ -297,13 +297,13 @@
     "id":50,
     "province":"กรุงเทพมหานคร",
     "name":"บางกะปิ",
-    "caseCount":147
+    "caseCount":156
   },
   {
     "id":51,
     "province":"กรุงเทพมหานคร",
     "name":"บางแค",
-    "caseCount":179
+    "caseCount":181
   },
   {
     "id":52,
@@ -315,151 +315,151 @@
     "id":53,
     "province":"กรุงเทพมหานคร",
     "name":"บางเขน",
-    "caseCount":226
+    "caseCount":210
   },
   {
     "id":54,
     "province":"ฉะเชิงเทรา",
     "name":"บางคล้า",
-    "caseCount":20
+    "caseCount":16
   },
   {
     "id":55,
     "province":"กรุงเทพมหานคร",
     "name":"บางคอแหลม",
-    "caseCount":260
+    "caseCount":302
   },
   {
     "id":56,
     "province":"สมุทรสงคราม",
     "name":"บางคนที",
-    "caseCount":28
+    "caseCount":26
   },
   {
     "id":57,
     "province":"กรุงเทพมหานคร",
     "name":"บางขุนเทียน",
-    "caseCount":295
+    "caseCount":310
   },
   {
     "id":58,
     "province":"สงขลา",
     "name":"บางกล่ำ",
-    "caseCount":312
+    "caseCount":293
   },
   {
     "id":59,
     "province":"พิษณุโลก",
     "name":"บางกระทุ่ม",
-    "caseCount":40
+    "caseCount":25
   },
   {
     "id":60,
     "province":"นนทบุรี",
     "name":"บางกรวย",
-    "caseCount":230
+    "caseCount":228
   },
   {
     "id":61,
     "province":"ชลบุรี",
     "name":"บางละมุง",
-    "caseCount":636
+    "caseCount":645
   },
   {
     "id":62,
     "province":"นครปฐม",
     "name":"บางเลน",
-    "caseCount":47
+    "caseCount":45
   },
   {
     "id":63,
     "province":"พิจิตร",
     "name":"บางมูลนาก",
-    "caseCount":8
+    "caseCount":11
   },
   {
     "id":64,
     "province":"กรุงเทพมหานคร",
     "name":"บางนา",
-    "caseCount":268
+    "caseCount":264
   },
   {
     "id":65,
     "province":"ฉะเชิงเทรา",
     "name":"บางน้ำเปรี้ยว",
-    "caseCount":22
+    "caseCount":21
   },
   {
     "id":66,
     "province":"พระนครศรีอยุธยา",
     "name":"บางปะอิน",
-    "caseCount":171
+    "caseCount":167
   },
   {
     "id":67,
     "province":"พระนครศรีอยุธยา",
     "name":"บางปะหัน",
-    "caseCount":52
+    "caseCount":51
   },
   {
     "id":68,
     "province":"ฉะเชิงเทรา",
     "name":"บางปะกง",
-    "caseCount":101
+    "caseCount":92
   },
   {
     "id":69,
     "province":"ราชบุรี",
     "name":"บางแพ",
-    "caseCount":73
+    "caseCount":67
   },
   {
     "id":70,
     "province":"กรุงเทพมหานคร",
     "name":"บางพลัด",
-    "caseCount":178
+    "caseCount":173
   },
   {
     "id":71,
     "province":"สมุทรปราการ",
     "name":"บางพลี",
-    "caseCount":573
+    "caseCount":575
   },
   {
     "id":72,
     "province":"สุพรรณบุรี",
     "name":"บางปลาม้า",
-    "caseCount":60
+    "caseCount":62
   },
   {
     "id":73,
     "province":"สิงห์บุรี",
     "name":"บางระจัน",
-    "caseCount":59
+    "caseCount":51
   },
   {
     "id":74,
     "province":"กรุงเทพมหานคร",
     "name":"บางรัก",
-    "caseCount":176
+    "caseCount":211
   },
   {
     "id":75,
     "province":"พิษณุโลก",
     "name":"บางระกำ",
-    "caseCount":37
+    "caseCount":38
   },
   {
     "id":76,
     "province":"พระนครศรีอยุธยา",
     "name":"บางไทร",
-    "caseCount":109
+    "caseCount":93
   },
   {
     "id":77,
     "province":"พระนครศรีอยุธยา",
     "name":"บางซ้าย",
-    "caseCount":14
+    "caseCount":12
   },
   {
     "id":78,
@@ -471,49 +471,49 @@
     "id":79,
     "province":"ประจวบคีรีขันธ์",
     "name":"บางสะพาน",
-    "caseCount":120
+    "caseCount":137
   },
   {
     "id":80,
     "province":"ประจวบคีรีขันธ์",
     "name":"บางสะพานน้อย",
-    "caseCount":25
+    "caseCount":53
   },
   {
     "id":81,
     "province":"กรุงเทพมหานคร",
     "name":"บางซื่อ",
-    "caseCount":262
+    "caseCount":231
   },
   {
     "id":82,
     "province":"นนทบุรี",
     "name":"บางใหญ่",
-    "caseCount":234
+    "caseCount":225
   },
   {
     "id":83,
     "province":"กรุงเทพมหานคร",
     "name":"บางกอกน้อย",
-    "caseCount":313
+    "caseCount":319
   },
   {
     "id":84,
     "province":"กรุงเทพมหานคร",
     "name":"บางกอกใหญ่",
-    "caseCount":91
+    "caseCount":96
   },
   {
     "id":85,
     "province":"ยะลา",
     "name":"บันนังสตา",
-    "caseCount":243
+    "caseCount":236
   },
   {
     "id":86,
     "province":"นครสวรรค์",
     "name":"บรรพตพิสัย",
-    "caseCount":49
+    "caseCount":52
   },
   {
     "id":87,
@@ -525,7 +525,7 @@
     "id":88,
     "province":"ยะลา",
     "name":"เบตง",
-    "caseCount":288
+    "caseCount":246
   },
   {
     "id":89,
@@ -537,7 +537,7 @@
     "id":90,
     "province":"กาญจนบุรี",
     "name":"บ่อพลอย",
-    "caseCount":27
+    "caseCount":17
   },
   {
     "id":91,
@@ -549,7 +549,7 @@
     "id":92,
     "province":"ชลบุรี",
     "name":"บ่อทอง",
-    "caseCount":42
+    "caseCount":39
   },
   {
     "id":93,
@@ -591,13 +591,13 @@
     "id":99,
     "province":"กรุงเทพมหานคร",
     "name":"บึงกุ่ม",
-    "caseCount":107
+    "caseCount":111
   },
   {
     "id":100,
     "province":"พิจิตร",
     "name":"บึงนาราง",
-    "caseCount":2
+    "caseCount":1
   },
   {
     "id":101,
@@ -609,7 +609,7 @@
     "id":102,
     "province":"กำแพงเพชร",
     "name":"บึงสามัคคี",
-    "caseCount":0
+    "caseCount":1
   },
   {
     "id":103,
@@ -621,43 +621,43 @@
     "id":104,
     "province":"อุบลราชธานี",
     "name":"บุณฑริก",
-    "caseCount":25
+    "caseCount":26
   },
   {
     "id":105,
     "province":"เพชรบุรี",
     "name":"ชะอำ",
-    "caseCount":101
+    "caseCount":106
   },
   {
     "id":106,
     "province":"นครศรีธรรมราช",
     "name":"ชะอวด",
-    "caseCount":5
+    "caseCount":6
   },
   {
     "id":107,
     "province":"ลำปาง",
     "name":"แจ้ห่ม",
-    "caseCount":8
+    "caseCount":9
   },
   {
     "id":108,
     "province":"ลพบุรี",
     "name":"ชัยบาดาล",
-    "caseCount":17
+    "caseCount":18
   },
   {
     "id":109,
     "province":"สุราษฎร์ธานี",
     "name":"ชัยบุรี",
-    "caseCount":87
+    "caseCount":90
   },
   {
     "id":110,
     "province":"เชียงใหม่",
     "name":"ไชยปราการ",
-    "caseCount":6
+    "caseCount":4
   },
   {
     "id":111,
@@ -669,7 +669,7 @@
     "id":112,
     "province":"สุราษฎร์ธานี",
     "name":"ไชยา",
-    "caseCount":266
+    "caseCount":270
   },
   {
     "id":113,
@@ -687,7 +687,7 @@
     "id":115,
     "province":"สระบุรี",
     "name":"เฉลิมพระเกียรติ",
-    "caseCount":36
+    "caseCount":30
   },
   {
     "id":116,
@@ -723,13 +723,13 @@
     "id":121,
     "province":"สงขลา",
     "name":"จะนะ",
-    "caseCount":753
+    "caseCount":729
   },
   {
     "id":122,
     "province":"นราธิวาส",
     "name":"จะแนะ",
-    "caseCount":48
+    "caseCount":49
   },
   {
     "id":123,
@@ -759,7 +759,7 @@
     "id":127,
     "province":"พิษณุโลก",
     "name":"ชาติตระการ",
-    "caseCount":7
+    "caseCount":8
   },
   {
     "id":128,
@@ -771,7 +771,7 @@
     "id":129,
     "province":"กรุงเทพมหานคร",
     "name":"จตุจักร",
-    "caseCount":202
+    "caseCount":190
   },
   {
     "id":130,
@@ -795,7 +795,7 @@
     "id":133,
     "province":"เชียงใหม่",
     "name":"เชียงดาว",
-    "caseCount":62
+    "caseCount":64
   },
   {
     "id":134,
@@ -813,13 +813,13 @@
     "id":136,
     "province":"เชียงราย",
     "name":"เชียงของ",
-    "caseCount":14
+    "caseCount":12
   },
   {
     "id":137,
     "province":"ร้อยเอ็ด",
     "name":"เชียงขวัญ",
-    "caseCount":16
+    "caseCount":21
   },
   {
     "id":138,
@@ -837,7 +837,7 @@
     "id":140,
     "province":"เชียงราย",
     "name":"เชียงแสน",
-    "caseCount":15
+    "caseCount":21
   },
   {
     "id":141,
@@ -849,7 +849,7 @@
     "id":142,
     "province":"นราธิวาส",
     "name":"เจาะไอร้อง",
-    "caseCount":55
+    "caseCount":54
   },
   {
     "id":143,
@@ -861,7 +861,7 @@
     "id":144,
     "province":"ราชบุรี",
     "name":"จอมบึง",
-    "caseCount":59
+    "caseCount":66
   },
   {
     "id":145,
@@ -873,19 +873,19 @@
     "id":146,
     "province":"กรุงเทพมหานคร",
     "name":"จอมทอง",
-    "caseCount":247
+    "caseCount":252
   },
   {
     "id":147,
     "province":"เชียงใหม่",
     "name":"จอมทอง",
-    "caseCount":37
+    "caseCount":36
   },
   {
     "id":148,
     "province":"เพชรบูรณ์",
     "name":"ชนแดน",
-    "caseCount":16
+    "caseCount":15
   },
   {
     "id":149,
@@ -909,7 +909,7 @@
     "id":152,
     "province":"ขอนแก่น",
     "name":"ชุมแพ",
-    "caseCount":218
+    "caseCount":207
   },
   {
     "id":153,
@@ -921,7 +921,7 @@
     "id":154,
     "province":"นครสวรรค์",
     "name":"ชุมแสง",
-    "caseCount":9
+    "caseCount":8
   },
   {
     "id":155,
@@ -939,19 +939,19 @@
     "id":157,
     "province":"พะเยา",
     "name":"จุน",
-    "caseCount":6
+    "caseCount":4
   },
   {
     "id":158,
     "province":"ราชบุรี",
     "name":"ดำเนินสะดวก",
-    "caseCount":137
+    "caseCount":135
   },
   {
     "id":159,
     "province":"สุพรรณบุรี",
     "name":"ด่านช้าง",
-    "caseCount":133
+    "caseCount":93
   },
   {
     "id":160,
@@ -963,13 +963,13 @@
     "id":161,
     "province":"กาญจนบุรี",
     "name":"ด่านมะขามเตี้ย",
-    "caseCount":20
+    "caseCount":16
   },
   {
     "id":162,
     "province":"เลย",
     "name":"ด่านซ้าย",
-    "caseCount":43
+    "caseCount":46
   },
   {
     "id":163,
@@ -981,25 +981,25 @@
     "id":164,
     "province":"อุบลราชธานี",
     "name":"เดชอุดม",
-    "caseCount":52
+    "caseCount":44
   },
   {
     "id":165,
     "province":"กรุงเทพมหานคร",
     "name":"ดินแดง",
-    "caseCount":141
+    "caseCount":139
   },
   {
     "id":166,
     "province":"สุพรรณบุรี",
     "name":"เดิมบางนางบวช",
-    "caseCount":5
+    "caseCount":2
   },
   {
     "id":167,
     "province":"เชียงใหม่",
     "name":"ดอยหล่อ",
-    "caseCount":5
+    "caseCount":6
   },
   {
     "id":168,
@@ -1011,13 +1011,13 @@
     "id":169,
     "province":"เชียงใหม่",
     "name":"ดอยสะเก็ด",
-    "caseCount":203
+    "caseCount":202
   },
   {
     "id":170,
     "province":"เชียงใหม่",
     "name":"ดอยเต่า",
-    "caseCount":5
+    "caseCount":7
   },
   {
     "id":171,
@@ -1047,7 +1047,7 @@
     "id":175,
     "province":"กรุงเทพมหานคร",
     "name":"ดอนเมือง",
-    "caseCount":72
+    "caseCount":67
   },
   {
     "id":176,
@@ -1059,19 +1059,19 @@
     "id":177,
     "province":"สุราษฎร์ธานี",
     "name":"ดอนสัก",
-    "caseCount":80
+    "caseCount":85
   },
   {
     "id":178,
     "province":"มุกดาหาร",
     "name":"ดอนตาล",
-    "caseCount":1
+    "caseCount":0
   },
   {
     "id":179,
     "province":"นครปฐม",
     "name":"ดอนตูม",
-    "caseCount":104
+    "caseCount":83
   },
   {
     "id":180,
@@ -1083,19 +1083,19 @@
     "id":181,
     "province":"มุกดาหาร",
     "name":"ดงหลวง",
-    "caseCount":1
+    "caseCount":0
   },
   {
     "id":182,
     "province":"กรุงเทพมหานคร",
     "name":"ดุสิต",
-    "caseCount":109
+    "caseCount":96
   },
   {
     "id":183,
     "province":"เลย",
     "name":"เอราวัณ",
-    "caseCount":2
+    "caseCount":3
   },
   {
     "id":184,
@@ -1107,7 +1107,7 @@
     "id":185,
     "province":"เชียงใหม่",
     "name":"ฝาง",
-    "caseCount":17
+    "caseCount":25
   },
   {
     "id":186,
@@ -1131,7 +1131,7 @@
     "id":189,
     "province":"เชียงใหม่",
     "name":"หางดง",
-    "caseCount":149
+    "caseCount":148
   },
   {
     "id":190,
@@ -1149,19 +1149,19 @@
     "id":192,
     "province":"สงขลา",
     "name":"หาดใหญ่",
-    "caseCount":2158
+    "caseCount":2071
   },
   {
     "id":193,
     "province":"เชียงใหม่",
     "name":"ฮอด",
-    "caseCount":48
+    "caseCount":40
   },
   {
     "id":194,
     "province":"ประจวบคีรีขันธ์",
     "name":"หัวหิน",
-    "caseCount":381
+    "caseCount":377
   },
   {
     "id":195,
@@ -1173,7 +1173,7 @@
     "id":196,
     "province":"อำนาจเจริญ",
     "name":"หัวตะพาน",
-    "caseCount":9
+    "caseCount":6
   },
   {
     "id":197,
@@ -1185,19 +1185,19 @@
     "id":198,
     "province":"กรุงเทพมหานคร",
     "name":"ห้วยขวาง",
-    "caseCount":182
+    "caseCount":180
   },
   {
     "id":199,
     "province":"กาญจนบุรี",
     "name":"ห้วยกระเจา",
-    "caseCount":4
+    "caseCount":2
   },
   {
     "id":200,
     "province":"กาฬสินธุ์",
     "name":"ห้วยเม็ก",
-    "caseCount":36
+    "caseCount":14
   },
   {
     "id":201,
@@ -1227,13 +1227,13 @@
     "id":205,
     "province":"ตรัง",
     "name":"ห้วยยอด",
-    "caseCount":179
+    "caseCount":180
   },
   {
     "id":206,
     "province":"สิงห์บุรี",
     "name":"อินทร์บุรี",
-    "caseCount":22
+    "caseCount":23
   },
   {
     "id":207,
@@ -1245,25 +1245,25 @@
     "id":208,
     "province":"ปราจีนบุรี",
     "name":"กบินทร์บุรี",
-    "caseCount":395
+    "caseCount":379
   },
   {
     "id":209,
     "province":"มหาสารคาม",
     "name":"แกดำ",
-    "caseCount":3
+    "caseCount":4
   },
   {
     "id":210,
     "province":"จันทบุรี",
     "name":"แก่งหางแมว",
-    "caseCount":18
+    "caseCount":19
   },
   {
     "id":211,
     "province":"สระบุรี",
     "name":"แก่งคอย",
-    "caseCount":260
+    "caseCount":259
   },
   {
     "id":212,
@@ -1287,49 +1287,49 @@
     "id":215,
     "province":"กาฬสินธุ์",
     "name":"กมลาไสย",
-    "caseCount":22
+    "caseCount":17
   },
   {
     "id":216,
     "province":"นครปฐม",
     "name":"กำแพงแสน",
-    "caseCount":102
+    "caseCount":96
   },
   {
     "id":217,
     "province":"สุราษฎร์ธานี",
     "name":"กาญจนดิษฐ์",
-    "caseCount":195
+    "caseCount":185
   },
   {
     "id":218,
     "province":"ตรัง",
     "name":"กันตัง",
-    "caseCount":474
+    "caseCount":449
   },
   {
     "id":219,
     "province":"ศรีสะเกษ",
     "name":"กันทรลักษ์",
-    "caseCount":26
+    "caseCount":27
   },
   {
     "id":220,
     "province":"ศรีสะเกษ",
     "name":"กันทรารมย์",
-    "caseCount":21
+    "caseCount":20
   },
   {
     "id":221,
     "province":"มหาสารคาม",
     "name":"กันทรวิชัย",
-    "caseCount":46
+    "caseCount":54
   },
   {
     "id":222,
     "province":"นครสวรรค์",
     "name":"เก้าเลี้ยว",
-    "caseCount":132
+    "caseCount":145
   },
   {
     "id":223,
@@ -1341,7 +1341,7 @@
     "id":224,
     "province":"ปัตตานี",
     "name":"กะพ้อ",
-    "caseCount":39
+    "caseCount":51
   },
   {
     "id":225,
@@ -1353,7 +1353,7 @@
     "id":226,
     "province":"พังงา",
     "name":"กะปง",
-    "caseCount":11
+    "caseCount":13
   },
   {
     "id":227,
@@ -1365,13 +1365,13 @@
     "id":228,
     "province":"ร้อยเอ็ด",
     "name":"เกษตรวิสัย",
-    "caseCount":53
+    "caseCount":54
   },
   {
     "id":229,
     "province":"ภูเก็ต",
     "name":"กะทู้",
-    "caseCount":447
+    "caseCount":473
   },
   {
     "id":230,
@@ -1383,13 +1383,13 @@
     "id":231,
     "province":"สิงห์บุรี",
     "name":"ค่ายบางระจัน",
-    "caseCount":31
+    "caseCount":30
   },
   {
     "id":232,
     "province":"ยโสธร",
     "name":"คำเขื่อนแก้ว",
-    "caseCount":9
+    "caseCount":8
   },
   {
     "id":233,
@@ -1407,7 +1407,7 @@
     "id":235,
     "province":"สกลนคร",
     "name":"คำตากล้า",
-    "caseCount":4
+    "caseCount":3
   },
   {
     "id":236,
@@ -1425,7 +1425,7 @@
     "id":238,
     "province":"กรุงเทพมหานคร",
     "name":"คันนายาว",
-    "caseCount":114
+    "caseCount":107
   },
   {
     "id":239,
@@ -1437,25 +1437,25 @@
     "id":240,
     "province":"กำแพงเพชร",
     "name":"ขาณุวรลักษบุรี",
-    "caseCount":61
+    "caseCount":79
   },
   {
     "id":241,
     "province":"พัทลุง",
     "name":"เขาชัยสน",
-    "caseCount":148
+    "caseCount":155
   },
   {
     "id":242,
     "province":"สระแก้ว",
     "name":"เขาฉกรรจ์",
-    "caseCount":46
+    "caseCount":41
   },
   {
     "id":243,
     "province":"ระยอง",
     "name":"เขาชะเมา",
-    "caseCount":36
+    "caseCount":20
   },
   {
     "id":244,
@@ -1467,7 +1467,7 @@
     "id":245,
     "province":"เพชรบูรณ์",
     "name":"เขาค้อ",
-    "caseCount":93
+    "caseCount":89
   },
   {
     "id":246,
@@ -1479,13 +1479,13 @@
     "id":247,
     "province":"ตราด",
     "name":"เขาสมิง",
-    "caseCount":211
+    "caseCount":205
   },
   {
     "id":248,
     "province":"ขอนแก่น",
     "name":"เขาสวนกวาง",
-    "caseCount":14
+    "caseCount":11
   },
   {
     "id":249,
@@ -1497,55 +1497,55 @@
     "id":250,
     "province":"เพชรบุรี",
     "name":"เขาย้อย",
-    "caseCount":120
+    "caseCount":125
   },
   {
     "id":251,
     "province":"อุบลราชธานี",
     "name":"เขมราฐ",
-    "caseCount":8
+    "caseCount":4
   },
   {
     "id":252,
     "province":"สุราษฎร์ธานี",
     "name":"เคียนซา",
-    "caseCount":91
+    "caseCount":84
   },
   {
     "id":253,
     "province":"สุโขทัย",
     "name":"คีรีมาศ",
-    "caseCount":9
+    "caseCount":8
   },
   {
     "id":254,
     "province":"สุราษฎร์ธานี",
     "name":"คีรีรัฐนิคม",
-    "caseCount":99
+    "caseCount":95
   },
   {
     "id":255,
     "province":"สระแก้ว",
     "name":"คลองหาด",
-    "caseCount":73
+    "caseCount":68
   },
   {
     "id":256,
     "province":"สงขลา",
     "name":"คลองหอยโข่ง",
-    "caseCount":46
+    "caseCount":45
   },
   {
     "id":257,
     "province":"กำแพงเพชร",
     "name":"คลองขลุง",
-    "caseCount":79
+    "caseCount":64
   },
   {
     "id":258,
     "province":"ฉะเชิงเทรา",
     "name":"คลองเขื่อน",
-    "caseCount":1
+    "caseCount":0
   },
   {
     "id":259,
@@ -1557,43 +1557,43 @@
     "id":260,
     "province":"ปทุมธานี",
     "name":"คลองหลวง",
-    "caseCount":338
+    "caseCount":320
   },
   {
     "id":261,
     "province":"กรุงเทพมหานคร",
     "name":"คลองสามวา",
-    "caseCount":184
+    "caseCount":175
   },
   {
     "id":262,
     "province":"กรุงเทพมหานคร",
     "name":"คลองสาน",
-    "caseCount":107
+    "caseCount":113
   },
   {
     "id":263,
     "province":"กระบี่",
     "name":"คลองท่อม",
-    "caseCount":263
+    "caseCount":271
   },
   {
     "id":264,
     "province":"กรุงเทพมหานคร",
     "name":"คลองเตย",
-    "caseCount":151
+    "caseCount":152
   },
   {
     "id":265,
     "province":"ตราด",
     "name":"คลองใหญ่",
-    "caseCount":123
+    "caseCount":122
   },
   {
     "id":266,
     "province":"จันทบุรี",
     "name":"ขลุง",
-    "caseCount":73
+    "caseCount":68
   },
   {
     "id":267,
@@ -1605,25 +1605,25 @@
     "id":268,
     "province":"ลพบุรี",
     "name":"โคกเจริญ",
-    "caseCount":6
+    "caseCount":8
   },
   {
     "id":269,
     "province":"ปัตตานี",
     "name":"โคกโพธิ์",
-    "caseCount":494
+    "caseCount":474
   },
   {
     "id":270,
     "province":"ขอนแก่น",
     "name":"โคกโพธิ์ไชย",
-    "caseCount":2
+    "caseCount":1
   },
   {
     "id":271,
     "province":"ลพบุรี",
     "name":"โคกสำโรง",
-    "caseCount":77
+    "caseCount":76
   },
   {
     "id":272,
@@ -1635,7 +1635,7 @@
     "id":273,
     "province":"สระแก้ว",
     "name":"โคกสูง",
-    "caseCount":141
+    "caseCount":139
   },
   {
     "id":274,
@@ -1671,7 +1671,7 @@
     "id":279,
     "province":"อุบลราชธานี",
     "name":"โขงเจียม",
-    "caseCount":1
+    "caseCount":3
   },
   {
     "id":280,
@@ -1689,19 +1689,19 @@
     "id":282,
     "province":"สตูล",
     "name":"ควนกาหลง",
-    "caseCount":58
+    "caseCount":56
   },
   {
     "id":283,
     "province":"พัทลุง",
     "name":"ควนขนุน",
-    "caseCount":219
+    "caseCount":215
   },
   {
     "id":284,
     "province":"สงขลา",
     "name":"ควนเนียง",
-    "caseCount":130
+    "caseCount":108
   },
   {
     "id":285,
@@ -1713,13 +1713,13 @@
     "id":286,
     "province":"ศรีสะเกษ",
     "name":"ขุขันธ์",
-    "caseCount":169
+    "caseCount":126
   },
   {
     "id":287,
     "province":"ศรีสะเกษ",
     "name":"ขุนหาญ",
-    "caseCount":23
+    "caseCount":21
   },
   {
     "id":288,
@@ -1737,7 +1737,7 @@
     "id":290,
     "province":"พังงา",
     "name":"คุระบุรี",
-    "caseCount":86
+    "caseCount":81
   },
   {
     "id":291,
@@ -1749,13 +1749,13 @@
     "id":292,
     "province":"ระยอง",
     "name":"แกลง",
-    "caseCount":145
+    "caseCount":102
   },
   {
     "id":293,
     "province":"ชลบุรี",
     "name":"เกาะจันทร์",
-    "caseCount":12
+    "caseCount":10
   },
   {
     "id":294,
@@ -1779,43 +1779,43 @@
     "id":297,
     "province":"กระบี่",
     "name":"เกาะลันตา",
-    "caseCount":199
+    "caseCount":181
   },
   {
     "id":298,
     "province":"สุราษฎร์ธานี",
     "name":"เกาะพะงัน",
-    "caseCount":296
+    "caseCount":281
   },
   {
     "id":299,
     "province":"สุราษฎร์ธานี",
     "name":"เกาะสมุย",
-    "caseCount":430
+    "caseCount":448
   },
   {
     "id":300,
     "province":"ชลบุรี",
     "name":"เกาะสีชัง",
-    "caseCount":1
+    "caseCount":2
   },
   {
     "id":301,
     "province":"พังงา",
     "name":"เกาะยาว",
-    "caseCount":20
+    "caseCount":22
   },
   {
     "id":302,
     "province":"สุโขทัย",
     "name":"กงไกรลาศ",
-    "caseCount":55
+    "caseCount":42
   },
   {
     "id":303,
     "province":"พัทลุง",
     "name":"กงหรา",
-    "caseCount":78
+    "caseCount":106
   },
   {
     "id":304,
@@ -1827,13 +1827,13 @@
     "id":305,
     "province":"มหาสารคาม",
     "name":"โกสุมพิสัย",
-    "caseCount":8
+    "caseCount":9
   },
   {
     "id":306,
     "province":"ระนอง",
     "name":"กระบุรี",
-    "caseCount":40
+    "caseCount":44
   },
   {
     "id":307,
@@ -1845,7 +1845,7 @@
     "id":308,
     "province":"สงขลา",
     "name":"กระแสสินธุ์",
-    "caseCount":13
+    "caseCount":7
   },
   {
     "id":309,
@@ -1857,7 +1857,7 @@
     "id":310,
     "province":"สมุทรสาคร",
     "name":"กระทุ่มแบน",
-    "caseCount":190
+    "caseCount":192
   },
   {
     "id":311,
@@ -1869,7 +1869,7 @@
     "id":312,
     "province":"ยะลา",
     "name":"กรงปินัง",
-    "caseCount":56
+    "caseCount":58
   },
   {
     "id":313,
@@ -1881,13 +1881,13 @@
     "id":314,
     "province":"กาฬสินธุ์",
     "name":"กุฉินารายณ์",
-    "caseCount":47
+    "caseCount":43
   },
   {
     "id":315,
     "province":"ประจวบคีรีขันธ์",
     "name":"กุยบุรี",
-    "caseCount":22
+    "caseCount":21
   },
   {
     "id":316,
@@ -1899,7 +1899,7 @@
     "id":317,
     "province":"สกลนคร",
     "name":"กุสุมาลย์",
-    "caseCount":6
+    "caseCount":5
   },
   {
     "id":318,
@@ -1917,25 +1917,25 @@
     "id":320,
     "province":"ยโสธร",
     "name":"กุดชุม",
-    "caseCount":2
+    "caseCount":4
   },
   {
     "id":321,
     "province":"อุบลราชธานี",
     "name":"กุดข้าวปุ้น",
-    "caseCount":4
+    "caseCount":3
   },
   {
     "id":322,
     "province":"มหาสารคาม",
     "name":"กุดรัง",
-    "caseCount":1
+    "caseCount":2
   },
   {
     "id":323,
     "province":"สตูล",
     "name":"ละงู",
-    "caseCount":312
+    "caseCount":333
   },
   {
     "id":324,
@@ -1947,13 +1947,13 @@
     "id":325,
     "province":"ตราด",
     "name":"แหลมงอบ",
-    "caseCount":42
+    "caseCount":41
   },
   {
     "id":326,
     "province":"จันทบุรี",
     "name":"แหลมสิงห์",
-    "caseCount":52
+    "caseCount":51
   },
   {
     "id":327,
@@ -1965,13 +1965,13 @@
     "id":328,
     "province":"กรุงเทพมหานคร",
     "name":"หลักสี่",
-    "caseCount":112
+    "caseCount":102
   },
   {
     "id":329,
     "province":"ปทุมธานี",
     "name":"ลำลูกกา",
-    "caseCount":256
+    "caseCount":234
   },
   {
     "id":330,
@@ -1983,7 +1983,7 @@
     "id":331,
     "province":"ลพบุรี",
     "name":"ลำสนธิ",
-    "caseCount":11
+    "caseCount":13
   },
   {
     "id":332,
@@ -1995,7 +1995,7 @@
     "id":333,
     "province":"กระบี่",
     "name":"ลำทับ",
-    "caseCount":11
+    "caseCount":13
   },
   {
     "id":334,
@@ -2019,7 +2019,7 @@
     "id":337,
     "province":"อุทัยธานี",
     "name":"ลานสัก",
-    "caseCount":16
+    "caseCount":10
   },
   {
     "id":338,
@@ -2031,7 +2031,7 @@
     "id":339,
     "province":"ชุมพร",
     "name":"หลังสวน",
-    "caseCount":207
+    "caseCount":212
   },
   {
     "id":340,
@@ -2049,37 +2049,37 @@
     "id":342,
     "province":"อุตรดิตถ์",
     "name":"ลับแล",
-    "caseCount":36
+    "caseCount":31
   },
   {
     "id":343,
     "province":"พระนครศรีอยุธยา",
     "name":"ลาดบัวหลวง",
-    "caseCount":12
+    "caseCount":11
   },
   {
     "id":344,
     "province":"กรุงเทพมหานคร",
     "name":"ลาดกระบัง",
-    "caseCount":242
+    "caseCount":246
   },
   {
     "id":345,
     "province":"ปทุมธานี",
     "name":"ลาดหลุมแก้ว",
-    "caseCount":40
+    "caseCount":46
   },
   {
     "id":346,
     "province":"กรุงเทพมหานคร",
     "name":"ลาดพร้าว",
-    "caseCount":397
+    "caseCount":393
   },
   {
     "id":347,
     "province":"นครสวรรค์",
     "name":"ลาดยาว",
-    "caseCount":41
+    "caseCount":45
   },
   {
     "id":348,
@@ -2091,19 +2091,19 @@
     "id":349,
     "province":"ยโสธร",
     "name":"เลิงนกทา",
-    "caseCount":10
+    "caseCount":18
   },
   {
     "id":350,
     "province":"เพชรบูรณ์",
     "name":"หล่มเก่า",
-    "caseCount":132
+    "caseCount":92
   },
   {
     "id":351,
     "province":"เพชรบูรณ์",
     "name":"หล่มสัก",
-    "caseCount":56
+    "caseCount":49
   },
   {
     "id":352,
@@ -2121,25 +2121,25 @@
     "id":354,
     "province":"เชียงใหม่",
     "name":"แม่อาย",
-    "caseCount":15
+    "caseCount":16
   },
   {
     "id":355,
     "province":"เชียงใหม่",
     "name":"แม่แจ่ม",
-    "caseCount":17
+    "caseCount":18
   },
   {
     "id":356,
     "province":"พะเยา",
     "name":"แม่ใจ",
-    "caseCount":2
+    "caseCount":1
   },
   {
     "id":357,
     "province":"เชียงราย",
     "name":"แม่จัน",
-    "caseCount":5
+    "caseCount":6
   },
   {
     "id":358,
@@ -2151,31 +2151,31 @@
     "id":359,
     "province":"เชียงราย",
     "name":"แม่ฟ้าหลวง",
-    "caseCount":12
+    "caseCount":19
   },
   {
     "id":360,
     "province":"แม่ฮ่องสอน",
     "name":"แม่ลาน้อย",
-    "caseCount":157
+    "caseCount":161
   },
   {
     "id":361,
     "province":"ปัตตานี",
     "name":"แม่ลาน",
-    "caseCount":52
+    "caseCount":53
   },
   {
     "id":362,
     "province":"เชียงราย",
     "name":"แม่ลาว",
-    "caseCount":10
+    "caseCount":11
   },
   {
     "id":363,
     "province":"ลำปาง",
     "name":"แม่เมาะ",
-    "caseCount":5
+    "caseCount":4
   },
   {
     "id":364,
@@ -2187,43 +2187,43 @@
     "id":365,
     "province":"ลำปาง",
     "name":"แม่พริก",
-    "caseCount":0
+    "caseCount":1
   },
   {
     "id":366,
     "province":"นครสวรรค์",
     "name":"แม่เปิน",
-    "caseCount":3
+    "caseCount":9
   },
   {
     "id":367,
     "province":"ตาก",
     "name":"แม่ระมาด",
-    "caseCount":117
+    "caseCount":119
   },
   {
     "id":368,
     "province":"เชียงใหม่",
     "name":"แม่ริม",
-    "caseCount":273
+    "caseCount":277
   },
   {
     "id":369,
     "province":"เชียงราย",
     "name":"แม่สาย",
-    "caseCount":106
+    "caseCount":98
   },
   {
     "id":370,
     "province":"แม่ฮ่องสอน",
     "name":"แม่สะเรียง",
-    "caseCount":165
+    "caseCount":171
   },
   {
     "id":371,
     "province":"ตาก",
     "name":"แม่สอด",
-    "caseCount":239
+    "caseCount":233
   },
   {
     "id":372,
@@ -2235,7 +2235,7 @@
     "id":373,
     "province":"เชียงใหม่",
     "name":"แม่แตง",
-    "caseCount":82
+    "caseCount":80
   },
   {
     "id":374,
@@ -2259,7 +2259,7 @@
     "id":377,
     "province":"นครสวรรค์",
     "name":"แม่วงก์",
-    "caseCount":16
+    "caseCount":18
   },
   {
     "id":378,
@@ -2271,85 +2271,85 @@
     "id":379,
     "province":"พระนครศรีอยุธยา",
     "name":"มหาราช",
-    "caseCount":2
+    "caseCount":3
   },
   {
     "id":380,
     "province":"ปัตตานี",
     "name":"ไม้แก่น",
-    "caseCount":31
+    "caseCount":27
   },
   {
     "id":381,
     "province":"จันทบุรี",
     "name":"มะขาม",
-    "caseCount":38
+    "caseCount":35
   },
   {
     "id":382,
     "province":"สตูล",
     "name":"มะนัง",
-    "caseCount":49
+    "caseCount":44
   },
   {
     "id":383,
     "province":"ขอนแก่น",
     "name":"มัญจาคีรี",
-    "caseCount":15
+    "caseCount":16
   },
   {
     "id":384,
     "province":"ชัยนาท",
     "name":"มโนรมย์",
-    "caseCount":3
+    "caseCount":7
   },
   {
     "id":385,
     "province":"ปัตตานี",
     "name":"มายอ",
-    "caseCount":119
+    "caseCount":110
   },
   {
     "id":386,
     "province":"กรุงเทพมหานคร",
     "name":"มีนบุรี",
-    "caseCount":302
+    "caseCount":262
   },
   {
     "id":387,
     "province":"ร้อยเอ็ด",
     "name":"เมยวดี",
-    "caseCount":1
+    "caseCount":0
   },
   {
     "id":388,
     "province":"สระบุรี",
     "name":"มวกเหล็ก",
-    "caseCount":37
+    "caseCount":35
   },
   {
     "id":389,
     "province":"อุบลราชธานี",
     "name":"ม่วงสามสิบ",
-    "caseCount":15
+    "caseCount":14
   },
   {
     "id":390,
     "province":"อำนาจเจริญ",
     "name":"เมืองอำนาจเจริญ",
-    "caseCount":23
+    "caseCount":22
   },
   {
     "id":391,
     "province":"อ่างทอง",
     "name":"เมืองอ่างทอง",
-    "caseCount":20
+    "caseCount":17
   },
   {
     "id":392,
     "province":"บึงกาฬ",
     "name":"เมืองบึงกาฬ",
-    "caseCount":17
+    "caseCount":20
   },
   {
     "id":393,
@@ -2361,13 +2361,13 @@
     "id":394,
     "province":"ฉะเชิงเทรา",
     "name":"เมืองฉะเชิงเทรา",
-    "caseCount":170
+    "caseCount":172
   },
   {
     "id":395,
     "province":"ชัยนาท",
     "name":"เมืองชัยนาท",
-    "caseCount":56
+    "caseCount":57
   },
   {
     "id":396,
@@ -2379,121 +2379,121 @@
     "id":397,
     "province":"ศรีสะเกษ",
     "name":"เมืองจันทร์",
-    "caseCount":14
+    "caseCount":13
   },
   {
     "id":398,
     "province":"จันทบุรี",
     "name":"เมืองจันทบุรี",
-    "caseCount":197
+    "caseCount":185
   },
   {
     "id":399,
     "province":"เชียงใหม่",
     "name":"เมืองเชียงใหม่",
-    "caseCount":1237
+    "caseCount":1252
   },
   {
     "id":400,
     "province":"เชียงราย",
     "name":"เมืองเชียงราย",
-    "caseCount":276
+    "caseCount":267
   },
   {
     "id":401,
     "province":"ชลบุรี",
     "name":"เมืองชลบุรี",
-    "caseCount":515
+    "caseCount":476
   },
   {
     "id":402,
     "province":"ชุมพร",
     "name":"เมืองชุมพร",
-    "caseCount":234
+    "caseCount":217
   },
   {
     "id":403,
     "province":"กาฬสินธุ์",
     "name":"เมืองกาฬสินธุ์",
-    "caseCount":94
+    "caseCount":83
   },
   {
     "id":404,
     "province":"กำแพงเพชร",
     "name":"เมืองกำแพงเพชร",
-    "caseCount":47
+    "caseCount":45
   },
   {
     "id":405,
     "province":"กาญจนบุรี",
     "name":"เมืองกาญจนบุรี",
-    "caseCount":177
+    "caseCount":157
   },
   {
     "id":406,
     "province":"ขอนแก่น",
     "name":"เมืองขอนแก่น",
-    "caseCount":692
+    "caseCount":671
   },
   {
     "id":407,
     "province":"กระบี่",
     "name":"เมืองกระบี่",
-    "caseCount":534
+    "caseCount":536
   },
   {
     "id":408,
     "province":"ลำปาง",
     "name":"เมืองลำปาง",
-    "caseCount":65
+    "caseCount":67
   },
   {
     "id":409,
     "province":"ลำพูน",
     "name":"เมืองลำพูน",
-    "caseCount":487
+    "caseCount":489
   },
   {
     "id":410,
     "province":"เลย",
     "name":"เมืองเลย",
-    "caseCount":5
+    "caseCount":4
   },
   {
     "id":411,
     "province":"ลพบุรี",
     "name":"เมืองลพบุรี",
-    "caseCount":328
+    "caseCount":329
   },
   {
     "id":412,
     "province":"แม่ฮ่องสอน",
     "name":"เมืองแม่ฮ่องสอน",
-    "caseCount":26
+    "caseCount":28
   },
   {
     "id":413,
     "province":"มหาสารคาม",
     "name":"เมืองมหาสารคาม",
-    "caseCount":27
+    "caseCount":28
   },
   {
     "id":414,
     "province":"มุกดาหาร",
     "name":"เมืองมุกดาหาร",
-    "caseCount":71
+    "caseCount":83
   },
   {
     "id":415,
     "province":"นครนายก",
     "name":"เมืองนครนายก",
-    "caseCount":46
+    "caseCount":42
   },
   {
     "id":416,
     "province":"นครปฐม",
     "name":"เมืองนครปฐม",
-    "caseCount":159
+    "caseCount":129
   },
   {
     "id":417,
@@ -2511,7 +2511,7 @@
     "id":419,
     "province":"นครสวรรค์",
     "name":"เมืองนครสวรรค์",
-    "caseCount":154
+    "caseCount":158
   },
   {
     "id":420,
@@ -2523,31 +2523,31 @@
     "id":421,
     "province":"น่าน",
     "name":"เมืองน่าน",
-    "caseCount":43
+    "caseCount":36
   },
   {
     "id":422,
     "province":"นราธิวาส",
     "name":"เมืองนราธิวาส",
-    "caseCount":358
+    "caseCount":323
   },
   {
     "id":423,
     "province":"หนองบัวลำภู",
     "name":"เมืองหนองบัวลำภู",
-    "caseCount":25
+    "caseCount":32
   },
   {
     "id":424,
     "province":"หนองคาย",
     "name":"เมืองหนองคาย",
-    "caseCount":48
+    "caseCount":45
   },
   {
     "id":425,
     "province":"นนทบุรี",
     "name":"เมืองนนทบุรี",
-    "caseCount":626
+    "caseCount":571
   },
   {
     "id":426,
@@ -2559,73 +2559,73 @@
     "id":427,
     "province":"ปทุมธานี",
     "name":"เมืองปทุมธานี",
-    "caseCount":105
+    "caseCount":103
   },
   {
     "id":428,
     "province":"ปัตตานี",
     "name":"เมืองปัตตานี",
-    "caseCount":633
+    "caseCount":615
   },
   {
     "id":429,
     "province":"พังงา",
     "name":"เมืองพังงา",
-    "caseCount":105
+    "caseCount":111
   },
   {
     "id":430,
     "province":"พัทลุง",
     "name":"เมืองพัทลุง",
-    "caseCount":127
+    "caseCount":133
   },
   {
     "id":431,
     "province":"พะเยา",
     "name":"เมืองพะเยา",
-    "caseCount":23
+    "caseCount":19
   },
   {
     "id":432,
     "province":"เพชรบูรณ์",
     "name":"เมืองเพชรบูรณ์",
-    "caseCount":78
+    "caseCount":72
   },
   {
     "id":433,
     "province":"เพชรบุรี",
     "name":"เมืองเพชรบุรี",
-    "caseCount":103
+    "caseCount":108
   },
   {
     "id":434,
     "province":"พิจิตร",
     "name":"เมืองพิจิตร",
-    "caseCount":73
+    "caseCount":64
   },
   {
     "id":435,
     "province":"พิษณุโลก",
     "name":"เมืองพิษณุโลก",
-    "caseCount":453
+    "caseCount":435
   },
   {
     "id":436,
     "province":"แพร่",
     "name":"เมืองแพร่",
-    "caseCount":50
+    "caseCount":48
   },
   {
     "id":437,
     "province":"ภูเก็ต",
     "name":"เมืองภูเก็ต",
-    "caseCount":552
+    "caseCount":558
   },
   {
     "id":438,
     "province":"ปราจีนบุรี",
     "name":"เมืองปราจีนบุรี",
-    "caseCount":47
+    "caseCount":46
   },
   {
     "id":439,
@@ -2637,31 +2637,31 @@
     "id":440,
     "province":"ระนอง",
     "name":"เมืองระนอง",
-    "caseCount":80
+    "caseCount":86
   },
   {
     "id":441,
     "province":"ราชบุรี",
     "name":"เมืองราชบุรี",
-    "caseCount":474
+    "caseCount":467
   },
   {
     "id":442,
     "province":"ระยอง",
     "name":"เมืองระยอง",
-    "caseCount":659
+    "caseCount":641
   },
   {
     "id":443,
     "province":"ร้อยเอ็ด",
     "name":"เมืองร้อยเอ็ด",
-    "caseCount":20
+    "caseCount":17
   },
   {
     "id":444,
     "province":"สระแก้ว",
     "name":"เมืองสระแก้ว",
-    "caseCount":140
+    "caseCount":124
   },
   {
     "id":445,
@@ -2673,31 +2673,31 @@
     "id":446,
     "province":"สมุทรปราการ",
     "name":"เมืองสมุทรปราการ",
-    "caseCount":1081
+    "caseCount":1051
   },
   {
     "id":447,
     "province":"สมุทรสาคร",
     "name":"เมืองสมุทรสาคร",
-    "caseCount":233
+    "caseCount":224
   },
   {
     "id":448,
     "province":"สมุทรสงคราม",
     "name":"เมืองสมุทรสงคราม",
-    "caseCount":79
+    "caseCount":85
   },
   {
     "id":449,
     "province":"สระบุรี",
     "name":"เมืองสระบุรี",
-    "caseCount":288
+    "caseCount":272
   },
   {
     "id":450,
     "province":"สตูล",
     "name":"เมืองสตูล",
-    "caseCount":338
+    "caseCount":306
   },
   {
     "id":451,
@@ -2709,13 +2709,13 @@
     "id":452,
     "province":"สิงห์บุรี",
     "name":"เมืองสิงห์บุรี",
-    "caseCount":97
+    "caseCount":94
   },
   {
     "id":453,
     "province":"สงขลา",
     "name":"เมืองสงขลา",
-    "caseCount":662
+    "caseCount":632
   },
   {
     "id":454,
@@ -2733,7 +2733,7 @@
     "id":456,
     "province":"สุพรรณบุรี",
     "name":"เมืองสุพรรณบุรี",
-    "caseCount":209
+    "caseCount":207
   },
   {
     "id":457,
@@ -2751,25 +2751,25 @@
     "id":459,
     "province":"ตาก",
     "name":"เมืองตาก",
-    "caseCount":101
+    "caseCount":89
   },
   {
     "id":460,
     "province":"ตรัง",
     "name":"เมืองตรัง",
-    "caseCount":400
+    "caseCount":390
   },
   {
     "id":461,
     "province":"ตราด",
     "name":"เมืองตราด",
-    "caseCount":169
+    "caseCount":157
   },
   {
     "id":462,
     "province":"อุบลราชธานี",
     "name":"เมืองอุบลราชธานี",
-    "caseCount":414
+    "caseCount":379
   },
   {
     "id":463,
@@ -2781,19 +2781,19 @@
     "id":464,
     "province":"อุทัยธานี",
     "name":"เมืองอุทัยธานี",
-    "caseCount":25
+    "caseCount":21
   },
   {
     "id":465,
     "province":"อุตรดิตถ์",
     "name":"เมืองอุตรดิตถ์",
-    "caseCount":55
+    "caseCount":58
   },
   {
     "id":466,
     "province":"ยะลา",
     "name":"เมืองยะลา",
-    "caseCount":756
+    "caseCount":700
   },
   {
     "id":467,
@@ -2805,7 +2805,7 @@
     "id":468,
     "province":"ยโสธร",
     "name":"เมืองยโสธร",
-    "caseCount":16
+    "caseCount":17
   },
   {
     "id":469,
@@ -2817,31 +2817,31 @@
     "id":470,
     "province":"อุบลราชธานี",
     "name":"นาจะหลวย",
-    "caseCount":9
+    "caseCount":8
   },
   {
     "id":471,
     "province":"มหาสารคาม",
     "name":"นาเชือก",
-    "caseCount":8
+    "caseCount":7
   },
   {
     "id":472,
     "province":"ปราจีนบุรี",
     "name":"นาดี",
-    "caseCount":199
+    "caseCount":171
   },
   {
     "id":473,
     "province":"เลย",
     "name":"นาด้วง",
-    "caseCount":6
+    "caseCount":3
   },
   {
     "id":474,
     "province":"มหาสารคาม",
     "name":"นาดูน",
-    "caseCount":17
+    "caseCount":18
   },
   {
     "id":475,
@@ -2865,13 +2865,13 @@
     "id":478,
     "province":"หนองบัวลำภู",
     "name":"นากลาง",
-    "caseCount":22
+    "caseCount":24
   },
   {
     "id":479,
     "province":"สงขลา",
     "name":"นาหม่อม",
-    "caseCount":57
+    "caseCount":56
   },
   {
     "id":480,
@@ -2907,7 +2907,7 @@
     "id":485,
     "province":"สงขลา",
     "name":"นาทวี",
-    "caseCount":167
+    "caseCount":170
   },
   {
     "id":486,
@@ -2931,7 +2931,7 @@
     "id":489,
     "province":"จันทบุรี",
     "name":"นายายอาม",
-    "caseCount":12
+    "caseCount":11
   },
   {
     "id":490,
@@ -2943,7 +2943,7 @@
     "id":491,
     "province":"ตรัง",
     "name":"นาโยง",
-    "caseCount":33
+    "caseCount":37
   },
   {
     "id":492,
@@ -2955,25 +2955,25 @@
     "id":493,
     "province":"นครปฐม",
     "name":"นครชัยศรี",
-    "caseCount":55
+    "caseCount":54
   },
   {
     "id":494,
     "province":"พระนครศรีอยุธยา",
     "name":"นครหลวง",
-    "caseCount":26
+    "caseCount":24
   },
   {
     "id":495,
     "province":"พิษณุโลก",
     "name":"นครไทย",
-    "caseCount":11
+    "caseCount":13
   },
   {
     "id":496,
     "province":"อุบลราชธานี",
     "name":"น้ำขุ่น",
-    "caseCount":168
+    "caseCount":167
   },
   {
     "id":497,
@@ -2991,13 +2991,13 @@
     "id":499,
     "province":"อุตรดิตถ์",
     "name":"น้ำปาด",
-    "caseCount":3
+    "caseCount":2
   },
   {
     "id":500,
     "province":"ขอนแก่น",
     "name":"น้ำพอง",
-    "caseCount":117
+    "caseCount":124
   },
   {
     "id":501,
@@ -3009,7 +3009,7 @@
     "id":502,
     "province":"อุบลราชธานี",
     "name":"น้ำยืน",
-    "caseCount":276
+    "caseCount":272
   },
   {
     "id":503,
@@ -3021,7 +3021,7 @@
     "id":504,
     "province":"ลำปาง",
     "name":"งาว",
-    "caseCount":35
+    "caseCount":13
   },
   {
     "id":505,
@@ -3039,7 +3039,7 @@
     "id":507,
     "province":"ระยอง",
     "name":"นิคมพัฒนา",
-    "caseCount":114
+    "caseCount":108
   },
   {
     "id":508,
@@ -3051,7 +3051,7 @@
     "id":509,
     "province":"พิษณุโลก",
     "name":"เนินมะปราง",
-    "caseCount":96
+    "caseCount":93
   },
   {
     "id":510,
@@ -3147,25 +3147,25 @@
     "id":525,
     "province":"อุทัยธานี",
     "name":"หนองฉาง",
-    "caseCount":13
+    "caseCount":10
   },
   {
     "id":526,
     "province":"ปัตตานี",
     "name":"หนองจิก",
-    "caseCount":232
+    "caseCount":237
   },
   {
     "id":527,
     "province":"กรุงเทพมหานคร",
     "name":"หนองจอก",
-    "caseCount":58
+    "caseCount":51
   },
   {
     "id":528,
     "province":"สระบุรี",
     "name":"หนองโดน",
-    "caseCount":12
+    "caseCount":11
   },
   {
     "id":529,
@@ -3177,7 +3177,7 @@
     "id":530,
     "province":"ร้อยเอ็ด",
     "name":"หนองฮี",
-    "caseCount":8
+    "caseCount":7
   },
   {
     "id":531,
@@ -3195,19 +3195,19 @@
     "id":533,
     "province":"สระบุรี",
     "name":"หนองแค",
-    "caseCount":198
+    "caseCount":190
   },
   {
     "id":534,
     "province":"กรุงเทพมหานคร",
     "name":"หนองแขม",
-    "caseCount":120
+    "caseCount":131
   },
   {
     "id":535,
     "province":"อุทัยธานี",
     "name":"หนองขาหย่าง",
-    "caseCount":4
+    "caseCount":3
   },
   {
     "id":536,
@@ -3219,7 +3219,7 @@
     "id":537,
     "province":"กาฬสินธุ์",
     "name":"หนองกุงศรี",
-    "caseCount":18
+    "caseCount":17
   },
   {
     "id":538,
@@ -3231,13 +3231,13 @@
     "id":539,
     "province":"ลพบุรี",
     "name":"หนองม่วง",
-    "caseCount":8
+    "caseCount":7
   },
   {
     "id":540,
     "province":"แพร่",
     "name":"หนองม่วงไข่",
-    "caseCount":1
+    "caseCount":2
   },
   {
     "id":541,
@@ -3249,7 +3249,7 @@
     "id":542,
     "province":"เพชรบูรณ์",
     "name":"หนองไผ่",
-    "caseCount":57
+    "caseCount":41
   },
   {
     "id":543,
@@ -3285,7 +3285,7 @@
     "id":548,
     "province":"ขอนแก่น",
     "name":"หนองสองห้อง",
-    "caseCount":17
+    "caseCount":5
   },
   {
     "id":549,
@@ -3321,7 +3321,7 @@
     "id":554,
     "province":"ชลบุรี",
     "name":"หนองใหญ่",
-    "caseCount":8
+    "caseCount":5
   },
   {
     "id":555,
@@ -3333,7 +3333,7 @@
     "id":556,
     "province":"กระบี่",
     "name":"เหนือคลอง",
-    "caseCount":106
+    "caseCount":109
   },
   {
     "id":557,
@@ -3345,13 +3345,13 @@
     "id":558,
     "province":"นครนายก",
     "name":"องครักษ์",
-    "caseCount":68
+    "caseCount":71
   },
   {
     "id":559,
     "province":"พัทลุง",
     "name":"ป่าบอน",
-    "caseCount":168
+    "caseCount":107
   },
   {
     "id":560,
@@ -3363,19 +3363,19 @@
     "id":561,
     "province":"อ่างทอง",
     "name":"ป่าโมก",
-    "caseCount":21
+    "caseCount":19
   },
   {
     "id":562,
     "province":"พัทลุง",
     "name":"ป่าพะยอม",
-    "caseCount":77
+    "caseCount":86
   },
   {
     "id":563,
     "province":"ลำพูน",
     "name":"ป่าซาง",
-    "caseCount":30
+    "caseCount":33
   },
   {
     "id":564,
@@ -3387,7 +3387,7 @@
     "id":565,
     "province":"แม่ฮ่องสอน",
     "name":"ปาย",
-    "caseCount":49
+    "caseCount":67
   },
   {
     "id":566,
@@ -3399,19 +3399,19 @@
     "id":567,
     "province":"นครราชสีมา",
     "name":"ปากช่อง",
-    "caseCount":4
+    "caseCount":3
   },
   {
     "id":568,
     "province":"บึงกาฬ",
     "name":"ปากคาด",
-    "caseCount":10
+    "caseCount":13
   },
   {
     "id":569,
     "province":"นนทบุรี",
     "name":"ปากเกร็ด",
-    "caseCount":251
+    "caseCount":228
   },
   {
     "id":570,
@@ -3423,19 +3423,19 @@
     "id":571,
     "province":"พัทลุง",
     "name":"ปากพะยูน",
-    "caseCount":148
+    "caseCount":150
   },
   {
     "id":572,
     "province":"นครนายก",
     "name":"ปากพลี",
-    "caseCount":16
+    "caseCount":17
   },
   {
     "id":573,
     "province":"ราชบุรี",
     "name":"ปากท่อ",
-    "caseCount":346
+    "caseCount":343
   },
   {
     "id":574,
@@ -3459,31 +3459,31 @@
     "id":577,
     "province":"ปัตตานี",
     "name":"ปะนาเระ",
-    "caseCount":91
+    "caseCount":83
   },
   {
     "id":578,
     "province":"แม่ฮ่องสอน",
     "name":"ปางมะผ้า",
-    "caseCount":0
+    "caseCount":5
   },
   {
     "id":579,
     "province":"กำแพงเพชร",
     "name":"ปางศิลาทอง",
-    "caseCount":1
+    "caseCount":2
   },
   {
     "id":580,
     "province":"ชุมพร",
     "name":"ปะทิว",
-    "caseCount":105
+    "caseCount":93
   },
   {
     "id":581,
     "province":"ร้อยเอ็ด",
     "name":"ปทุมรัตต์",
-    "caseCount":13
+    "caseCount":15
   },
   {
     "id":582,
@@ -3495,7 +3495,7 @@
     "id":583,
     "province":"กรุงเทพมหานคร",
     "name":"ปทุมวัน",
-    "caseCount":177
+    "caseCount":155
   },
   {
     "id":584,
@@ -3507,19 +3507,19 @@
     "id":585,
     "province":"พระนครศรีอยุธยา",
     "name":"ภาชี",
-    "caseCount":17
+    "caseCount":11
   },
   {
     "id":586,
     "province":"นครสวรรค์",
     "name":"ไพศาลี",
-    "caseCount":5
+    "caseCount":2
   },
   {
     "id":587,
     "province":"พระนครศรีอยุธยา",
     "name":"ผักไห่",
-    "caseCount":36
+    "caseCount":34
   },
   {
     "id":588,
@@ -3537,7 +3537,7 @@
     "id":590,
     "province":"ชลบุรี",
     "name":"พานทอง",
-    "caseCount":86
+    "caseCount":82
   },
   {
     "id":591,
@@ -3561,13 +3561,13 @@
     "id":594,
     "province":"สกลนคร",
     "name":"พรรณานิคม",
-    "caseCount":7
+    "caseCount":4
   },
   {
     "id":595,
     "province":"สุราษฎร์ธานี",
     "name":"พนม",
-    "caseCount":58
+    "caseCount":61
   },
   {
     "id":596,
@@ -3579,31 +3579,31 @@
     "id":597,
     "province":"ร้อยเอ็ด",
     "name":"พนมไพร",
-    "caseCount":22
+    "caseCount":16
   },
   {
     "id":598,
     "province":"ฉะเชิงเทรา",
     "name":"พนมสารคาม",
-    "caseCount":126
+    "caseCount":127
   },
   {
     "id":599,
     "province":"กาญจนบุรี",
     "name":"พนมทวน",
-    "caseCount":14
+    "caseCount":15
   },
   {
     "id":600,
     "province":"กรุงเทพมหานคร",
     "name":"ภาษีเจริญ",
-    "caseCount":205
+    "caseCount":206
   },
   {
     "id":601,
     "province":"ชุมพร",
     "name":"พะโต๊ะ",
-    "caseCount":103
+    "caseCount":94
   },
   {
     "id":602,
@@ -3615,13 +3615,13 @@
     "id":603,
     "province":"เชียงราย",
     "name":"พญาเม็งราย",
-    "caseCount":2
+    "caseCount":1
   },
   {
     "id":604,
     "province":"กรุงเทพมหานคร",
     "name":"พญาไท",
-    "caseCount":119
+    "caseCount":108
   },
   {
     "id":605,
@@ -3651,7 +3651,7 @@
     "id":609,
     "province":"อุบลราชธานี",
     "name":"พิบูลมังสาหาร",
-    "caseCount":30
+    "caseCount":29
   },
   {
     "id":610,
@@ -3663,7 +3663,7 @@
     "id":611,
     "province":"อุตรดิตถ์",
     "name":"พิชัย",
-    "caseCount":7
+    "caseCount":9
   },
   {
     "id":612,
@@ -3687,7 +3687,7 @@
     "id":615,
     "province":"ร้อยเอ็ด",
     "name":"โพธิ์ชัย",
-    "caseCount":3
+    "caseCount":2
   },
   {
     "id":616,
@@ -3699,13 +3699,13 @@
     "id":617,
     "province":"อุบลราชธานี",
     "name":"โพธิ์ไทร",
-    "caseCount":10
+    "caseCount":5
   },
   {
     "id":618,
     "province":"ศรีสะเกษ",
     "name":"โพธิ์ศรีสุวรรณ",
-    "caseCount":1
+    "caseCount":3
   },
   {
     "id":619,
@@ -3717,7 +3717,7 @@
     "id":620,
     "province":"พิจิตร",
     "name":"โพทะเล",
-    "caseCount":51
+    "caseCount":47
   },
   {
     "id":621,
@@ -3729,13 +3729,13 @@
     "id":622,
     "province":"ขอนแก่น",
     "name":"พล",
-    "caseCount":87
+    "caseCount":99
   },
   {
     "id":623,
     "province":"บึงกาฬ",
     "name":"พรเจริญ",
-    "caseCount":23
+    "caseCount":30
   },
   {
     "id":624,
@@ -3747,7 +3747,7 @@
     "id":625,
     "province":"หนองคาย",
     "name":"โพนพิสัย",
-    "caseCount":16
+    "caseCount":17
   },
   {
     "id":626,
@@ -3759,43 +3759,43 @@
     "id":627,
     "province":"นครพนม",
     "name":"โพนสวรรค์",
-    "caseCount":11
+    "caseCount":10
   },
   {
     "id":628,
     "province":"ร้อยเอ็ด",
     "name":"โพนทอง",
-    "caseCount":38
+    "caseCount":40
   },
   {
     "id":629,
     "province":"ตาก",
     "name":"พบพระ",
-    "caseCount":309
+    "caseCount":278
   },
   {
     "id":630,
     "province":"ราชบุรี",
     "name":"โพธาราม",
-    "caseCount":111
+    "caseCount":100
   },
   {
     "id":631,
     "province":"กรุงเทพมหานคร",
     "name":"พระโขนง",
-    "caseCount":117
+    "caseCount":119
   },
   {
     "id":632,
     "province":"กรุงเทพมหานคร",
     "name":"พระนคร",
-    "caseCount":62
+    "caseCount":68
   },
   {
     "id":633,
     "province":"พระนครศรีอยุธยา",
     "name":"พระนครศรีอยุธยา",
-    "caseCount":222
+    "caseCount":219
   },
   {
     "id":634,
@@ -3807,19 +3807,19 @@
     "id":635,
     "province":"สระบุรี",
     "name":"พระพุทธบาท",
-    "caseCount":53
+    "caseCount":58
   },
   {
     "id":636,
     "province":"สมุทรปราการ",
     "name":"พระประแดง",
-    "caseCount":271
+    "caseCount":263
   },
   {
     "id":637,
     "province":"สมุทรปราการ",
     "name":"พระสมุทรเจดีย์",
-    "caseCount":200
+    "caseCount":197
   },
   {
     "id":638,
@@ -3831,7 +3831,7 @@
     "id":639,
     "province":"ขอนแก่น",
     "name":"พระยืน",
-    "caseCount":37
+    "caseCount":33
   },
   {
     "id":640,
@@ -3843,25 +3843,25 @@
     "id":641,
     "province":"กำแพงเพชร",
     "name":"พรานกระต่าย",
-    "caseCount":15
+    "caseCount":14
   },
   {
     "id":642,
     "province":"เชียงใหม่",
     "name":"พร้าว",
-    "caseCount":18
+    "caseCount":15
   },
   {
     "id":643,
     "province":"สุราษฎร์ธานี",
     "name":"พระแสง",
-    "caseCount":167
+    "caseCount":174
   },
   {
     "id":644,
     "province":"สิงห์บุรี",
     "name":"พรหมบุรี",
-    "caseCount":25
+    "caseCount":28
   },
   {
     "id":645,
@@ -3873,7 +3873,7 @@
     "id":646,
     "province":"พิษณุโลก",
     "name":"พรหมพิราม",
-    "caseCount":52
+    "caseCount":54
   },
   {
     "id":647,
@@ -3891,7 +3891,7 @@
     "id":649,
     "province":"เลย",
     "name":"ภูกระดึง",
-    "caseCount":5
+    "caseCount":6
   },
   {
     "id":650,
@@ -3927,25 +3927,25 @@
     "id":655,
     "province":"พะเยา",
     "name":"ภูซาง",
-    "caseCount":16
+    "caseCount":18
   },
   {
     "id":656,
     "province":"ศรีสะเกษ",
     "name":"ภูสิงห์",
-    "caseCount":9
+    "caseCount":4
   },
   {
     "id":657,
     "province":"ขอนแก่น",
     "name":"ภูเวียง",
-    "caseCount":11
+    "caseCount":10
   },
   {
     "id":658,
     "province":"สุราษฎร์ธานี",
     "name":"พุนพิน",
-    "caseCount":213
+    "caseCount":221
   },
   {
     "id":659,
@@ -3957,7 +3957,7 @@
     "id":660,
     "province":"นครปฐม",
     "name":"พุทธมณฑล",
-    "caseCount":60
+    "caseCount":56
   },
   {
     "id":661,
@@ -3969,7 +3969,7 @@
     "id":662,
     "province":"ฉะเชิงเทรา",
     "name":"แปลงยาว",
-    "caseCount":168
+    "caseCount":171
   },
   {
     "id":663,
@@ -3981,7 +3981,7 @@
     "id":664,
     "province":"ระยอง",
     "name":"ปลวกแดง",
-    "caseCount":367
+    "caseCount":345
   },
   {
     "id":665,
@@ -3993,13 +3993,13 @@
     "id":666,
     "province":"พะเยา",
     "name":"ปง",
-    "caseCount":168
+    "caseCount":172
   },
   {
     "id":667,
     "province":"จันทบุรี",
     "name":"โป่งน้ำร้อน",
-    "caseCount":242
+    "caseCount":218
   },
   {
     "id":668,
@@ -4011,7 +4011,7 @@
     "id":669,
     "province":"ปราจีนบุรี",
     "name":"ประจันตคาม",
-    "caseCount":37
+    "caseCount":43
   },
   {
     "id":670,
@@ -4023,7 +4023,7 @@
     "id":671,
     "province":"ประจวบคีรีขันธ์",
     "name":"ปราณบุรี",
-    "caseCount":201
+    "caseCount":179
   },
   {
     "id":672,
@@ -4047,13 +4047,13 @@
     "id":675,
     "province":"กรุงเทพมหานคร",
     "name":"ประเวศ",
-    "caseCount":277
+    "caseCount":285
   },
   {
     "id":676,
     "province":"น่าน",
     "name":"ปัว",
-    "caseCount":2
+    "caseCount":3
   },
   {
     "id":677,
@@ -4065,43 +4065,43 @@
     "id":678,
     "province":"นราธิวาส",
     "name":"ระแงะ",
-    "caseCount":161
+    "caseCount":151
   },
   {
     "id":679,
     "province":"ยะลา",
     "name":"รามัน",
-    "caseCount":156
+    "caseCount":149
   },
   {
     "id":680,
     "province":"สงขลา",
     "name":"ระโนด",
-    "caseCount":66
+    "caseCount":67
   },
   {
     "id":681,
     "province":"ศรีสะเกษ",
     "name":"ราษีไศล",
-    "caseCount":14
+    "caseCount":15
   },
   {
     "id":682,
     "province":"กรุงเทพมหานคร",
     "name":"ราษฎร์บูรณะ",
-    "caseCount":299
+    "caseCount":273
   },
   {
     "id":683,
     "province":"ฉะเชิงเทรา",
     "name":"ราชสาส์น",
-    "caseCount":29
+    "caseCount":30
   },
   {
     "id":684,
     "province":"กรุงเทพมหานคร",
     "name":"ราชเทวี",
-    "caseCount":226
+    "caseCount":225
   },
   {
     "id":685,
@@ -4119,13 +4119,13 @@
     "id":687,
     "province":"หนองคาย",
     "name":"รัตนวาปี",
-    "caseCount":18
+    "caseCount":17
   },
   {
     "id":688,
     "province":"สงขลา",
     "name":"รัตภูมิ",
-    "caseCount":342
+    "caseCount":323
   },
   {
     "id":689,
@@ -4149,13 +4149,13 @@
     "id":692,
     "province":"แพร่",
     "name":"ร้องกวาง",
-    "caseCount":15
+    "caseCount":16
   },
   {
     "id":693,
     "province":"นราธิวาส",
     "name":"รือเสาะ",
-    "caseCount":70
+    "caseCount":69
   },
   {
     "id":694,
@@ -4167,31 +4167,31 @@
     "id":695,
     "province":"สงขลา",
     "name":"สะบ้าย้อย",
-    "caseCount":124
+    "caseCount":116
   },
   {
     "id":696,
     "province":"สงขลา",
     "name":"สะเดา",
-    "caseCount":427
+    "caseCount":425
   },
   {
     "id":697,
     "province":"กาฬสินธุ์",
     "name":"สหัสขันธ์",
-    "caseCount":15
+    "caseCount":14
   },
   {
     "id":698,
     "province":"ปัตตานี",
     "name":"สายบุรี",
-    "caseCount":249
+    "caseCount":230
   },
   {
     "id":699,
     "province":"กรุงเทพมหานคร",
     "name":"สายไหม",
-    "caseCount":329
+    "caseCount":319
   },
   {
     "id":700,
@@ -4209,7 +4209,7 @@
     "id":702,
     "province":"นนทบุรี",
     "name":"ไทรน้อย",
-    "caseCount":98
+    "caseCount":97
   },
   {
     "id":703,
@@ -4233,7 +4233,7 @@
     "id":706,
     "province":"หนองคาย",
     "name":"สระใคร",
-    "caseCount":3
+    "caseCount":2
   },
   {
     "id":707,
@@ -4245,19 +4245,19 @@
     "id":708,
     "province":"สุพรรณบุรี",
     "name":"สามชุก",
-    "caseCount":7
+    "caseCount":8
   },
   {
     "id":709,
     "province":"ปทุมธานี",
     "name":"สามโคก",
-    "caseCount":16
+    "caseCount":13
   },
   {
     "id":710,
     "province":"พิจิตร",
     "name":"สามง่าม",
-    "caseCount":19
+    "caseCount":18
   },
   {
     "id":711,
@@ -4269,13 +4269,13 @@
     "id":712,
     "province":"นครปฐม",
     "name":"สามพราน",
-    "caseCount":134
+    "caseCount":132
   },
   {
     "id":713,
     "province":"ประจวบคีรีขันธ์",
     "name":"สามร้อยยอด",
-    "caseCount":107
+    "caseCount":106
   },
   {
     "id":714,
@@ -4293,19 +4293,19 @@
     "id":716,
     "province":"เชียงใหม่",
     "name":"สะเมิง",
-    "caseCount":3
+    "caseCount":2
   },
   {
     "id":717,
     "province":"กรุงเทพมหานคร",
     "name":"สัมพันธวงศ์",
-    "caseCount":27
+    "caseCount":21
   },
   {
     "id":718,
     "province":"อุบลราชธานี",
     "name":"สำโรง",
-    "caseCount":5
+    "caseCount":6
   },
   {
     "id":719,
@@ -4317,25 +4317,25 @@
     "id":720,
     "province":"เชียงใหม่",
     "name":"สันกำแพง",
-    "caseCount":155
+    "caseCount":140
   },
   {
     "id":721,
     "province":"เชียงใหม่",
     "name":"สันป่าตอง",
-    "caseCount":21
+    "caseCount":20
   },
   {
     "id":722,
     "province":"เชียงใหม่",
     "name":"สันทราย",
-    "caseCount":277
+    "caseCount":268
   },
   {
     "id":723,
     "province":"ฉะเชิงเทรา",
     "name":"สนามชัยเขต",
-    "caseCount":186
+    "caseCount":176
   },
   {
     "id":724,
@@ -4353,7 +4353,7 @@
     "id":726,
     "province":"กาญจนบุรี",
     "name":"สังขละบุรี",
-    "caseCount":18
+    "caseCount":17
   },
   {
     "id":727,
@@ -4365,7 +4365,7 @@
     "id":728,
     "province":"ชัยนาท",
     "name":"สรรคบุรี",
-    "caseCount":8
+    "caseCount":7
   },
   {
     "id":729,
@@ -4383,7 +4383,7 @@
     "id":731,
     "province":"สระบุรี",
     "name":"เสาไห้",
-    "caseCount":23
+    "caseCount":21
   },
   {
     "id":732,
@@ -4401,31 +4401,31 @@
     "id":734,
     "province":"ชัยนาท",
     "name":"สรรพยา",
-    "caseCount":32
+    "caseCount":33
   },
   {
     "id":735,
     "province":"เชียงใหม่",
     "name":"สารภี",
-    "caseCount":202
+    "caseCount":200
   },
   {
     "id":736,
     "province":"สงขลา",
     "name":"สทิงพระ",
-    "caseCount":95
+    "caseCount":98
   },
   {
     "id":737,
     "province":"กรุงเทพมหานคร",
     "name":"สาทร",
-    "caseCount":212
+    "caseCount":234
   },
   {
     "id":738,
     "province":"ชลบุรี",
     "name":"สัตหีบ",
-    "caseCount":276
+    "caseCount":262
   },
   {
     "id":739,
@@ -4437,13 +4437,13 @@
     "id":740,
     "province":"อ่างทอง",
     "name":"แสวงหา",
-    "caseCount":12
+    "caseCount":8
   },
   {
     "id":741,
     "province":"อุทัยธานี",
     "name":"สว่างอารมณ์",
-    "caseCount":10
+    "caseCount":8
   },
   {
     "id":742,
@@ -4461,19 +4461,19 @@
     "id":744,
     "province":"สุโขทัย",
     "name":"สวรรคโลก",
-    "caseCount":10
+    "caseCount":9
   },
   {
     "id":745,
     "province":"ชุมพร",
     "name":"สวี",
-    "caseCount":221
+    "caseCount":233
   },
   {
     "id":746,
     "province":"บึงกาฬ",
     "name":"เซกา",
-    "caseCount":8
+    "caseCount":9
   },
   {
     "id":747,
@@ -4485,7 +4485,7 @@
     "id":748,
     "province":"พระนครศรีอยุธยา",
     "name":"เสนา",
-    "caseCount":86
+    "caseCount":84
   },
   {
     "id":749,
@@ -4497,7 +4497,7 @@
     "id":750,
     "province":"พัทลุง",
     "name":"ศรีบรรพต",
-    "caseCount":47
+    "caseCount":45
   },
   {
     "id":751,
@@ -4509,25 +4509,25 @@
     "id":752,
     "province":"หนองคาย",
     "name":"ศรีเชียงใหม่",
-    "caseCount":37
+    "caseCount":29
   },
   {
     "id":753,
     "province":"ขอนแก่น",
     "name":"สีชมพู",
-    "caseCount":18
+    "caseCount":15
   },
   {
     "id":754,
     "province":"ปราจีนบุรี",
     "name":"ศรีมหาโพธิ",
-    "caseCount":412
+    "caseCount":416
   },
   {
     "id":755,
     "province":"ปราจีนบุรี",
     "name":"ศรีมโหสถ",
-    "caseCount":16
+    "caseCount":10
   },
   {
     "id":756,
@@ -4551,25 +4551,25 @@
     "id":759,
     "province":"สุพรรณบุรี",
     "name":"ศรีประจันต์",
-    "caseCount":23
+    "caseCount":26
   },
   {
     "id":760,
     "province":"ชลบุรี",
     "name":"ศรีราชา",
-    "caseCount":721
+    "caseCount":726
   },
   {
     "id":761,
     "province":"ศรีสะเกษ",
     "name":"ศรีรัตนะ",
-    "caseCount":5
+    "caseCount":1
   },
   {
     "id":762,
     "province":"นราธิวาส",
     "name":"ศรีสาคร",
-    "caseCount":18
+    "caseCount":17
   },
   {
     "id":763,
@@ -4581,7 +4581,7 @@
     "id":764,
     "province":"สุโขทัย",
     "name":"ศรีสัชนาลัย",
-    "caseCount":16
+    "caseCount":18
   },
   {
     "id":765,
@@ -4611,13 +4611,13 @@
     "id":769,
     "province":"เพชรบูรณ์",
     "name":"ศรีเทพ",
-    "caseCount":44
+    "caseCount":42
   },
   {
     "id":770,
     "province":"บึงกาฬ",
     "name":"ศรีวิไล",
-    "caseCount":59
+    "caseCount":60
   },
   {
     "id":771,
@@ -4635,13 +4635,13 @@
     "id":773,
     "province":"ตรัง",
     "name":"สิเกา",
-    "caseCount":69
+    "caseCount":65
   },
   {
     "id":774,
     "province":"นครราชสีมา",
     "name":"สีคิ้ว",
-    "caseCount":1
+    "caseCount":2
   },
   {
     "id":775,
@@ -4659,7 +4659,7 @@
     "id":777,
     "province":"สงขลา",
     "name":"สิงหนคร",
-    "caseCount":283
+    "caseCount":250
   },
   {
     "id":778,
@@ -4671,13 +4671,13 @@
     "id":779,
     "province":"บึงกาฬ",
     "name":"โซ่พิสัย",
-    "caseCount":8
+    "caseCount":13
   },
   {
     "id":780,
     "province":"ลำปาง",
     "name":"เสริมงาม",
-    "caseCount":2
+    "caseCount":1
   },
   {
     "id":781,
@@ -4689,13 +4689,13 @@
     "id":782,
     "province":"จันทบุรี",
     "name":"สอยดาว",
-    "caseCount":303
+    "caseCount":290
   },
   {
     "id":783,
     "province":"กาฬสินธุ์",
     "name":"สมเด็จ",
-    "caseCount":9
+    "caseCount":6
   },
   {
     "id":784,
@@ -4713,19 +4713,19 @@
     "id":786,
     "province":"น่าน",
     "name":"สองแคว",
-    "caseCount":1
+    "caseCount":0
   },
   {
     "id":787,
     "province":"สุพรรณบุรี",
     "name":"สองพี่น้อง",
-    "caseCount":65
+    "caseCount":67
   },
   {
     "id":788,
     "province":"แม่ฮ่องสอน",
     "name":"สบเมย",
-    "caseCount":92
+    "caseCount":94
   },
   {
     "id":789,
@@ -4737,49 +4737,49 @@
     "id":790,
     "province":"พัทลุง",
     "name":"ศรีนครินทร์",
-    "caseCount":17
+    "caseCount":16
   },
   {
     "id":791,
     "province":"นราธิวาส",
     "name":"สุไหงโก-ลก",
-    "caseCount":79
+    "caseCount":76
   },
   {
     "id":792,
     "province":"นราธิวาส",
     "name":"สุไหงปาดี",
-    "caseCount":50
+    "caseCount":49
   },
   {
     "id":793,
     "province":"กรุงเทพมหานคร",
     "name":"สวนหลวง",
-    "caseCount":205
+    "caseCount":219
   },
   {
     "id":794,
     "province":"ราชบุรี",
     "name":"สวนผึ้ง",
-    "caseCount":142
+    "caseCount":128
   },
   {
     "id":795,
     "province":"ระนอง",
     "name":"สุขสำราญ",
-    "caseCount":3
+    "caseCount":4
   },
   {
     "id":796,
     "province":"นราธิวาส",
     "name":"สุคิริน",
-    "caseCount":51
+    "caseCount":48
   },
   {
     "id":797,
     "province":"แพร่",
     "name":"สูงเม่น",
-    "caseCount":18
+    "caseCount":16
   },
   {
     "id":798,
@@ -4791,25 +4791,25 @@
     "id":799,
     "province":"หนองบัวลำภู",
     "name":"สุวรรณคูหา",
-    "caseCount":21
+    "caseCount":19
   },
   {
     "id":800,
     "province":"ร้อยเอ็ด",
     "name":"สุวรรณภูมิ",
-    "caseCount":41
+    "caseCount":43
   },
   {
     "id":801,
     "province":"สระแก้ว",
     "name":"ตาพระยา",
-    "caseCount":23
+    "caseCount":26
   },
   {
     "id":802,
     "province":"นราธิวาส",
     "name":"ตากใบ",
-    "caseCount":91
+    "caseCount":84
   },
   {
     "id":803,
@@ -4821,37 +4821,37 @@
     "id":804,
     "province":"นครสวรรค์",
     "name":"ตาคลี",
-    "caseCount":167
+    "caseCount":170
   },
   {
     "id":805,
     "province":"พังงา",
     "name":"ตะกั่วป่า",
-    "caseCount":151
+    "caseCount":147
   },
   {
     "id":806,
     "province":"พังงา",
     "name":"ตะกั่วทุ่ง",
-    "caseCount":181
+    "caseCount":177
   },
   {
     "id":807,
     "province":"กรุงเทพมหานคร",
     "name":"ตลิ่งชัน",
-    "caseCount":137
+    "caseCount":133
   },
   {
     "id":808,
     "province":"พัทลุง",
     "name":"ตะโหมด",
-    "caseCount":271
+    "caseCount":282
   },
   {
     "id":809,
     "province":"อุบลราชธานี",
     "name":"ตาลสุม",
-    "caseCount":6
+    "caseCount":5
   },
   {
     "id":810,
@@ -4869,25 +4869,25 @@
     "id":812,
     "province":"พิจิตร",
     "name":"ตะพานหิน",
-    "caseCount":13
+    "caseCount":9
   },
   {
     "id":813,
     "province":"หนองคาย",
     "name":"ท่าบ่อ",
-    "caseCount":44
+    "caseCount":43
   },
   {
     "id":814,
     "province":"สุราษฎร์ธานี",
     "name":"ท่าชนะ",
-    "caseCount":208
+    "caseCount":206
   },
   {
     "id":815,
     "province":"สุราษฎร์ธานี",
     "name":"ท่าฉาง",
-    "caseCount":136
+    "caseCount":134
   },
   {
     "id":816,
@@ -4911,31 +4911,31 @@
     "id":819,
     "province":"ลพบุรี",
     "name":"ท่าหลวง",
-    "caseCount":10
+    "caseCount":9
   },
   {
     "id":820,
     "province":"จันทบุรี",
     "name":"ท่าใหม่",
-    "caseCount":46
+    "caseCount":39
   },
   {
     "id":821,
     "province":"กาญจนบุรี",
     "name":"ท่ามะกา",
-    "caseCount":38
+    "caseCount":37
   },
   {
     "id":822,
     "province":"กาญจนบุรี",
     "name":"ท่าม่วง",
-    "caseCount":52
+    "caseCount":49
   },
   {
     "id":823,
     "province":"สตูล",
     "name":"ท่าแพ",
-    "caseCount":109
+    "caseCount":100
   },
   {
     "id":824,
@@ -4947,13 +4947,13 @@
     "id":825,
     "province":"พระนครศรีอยุธยา",
     "name":"ท่าเรือ",
-    "caseCount":10
+    "caseCount":6
   },
   {
     "id":826,
     "province":"ชุมพร",
     "name":"ท่าแซะ",
-    "caseCount":166
+    "caseCount":167
   },
   {
     "id":827,
@@ -4965,13 +4965,13 @@
     "id":828,
     "province":"ตาก",
     "name":"ท่าสองยาง",
-    "caseCount":216
+    "caseCount":208
   },
   {
     "id":829,
     "province":"ฉะเชิงเทรา",
     "name":"ท่าตะเกียบ",
-    "caseCount":44
+    "caseCount":51
   },
   {
     "id":830,
@@ -5007,7 +5007,7 @@
     "id":835,
     "province":"เพชรบุรี",
     "name":"ท่ายาง",
-    "caseCount":28
+    "caseCount":30
   },
   {
     "id":836,
@@ -5019,13 +5019,13 @@
     "id":837,
     "province":"พังงา",
     "name":"ท้ายเหมือง",
-    "caseCount":88
+    "caseCount":99
   },
   {
     "id":838,
     "province":"ภูเก็ต",
     "name":"ถลาง",
-    "caseCount":318
+    "caseCount":314
   },
   {
     "id":839,
@@ -5037,31 +5037,31 @@
     "id":840,
     "province":"ยะลา",
     "name":"ธารโต",
-    "caseCount":25
+    "caseCount":23
   },
   {
     "id":841,
     "province":"ปทุมธานี",
     "name":"ธัญบุรี",
-    "caseCount":134
+    "caseCount":132
   },
   {
     "id":842,
     "province":"พังงา",
     "name":"ทับปุด",
-    "caseCount":98
+    "caseCount":83
   },
   {
     "id":843,
     "province":"ประจวบคีรีขันธ์",
     "name":"ทับสะแก",
-    "caseCount":16
+    "caseCount":18
   },
   {
     "id":844,
     "province":"อุทัยธานี",
     "name":"ทัพทัน",
-    "caseCount":4
+    "caseCount":3
   },
   {
     "id":845,
@@ -5073,13 +5073,13 @@
     "id":846,
     "province":"ร้อยเอ็ด",
     "name":"ธวัชบุรี",
-    "caseCount":7
+    "caseCount":6
   },
   {
     "id":847,
     "province":"กรุงเทพมหานคร",
     "name":"ทวีวัฒนา",
-    "caseCount":76
+    "caseCount":83
   },
   {
     "id":848,
@@ -5091,7 +5091,7 @@
     "id":849,
     "province":"สงขลา",
     "name":"เทพา",
-    "caseCount":421
+    "caseCount":387
   },
   {
     "id":850,
@@ -5109,19 +5109,19 @@
     "id":852,
     "province":"เชียงราย",
     "name":"เทิง",
-    "caseCount":14
+    "caseCount":17
   },
   {
     "id":853,
     "province":"กรุงเทพมหานคร",
     "name":"ธนบุรี",
-    "caseCount":146
+    "caseCount":142
   },
   {
     "id":854,
     "province":"กาญจนบุรี",
     "name":"ทองผาภูมิ",
-    "caseCount":34
+    "caseCount":40
   },
   {
     "id":855,
@@ -5151,13 +5151,13 @@
     "id":859,
     "province":"ร้อยเอ็ด",
     "name":"ทุ่งเขาหลวง",
-    "caseCount":0
+    "caseCount":1
   },
   {
     "id":860,
     "province":"กรุงเทพมหานคร",
     "name":"ทุ่งครุ",
-    "caseCount":184
+    "caseCount":179
   },
   {
     "id":861,
@@ -5169,13 +5169,13 @@
     "id":862,
     "province":"อุบลราชธานี",
     "name":"ทุ่งศรีอุดม",
-    "caseCount":19
+    "caseCount":17
   },
   {
     "id":863,
     "province":"นครศรีธรรมราช",
     "name":"ทุ่งสง",
-    "caseCount":7
+    "caseCount":8
   },
   {
     "id":864,
@@ -5187,7 +5187,7 @@
     "id":865,
     "province":"สตูล",
     "name":"ทุ่งหว้า",
-    "caseCount":82
+    "caseCount":85
   },
   {
     "id":866,
@@ -5199,43 +5199,43 @@
     "id":867,
     "province":"ปัตตานี",
     "name":"ทุ่งยางแดง",
-    "caseCount":76
+    "caseCount":72
   },
   {
     "id":868,
     "province":"อุบลราชธานี",
     "name":"ตระการพืชผล",
-    "caseCount":36
+    "caseCount":33
   },
   {
     "id":869,
     "province":"อุตรดิตถ์",
     "name":"ตรอน",
-    "caseCount":12
+    "caseCount":13
   },
   {
     "id":870,
     "province":"สุพรรณบุรี",
     "name":"อู่ทอง",
-    "caseCount":32
+    "caseCount":31
   },
   {
     "id":871,
     "province":"ขอนแก่น",
     "name":"อุบลรัตน์",
-    "caseCount":34
+    "caseCount":24
   },
   {
     "id":872,
     "province":"ตาก",
     "name":"อุ้มผาง",
-    "caseCount":151
+    "caseCount":138
   },
   {
     "id":873,
     "province":"พระนครศรีอยุธยา",
     "name":"อุทัย",
-    "caseCount":79
+    "caseCount":78
   },
   {
     "id":874,
@@ -5247,25 +5247,25 @@
     "id":875,
     "province":"กรุงเทพมหานคร",
     "name":"วัฒนา",
-    "caseCount":150
+    "caseCount":145
   },
   {
     "id":876,
     "province":"สุราษฎร์ธานี",
     "name":"วิภาวดี",
-    "caseCount":26
+    "caseCount":28
   },
   {
     "id":877,
     "province":"พิจิตร",
     "name":"วชิรบารมี",
-    "caseCount":5
+    "caseCount":0
   },
   {
     "id":878,
     "province":"นราธิวาส",
     "name":"แว้ง",
-    "caseCount":60
+    "caseCount":63
   },
   {
     "id":879,
@@ -5277,7 +5277,7 @@
     "id":880,
     "province":"ขอนแก่น",
     "name":"แวงใหญ่",
-    "caseCount":2
+    "caseCount":5
   },
   {
     "id":881,
@@ -5289,7 +5289,7 @@
     "id":882,
     "province":"ระยอง",
     "name":"วังจันทร์",
-    "caseCount":14
+    "caseCount":13
   },
   {
     "id":883,
@@ -5301,7 +5301,7 @@
     "id":884,
     "province":"แพร่",
     "name":"วังชิ้น",
-    "caseCount":25
+    "caseCount":26
   },
   {
     "id":885,
@@ -5325,25 +5325,25 @@
     "id":888,
     "province":"สระแก้ว",
     "name":"วังน้ำเย็น",
-    "caseCount":53
+    "caseCount":51
   },
   {
     "id":889,
     "province":"พระนครศรีอยุธยา",
     "name":"วังน้อย",
-    "caseCount":69
+    "caseCount":70
   },
   {
     "id":890,
     "province":"ลำปาง",
     "name":"วังเหนือ",
-    "caseCount":2
+    "caseCount":1
   },
   {
     "id":891,
     "province":"เพชรบูรณ์",
     "name":"วังโป่ง",
-    "caseCount":70
+    "caseCount":63
   },
   {
     "id":892,
@@ -5361,31 +5361,31 @@
     "id":894,
     "province":"เลย",
     "name":"วังสะพุง",
-    "caseCount":38
+    "caseCount":41
   },
   {
     "id":895,
     "province":"สระแก้ว",
     "name":"วังสมบูรณ์",
-    "caseCount":78
+    "caseCount":74
   },
   {
     "id":896,
     "province":"พิษณุโลก",
     "name":"วังทอง",
-    "caseCount":74
+    "caseCount":70
   },
   {
     "id":897,
     "province":"กรุงเทพมหานคร",
     "name":"วังทองหลาง",
-    "caseCount":73
+    "caseCount":69
   },
   {
     "id":898,
     "province":"ตรัง",
     "name":"วังวิเศษ",
-    "caseCount":79
+    "caseCount":68
   },
   {
     "id":899,
@@ -5397,7 +5397,7 @@
     "id":900,
     "province":"สกลนคร",
     "name":"วานรนิวาส",
-    "caseCount":8
+    "caseCount":10
   },
   {
     "id":901,
@@ -5409,7 +5409,7 @@
     "id":902,
     "province":"อุบลราชธานี",
     "name":"วารินชำราบ",
-    "caseCount":212
+    "caseCount":194
   },
   {
     "id":903,
@@ -5427,7 +5427,7 @@
     "id":905,
     "province":"ราชบุรี",
     "name":"วัดเพลง",
-    "caseCount":10
+    "caseCount":11
   },
   {
     "id":906,
@@ -5439,19 +5439,19 @@
     "id":907,
     "province":"สระแก้ว",
     "name":"วัฒนานคร",
-    "caseCount":77
+    "caseCount":60
   },
   {
     "id":908,
     "province":"เชียงราย",
     "name":"เวียงชัย",
-    "caseCount":12
+    "caseCount":11
   },
   {
     "id":909,
     "province":"เชียงราย",
     "name":"เวียงเชียงรุ้ง",
-    "caseCount":2
+    "caseCount":3
   },
   {
     "id":910,
@@ -5487,7 +5487,7 @@
     "id":915,
     "province":"สุราษฎร์ธานี",
     "name":"เวียงสระ",
-    "caseCount":208
+    "caseCount":191
   },
   {
     "id":916,
@@ -5499,7 +5499,7 @@
     "id":917,
     "province":"เพชรบูรณ์",
     "name":"วิเชียรบุรี",
-    "caseCount":136
+    "caseCount":127
   },
   {
     "id":918,
@@ -5511,31 +5511,31 @@
     "id":919,
     "province":"อ่างทอง",
     "name":"วิเศษชัยชาญ",
-    "caseCount":30
+    "caseCount":29
   },
   {
     "id":920,
     "province":"ยะลา",
     "name":"ยะหา",
-    "caseCount":173
+    "caseCount":176
   },
   {
     "id":921,
     "province":"กรุงเทพมหานคร",
     "name":"ยานนาวา",
-    "caseCount":216
+    "caseCount":265
   },
   {
     "id":922,
     "province":"ตรัง",
     "name":"ย่านตาขาว",
-    "caseCount":169
+    "caseCount":159
   },
   {
     "id":923,
     "province":"ศรีสะเกษ",
     "name":"ยางชุมน้อย",
-    "caseCount":26
+    "caseCount":13
   },
   {
     "id":924,
@@ -5547,7 +5547,7 @@
     "id":925,
     "province":"กาฬสินธุ์",
     "name":"ยางตลาด",
-    "caseCount":17
+    "caseCount":16
   },
   {
     "id":926,
@@ -5559,12 +5559,12 @@
     "id":927,
     "province":"ปัตตานี",
     "name":"ยะหริ่ง",
-    "caseCount":164
+    "caseCount":161
   },
   {
     "id":928,
     "province":"นราธิวาส",
     "name":"ยี่งอ",
-    "caseCount":56
+    "caseCount":40
   }
 ]
