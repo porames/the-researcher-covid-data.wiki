@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg height="360pt" version="1.1" viewBox="0 0 720 360" width="720pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="360pt" viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
-  <rdf:RDF xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2021-12-16T06:22:09.687105</dc:date>
+    <dc:date>2021-12-17T02:22:05.937504</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.4.3, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.5.1, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
   </rdf:RDF>
  </metadata>
  <defs>
-  <style type="text/css">*{stroke-linecap:butt;stroke-linejoin:round;}</style>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
  </defs>
  <g id="figure_1">
   <g id="patch_1">
@@ -25,15 +25,16 @@
 L 720 360 
 L 720 0 
 L 0 0 
+L 0 360 
 z
-" style="fill:none;"/>
+" style="fill: none"/>
   </g>
   <g id="axes_1">
    <g id="matplotlib.axis_1"/>
    <g id="matplotlib.axis_2"/>
    <g id="PolyCollection_1">
     <defs>
-     <path d="M 115.363636 -259.805607 
+     <path id="m96137adf51" d="M 115.363636 -259.805607 
 L 115.363636 -39.6 
 L 154.384615 -39.6 
 L 193.405594 -39.6 
@@ -64,14 +65,14 @@ L 193.405594 -298.665421
 L 154.384615 -283.553271 
 L 115.363636 -259.805607 
 z
-" id="m424da79263" style="stroke:#dc3545;stroke-opacity:0.3;"/>
+" style="stroke: #dc3545; stroke-opacity: 0.3"/>
     </defs>
-    <g clip-path="url(#pa129c21f91)">
-     <use style="fill:#dc3545;fill-opacity:0.3;stroke:#dc3545;stroke-opacity:0.3;" x="0" xlink:href="#m424da79263" y="360"/>
+    <g clip-path="url(#pf28dab5ca2)">
+     <use xlink:href="#m96137adf51" x="0" y="360" style="fill: #dc3545; fill-opacity: 0.3; stroke: #dc3545; stroke-opacity: 0.3"/>
     </g>
    </g>
    <g id="line2d_1">
-    <path clip-path="url(#pa129c21f91)" d="M 115.363636 100.194393 
+    <path d="M 115.363636 100.194393 
 L 154.384615 76.446729 
 L 193.405594 61.334579 
 L 232.426573 87.241121 
@@ -85,13 +86,13 @@ L 505.573427 143.371963
 L 544.594406 167.119626 
 L 583.615385 167.119626 
 L 622.636364 164.960748 
-" style="fill:none;stroke:#dc3545;stroke-linecap:square;stroke-width:35;"/>
+" clip-path="url(#pf28dab5ca2)" style="fill: none; stroke: #dc3545; stroke-width: 35; stroke-linecap: square"/>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pa129c21f91">
-   <rect height="277.2" width="558" x="90" y="43.2"/>
+  <clipPath id="pf28dab5ca2">
+   <rect x="90" y="43.2" width="558" height="277.2"/>
   </clipPath>
  </defs>
 </svg>

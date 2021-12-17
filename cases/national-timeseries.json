@@ -2793,10 +2793,18 @@
   },
   {
     "date":"2021-12-16",
-    "Hospitalized":46315,
+    "Hospitalized":45442,
     "NewConfirmed":3684,
     "NewDeaths":26,
     "Deaths":21278,
     "Confirmed":2181957
+  },
+  {
+    "date":"2021-12-17",
+    "Hospitalized":45442,
+    "NewConfirmed":3537,
+    "NewDeaths":41,
+    "Deaths":21319,
+    "Confirmed":2185494
   }
 ]
