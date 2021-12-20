@@ -2430,6 +2430,42 @@
     "total_doses":88668173
   },
   {
+    "date":"2021-11-21",
+    "daily_vaccinations":606049,
+    "data_anomaly":"ช้อมูลมาจากการประมาณ เนื่องระบบดึงข้อมูลขัดข้อง",
+    "first_dose":46774103,
+    "second_dose":39357422,
+    "third_dose":3048394,
+    "total_doses":89179919
+  },
+  {
+    "date":"2021-11-22",
+    "daily_vaccinations":1094220,
+    "data_anomaly":"ช้อมูลมาจากการประมาณ เนื่องระบบดึงข้อมูลขัดข้อง",
+    "first_dose":46955886,
+    "second_dose":39648137,
+    "third_dose":3087642,
+    "total_doses":89691666
+  },
+  {
+    "date":"2021-11-23",
+    "daily_vaccinations":1582391,
+    "data_anomaly":"ช้อมูลมาจากการประมาณ เนื่องระบบดึงข้อมูลขัดข้อง",
+    "first_dose":47137669,
+    "second_dose":39938852,
+    "third_dose":3126891,
+    "total_doses":90203412
+  },
+  {
+    "date":"2021-11-24",
+    "daily_vaccinations":2070562,
+    "data_anomaly":"ช้อมูลมาจากการประมาณ เนื่องระบบดึงข้อมูลขัดข้อง",
+    "first_dose":47319452,
+    "second_dose":40229567,
+    "third_dose":3166139,
+    "total_doses":90715159
+  },
+  {
     "date":"2021-11-25",
     "daily_vaccinations":2558733,
     "data_anomaly":null,
