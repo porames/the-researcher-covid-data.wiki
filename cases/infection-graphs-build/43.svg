@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2021-12-23T06:22:21.587386</dc:date>
+    <dc:date>2021-12-24T02:19:59.378508</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -34,7 +34,7 @@ z
    <g id="matplotlib.axis_2"/>
    <g id="PolyCollection_1">
     <defs>
-     <path id="mf201a4100d" d="M 115.363636 -170.28 
+     <path id="m11dcb4a8eb" d="M 115.363636 -95.04 
 L 115.363636 -39.6 
 L 154.384615 -39.6 
 L 193.405594 -39.6 
@@ -49,49 +49,49 @@ L 505.573427 -39.6
 L 544.594406 -39.6 
 L 583.615385 -39.6 
 L 622.636364 -39.6 
-L 622.636364 -110.88 
-L 622.636364 -110.88 
-L 583.615385 -102.96 
-L 544.594406 -91.08 
-L 505.573427 -106.92 
-L 466.552448 -106.92 
-L 427.531469 -95.04 
-L 388.51049 -83.16 
-L 349.48951 -95.04 
-L 310.468531 -99 
-L 271.447552 -106.92 
+L 622.636364 -99 
+L 622.636364 -99 
+L 583.615385 -110.88 
+L 544.594406 -118.8 
+L 505.573427 -110.88 
+L 466.552448 -102.96 
+L 427.531469 -91.08 
+L 388.51049 -106.92 
+L 349.48951 -106.92 
+L 310.468531 -95.04 
+L 271.447552 -83.16 
 L 232.426573 -95.04 
-L 193.405594 -118.8 
-L 154.384615 -142.56 
-L 115.363636 -170.28 
+L 193.405594 -99 
+L 154.384615 -106.92 
+L 115.363636 -95.04 
 z
 " style="stroke: #dc3545; stroke-opacity: 0.3"/>
     </defs>
-    <g clip-path="url(#p08b4e62676)">
-     <use xlink:href="#mf201a4100d" x="0" y="360" style="fill: #dc3545; fill-opacity: 0.3; stroke: #dc3545; stroke-opacity: 0.3"/>
+    <g clip-path="url(#p674dfec8cd)">
+     <use xlink:href="#m11dcb4a8eb" x="0" y="360" style="fill: #dc3545; fill-opacity: 0.3; stroke: #dc3545; stroke-opacity: 0.3"/>
     </g>
    </g>
    <g id="line2d_1">
-    <path d="M 115.363636 189.72 
-L 154.384615 217.44 
-L 193.405594 241.2 
+    <path d="M 115.363636 264.96 
+L 154.384615 253.08 
+L 193.405594 261 
 L 232.426573 264.96 
-L 271.447552 253.08 
-L 310.468531 261 
-L 349.48951 264.96 
-L 388.51049 276.84 
-L 427.531469 264.96 
-L 466.552448 253.08 
-L 505.573427 253.08 
-L 544.594406 268.92 
-L 583.615385 257.04 
-L 622.636364 249.12 
-" clip-path="url(#p08b4e62676)" style="fill: none; stroke: #dc3545; stroke-width: 35; stroke-linecap: square"/>
+L 271.447552 276.84 
+L 310.468531 264.96 
+L 349.48951 253.08 
+L 388.51049 253.08 
+L 427.531469 268.92 
+L 466.552448 257.04 
+L 505.573427 249.12 
+L 544.594406 241.2 
+L 583.615385 249.12 
+L 622.636364 261 
+" clip-path="url(#p674dfec8cd)" style="fill: none; stroke: #dc3545; stroke-width: 35; stroke-linecap: square"/>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p08b4e62676">
+  <clipPath id="p674dfec8cd">
    <rect x="90" y="43.2" width="558" height="277.2"/>
   </clipPath>
  </defs>
