@@ -2921,10 +2921,18 @@
   },
   {
     "date":"2022-01-01",
-    "Hospitalized":33243,
+    "Hospitalized":32929,
     "NewConfirmed":3011,
     "NewDeaths":10,
     "Deaths":21700,
     "Confirmed":2226443
+  },
+  {
+    "date":"2022-01-02",
+    "Hospitalized":32929,
+    "NewConfirmed":3112,
+    "NewDeaths":0,
+    "Deaths":21700,
+    "Confirmed":2229555
   }
 ]
