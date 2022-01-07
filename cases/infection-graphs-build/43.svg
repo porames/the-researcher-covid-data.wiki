@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2022-01-07T02:28:41.941862</dc:date>
+    <dc:date>2022-01-07T06:22:38.000752</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -34,7 +34,7 @@ z
    <g id="matplotlib.axis_2"/>
    <g id="PolyCollection_1">
     <defs>
-     <path id="m12e21b9fad" d="M 115.363636 -110.88 
+     <path id="m1b8f09cf65" d="M 115.363636 -126.72 
 L 115.363636 -39.6 
 L 154.384615 -39.6 
 L 193.405594 -39.6 
@@ -49,49 +49,49 @@ L 505.573427 -39.6
 L 544.594406 -39.6 
 L 583.615385 -39.6 
 L 622.636364 -39.6 
-L 622.636364 -194.04 
-L 622.636364 -194.04 
-L 583.615385 -170.28 
-L 544.594406 -110.88 
-L 505.573427 -118.8 
-L 466.552448 -110.88 
-L 427.531469 -118.8 
-L 388.51049 -122.76 
-L 349.48951 -114.84 
-L 310.468531 -126.72 
-L 271.447552 -118.8 
-L 232.426573 -99 
-L 193.405594 -110.88 
-L 154.384615 -118.8 
-L 115.363636 -110.88 
+L 622.636364 -289.08 
+L 622.636364 -289.08 
+L 583.615385 -245.52 
+L 544.594406 -257.4 
+L 505.573427 -253.44 
+L 466.552448 -217.8 
+L 427.531469 -225.72 
+L 388.51049 -201.96 
+L 349.48951 -142.56 
+L 310.468531 -150.48 
+L 271.447552 -142.56 
+L 232.426573 -118.8 
+L 193.405594 -122.76 
+L 154.384615 -114.84 
+L 115.363636 -126.72 
 z
 " style="stroke: #dc3545; stroke-opacity: 0.3"/>
     </defs>
-    <g clip-path="url(#pb583309096)">
-     <use xlink:href="#m12e21b9fad" x="0" y="360" style="fill: #dc3545; fill-opacity: 0.3; stroke: #dc3545; stroke-opacity: 0.3"/>
+    <g clip-path="url(#p8f95166da7)">
+     <use xlink:href="#m1b8f09cf65" x="0" y="360" style="fill: #dc3545; fill-opacity: 0.3; stroke: #dc3545; stroke-opacity: 0.3"/>
     </g>
    </g>
    <g id="line2d_1">
-    <path d="M 115.363636 249.12 
-L 154.384615 241.2 
-L 193.405594 249.12 
-L 232.426573 261 
-L 271.447552 241.2 
-L 310.468531 233.28 
-L 349.48951 245.16 
-L 388.51049 237.24 
-L 427.531469 241.2 
-L 466.552448 249.12 
-L 505.573427 241.2 
-L 544.594406 249.12 
-L 583.615385 189.72 
-L 622.636364 165.96 
-" clip-path="url(#pb583309096)" style="fill: none; stroke: #dc3545; stroke-width: 35; stroke-linecap: square"/>
+    <path d="M 115.363636 233.28 
+L 154.384615 245.16 
+L 193.405594 237.24 
+L 232.426573 241.2 
+L 271.447552 217.44 
+L 310.468531 209.52 
+L 349.48951 217.44 
+L 388.51049 158.04 
+L 427.531469 134.28 
+L 466.552448 142.2 
+L 505.573427 106.56 
+L 544.594406 102.6 
+L 583.615385 114.48 
+L 622.636364 70.92 
+" clip-path="url(#p8f95166da7)" style="fill: none; stroke: #dc3545; stroke-width: 35; stroke-linecap: square"/>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pb583309096">
+  <clipPath id="p8f95166da7">
    <rect x="90" y="43.2" width="558" height="277.2"/>
   </clipPath>
  </defs>
