@@ -2978,9 +2978,17 @@
   {
     "date":"2022-01-08",
     "Hospitalized":47964,
-    "NewConfirmed":8263,
+    "NewConfirmed":9508,
     "NewDeaths":14,
     "Deaths":21813,
-    "Confirmed":2261039
+    "Confirmed":2262284
+  },
+  {
+    "date":"2022-01-09",
+    "Hospitalized":53858,
+    "NewConfirmed":8511,
+    "NewDeaths":12,
+    "Deaths":21825,
+    "Confirmed":2270795
   }
 ]
