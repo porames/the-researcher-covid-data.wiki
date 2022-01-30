@@ -7,7 +7,7 @@
       "province": "กระบี่",
       "vax_1st_dose_coverage": 72.04,
       "vax_2nd_dose_coverage": 68.5,
-      "total_vaccine_doses": 782852,
+      "total_vaccine_doses": 782881,
       "population": 503538,
       "deaths_total_14days": 3
     },
@@ -16,20 +16,20 @@
       "change": 39,
       "total_14days": 17483,
       "province": "กรุงเทพมหานคร",
-      "vax_1st_dose_coverage": 121.93,
-      "vax_2nd_dose_coverage": 112.79,
-      "total_vaccine_doses": 21363509,
+      "vax_1st_dose_coverage": 121.94,
+      "vax_2nd_dose_coverage": 112.8,
+      "total_vaccine_doses": 21387460,
       "population": 7699175,
-      "deaths_total_14days": 29
+      "deaths_total_14days": 30
     },
     {
       "graph_path": "57.svg",
       "change": 35,
       "total_14days": 1222,
       "province": "กาญจนบุรี",
-      "vax_1st_dose_coverage": 60.67,
+      "vax_1st_dose_coverage": 60.68,
       "vax_2nd_dose_coverage": 57.56,
-      "total_vaccine_doses": 1125431,
+      "total_vaccine_doses": 1125921,
       "population": 848454,
       "deaths_total_14days": 4
     },
@@ -40,18 +40,18 @@
       "province": "กาฬสินธุ์",
       "vax_1st_dose_coverage": 55.23,
       "vax_2nd_dose_coverage": 50.01,
-      "total_vaccine_doses": 1100945,
+      "total_vaccine_doses": 1100984,
       "population": 978299,
-      "deaths_total_14days": 7
+      "deaths_total_14days": 9
     },
     {
       "graph_path": "50.svg",
       "change": -5,
       "total_14days": 445,
       "province": "กำแพงเพชร",
-      "vax_1st_dose_coverage": 56.2,
+      "vax_1st_dose_coverage": 56.21,
       "vax_2nd_dose_coverage": 53.42,
-      "total_vaccine_doses": 885630,
+      "total_vaccine_doses": 885759,
       "population": 725873,
       "deaths_total_14days": 0
     },
@@ -60,20 +60,20 @@
       "change": -9,
       "total_14days": 3656,
       "province": "ขอนแก่น",
-      "vax_1st_dose_coverage": 62.94,
-      "vax_2nd_dose_coverage": 57.75,
-      "total_vaccine_doses": 2481542,
+      "vax_1st_dose_coverage": 62.95,
+      "vax_2nd_dose_coverage": 57.76,
+      "total_vaccine_doses": 2483048,
       "population": 1837005,
-      "deaths_total_14days": 3
+      "deaths_total_14days": 5
     },
     {
       "graph_path": "13.svg",
       "change": 17,
       "total_14days": 832,
       "province": "จันทบุรี",
-      "vax_1st_dose_coverage": 74.03,
-      "vax_2nd_dose_coverage": 70.18,
-      "total_vaccine_doses": 929061,
+      "vax_1st_dose_coverage": 74.04,
+      "vax_2nd_dose_coverage": 70.19,
+      "total_vaccine_doses": 929285,
       "population": 587421,
       "deaths_total_14days": 2
     },
@@ -82,22 +82,22 @@
       "change": 39,
       "total_14days": 1403,
       "province": "ฉะเชิงเทรา",
-      "vax_1st_dose_coverage": 89.01,
-      "vax_2nd_dose_coverage": 76.04,
-      "total_vaccine_doses": 1426407,
+      "vax_1st_dose_coverage": 89.03,
+      "vax_2nd_dose_coverage": 76.05,
+      "total_vaccine_doses": 1429246,
       "population": 750784,
-      "deaths_total_14days": 0
+      "deaths_total_14days": 1
     },
     {
       "graph_path": "11.svg",
       "change": -54,
       "total_14days": 6223,
       "province": "ชลบุรี",
-      "vax_1st_dose_coverage": 94.95,
-      "vax_2nd_dose_coverage": 90.45,
-      "total_vaccine_doses": 4351772,
+      "vax_1st_dose_coverage": 94.96,
+      "vax_2nd_dose_coverage": 90.47,
+      "total_vaccine_doses": 4355777,
       "population": 2047622,
-      "deaths_total_14days": 13
+      "deaths_total_14days": 10
     },
     {
       "graph_path": "9.svg",
@@ -106,7 +106,7 @@
       "province": "ชัยนาท",
       "vax_1st_dose_coverage": 57.63,
       "vax_2nd_dose_coverage": 56.29,
-      "total_vaccine_doses": 425935,
+      "total_vaccine_doses": 425936,
       "population": 335049,
       "deaths_total_14days": 0
     },
@@ -116,19 +116,19 @@
       "total_14days": 681,
       "province": "ชัยภูมิ",
       "vax_1st_dose_coverage": 56.23,
-      "vax_2nd_dose_coverage": 51.71,
-      "total_vaccine_doses": 1331390,
+      "vax_2nd_dose_coverage": 51.72,
+      "total_vaccine_doses": 1331582,
       "population": 1134867,
-      "deaths_total_14days": 3
+      "deaths_total_14days": 2
     },
     {
       "graph_path": "70.svg",
       "change": 25,
       "total_14days": 806,
       "province": "ชุมพร",
-      "vax_1st_dose_coverage": 71.11,
+      "vax_1st_dose_coverage": 71.12,
       "vax_2nd_dose_coverage": 63.99,
-      "total_vaccine_doses": 803978,
+      "total_vaccine_doses": 804122,
       "population": 543683,
       "deaths_total_14days": 4
     },
@@ -139,7 +139,7 @@
       "province": "ตรัง",
       "vax_1st_dose_coverage": 70.68,
       "vax_2nd_dose_coverage": 67.47,
-      "total_vaccine_doses": 1022405,
+      "total_vaccine_doses": 1022634,
       "population": 659636,
       "deaths_total_14days": 2
     },
@@ -148,9 +148,9 @@
       "change": -68,
       "total_14days": 201,
       "province": "ตราด",
-      "vax_1st_dose_coverage": 68.31,
-      "vax_2nd_dose_coverage": 64.99,
-      "total_vaccine_doses": 375392,
+      "vax_1st_dose_coverage": 68.32,
+      "vax_2nd_dose_coverage": 65.01,
+      "total_vaccine_doses": 375796,
       "population": 249458,
       "deaths_total_14days": 2
     },
@@ -159,9 +159,9 @@
       "change": -16,
       "total_14days": 420,
       "province": "ตาก",
-      "vax_1st_dose_coverage": 72.93,
-      "vax_2nd_dose_coverage": 61.09,
-      "total_vaccine_doses": 873849,
+      "vax_1st_dose_coverage": 73.0,
+      "vax_2nd_dose_coverage": 61.11,
+      "total_vaccine_doses": 874375,
       "population": 589901,
       "deaths_total_14days": 4
     },
@@ -172,7 +172,7 @@
       "province": "นครนายก",
       "vax_1st_dose_coverage": 56.78,
       "vax_2nd_dose_coverage": 55.24,
-      "total_vaccine_doses": 351044,
+      "total_vaccine_doses": 351313,
       "population": 271739,
       "deaths_total_14days": 2
     },
@@ -181,20 +181,20 @@
       "change": 27,
       "total_14days": 2034,
       "province": "นครปฐม",
-      "vax_1st_dose_coverage": 58.35,
+      "vax_1st_dose_coverage": 58.36,
       "vax_2nd_dose_coverage": 57.8,
-      "total_vaccine_doses": 1523611,
+      "total_vaccine_doses": 1525631,
       "population": 1125350,
-      "deaths_total_14days": 0
+      "deaths_total_14days": 1
     },
     {
       "graph_path": "37.svg",
       "change": -51,
       "total_14days": 412,
       "province": "นครพนม",
-      "vax_1st_dose_coverage": 56.64,
-      "vax_2nd_dose_coverage": 51.66,
-      "total_vaccine_doses": 849241,
+      "vax_1st_dose_coverage": 56.65,
+      "vax_2nd_dose_coverage": 51.72,
+      "total_vaccine_doses": 850038,
       "population": 724861,
       "deaths_total_14days": 0
     },
@@ -203,11 +203,11 @@
       "change": 9,
       "total_14days": 2170,
       "province": "นครราชสีมา",
-      "vax_1st_dose_coverage": 64.36,
-      "vax_2nd_dose_coverage": 61.03,
-      "total_vaccine_doses": 3846707,
+      "vax_1st_dose_coverage": 64.37,
+      "vax_2nd_dose_coverage": 61.04,
+      "total_vaccine_doses": 3848405,
       "population": 2692890,
-      "deaths_total_14days": 6
+      "deaths_total_14days": 5
     },
     {
       "graph_path": "64.svg",
@@ -216,9 +216,9 @@
       "province": "นครศรีธรรมราช",
       "vax_1st_dose_coverage": 66.52,
       "vax_2nd_dose_coverage": 59.25,
-      "total_vaccine_doses": 2169855,
+      "total_vaccine_doses": 2170041,
       "population": 1575117,
-      "deaths_total_14days": 7
+      "deaths_total_14days": 5
     },
     {
       "graph_path": "48.svg",
@@ -226,8 +226,8 @@
       "total_14days": 995,
       "province": "นครสวรรค์",
       "vax_1st_dose_coverage": 59.24,
-      "vax_2nd_dose_coverage": 57.08,
-      "total_vaccine_doses": 1390146,
+      "vax_2nd_dose_coverage": 57.09,
+      "total_vaccine_doses": 1390515,
       "population": 1059708,
       "deaths_total_14days": 0
     },
@@ -236,9 +236,9 @@
       "change": 30,
       "total_14days": 5457,
       "province": "นนทบุรี",
-      "vax_1st_dose_coverage": 69.36,
-      "vax_2nd_dose_coverage": 66.4,
-      "total_vaccine_doses": 2763021,
+      "vax_1st_dose_coverage": 69.38,
+      "vax_2nd_dose_coverage": 66.41,
+      "total_vaccine_doses": 2765238,
       "population": 1609192,
       "deaths_total_14days": 2
     },
@@ -247,9 +247,9 @@
       "change": 55,
       "total_14days": 149,
       "province": "นราธิวาส",
-      "vax_1st_dose_coverage": 54.07,
-      "vax_2nd_dose_coverage": 43.63,
-      "total_vaccine_doses": 826127,
+      "vax_1st_dose_coverage": 54.08,
+      "vax_2nd_dose_coverage": 43.64,
+      "total_vaccine_doses": 826177,
       "population": 805356,
       "deaths_total_14days": 0
     },
@@ -260,7 +260,7 @@
       "province": "น่าน",
       "vax_1st_dose_coverage": 65.46,
       "vax_2nd_dose_coverage": 62.66,
-      "total_vaccine_doses": 683212,
+      "total_vaccine_doses": 683431,
       "population": 477862,
       "deaths_total_14days": 1
     },
@@ -270,8 +270,8 @@
       "total_14days": 178,
       "province": "บึงกาฬ",
       "vax_1st_dose_coverage": 55.11,
-      "vax_2nd_dose_coverage": 47.98,
-      "total_vaccine_doses": 464567,
+      "vax_2nd_dose_coverage": 47.99,
+      "total_vaccine_doses": 464623,
       "population": 425427,
       "deaths_total_14days": 0
     },
@@ -282,7 +282,7 @@
       "province": "บุรีรัมย์",
       "vax_1st_dose_coverage": 61.79,
       "vax_2nd_dose_coverage": 57.43,
-      "total_vaccine_doses": 2127806,
+      "total_vaccine_doses": 2128422,
       "population": 1587359,
       "deaths_total_14days": 4
     },
@@ -292,10 +292,10 @@
       "total_14days": 3149,
       "province": "ปทุมธานี",
       "vax_1st_dose_coverage": 84.99,
-      "vax_2nd_dose_coverage": 80.08,
-      "total_vaccine_doses": 2868271,
+      "vax_2nd_dose_coverage": 80.09,
+      "total_vaccine_doses": 2871391,
       "population": 1533781,
-      "deaths_total_14days": 5
+      "deaths_total_14days": 8
     },
     {
       "graph_path": "63.svg",
@@ -304,7 +304,7 @@
       "province": "ประจวบคีรีขันธ์",
       "vax_1st_dose_coverage": 71.71,
       "vax_2nd_dose_coverage": 67.81,
-      "total_vaccine_doses": 912699,
+      "total_vaccine_doses": 912757,
       "population": 578094,
       "deaths_total_14days": 3
     },
@@ -315,20 +315,20 @@
       "province": "ปราจีนบุรี",
       "vax_1st_dose_coverage": 65.55,
       "vax_2nd_dose_coverage": 61.88,
-      "total_vaccine_doses": 842669,
+      "total_vaccine_doses": 843203,
       "population": 579651,
-      "deaths_total_14days": 6
+      "deaths_total_14days": 5
     },
     {
       "graph_path": "75.svg",
       "change": -17,
       "total_14days": 218,
       "province": "ปัตตานี",
-      "vax_1st_dose_coverage": 54.09,
+      "vax_1st_dose_coverage": 54.1,
       "vax_2nd_dose_coverage": 43.56,
-      "total_vaccine_doses": 762561,
+      "total_vaccine_doses": 762700,
       "population": 743054,
-      "deaths_total_14days": 1
+      "deaths_total_14days": 2
     },
     {
       "graph_path": "5.svg",
@@ -337,7 +337,7 @@
       "province": "พระนครศรีอยุธยา",
       "vax_1st_dose_coverage": 69.8,
       "vax_2nd_dose_coverage": 67.29,
-      "total_vaccine_doses": 1537957,
+      "total_vaccine_doses": 1538371,
       "population": 921047,
       "deaths_total_14days": 1
     },
@@ -348,7 +348,7 @@
       "province": "พะเยา",
       "vax_1st_dose_coverage": 65.85,
       "vax_2nd_dose_coverage": 64.05,
-      "total_vaccine_doses": 683190,
+      "total_vaccine_doses": 683267,
       "population": 468292,
       "deaths_total_14days": 0
     },
@@ -370,9 +370,9 @@
       "province": "พัทลุง",
       "vax_1st_dose_coverage": 59.59,
       "vax_2nd_dose_coverage": 57.22,
-      "total_vaccine_doses": 673968,
+      "total_vaccine_doses": 673971,
       "population": 528207,
-      "deaths_total_14days": 5
+      "deaths_total_14days": 6
     },
     {
       "graph_path": "54.svg",
@@ -381,7 +381,7 @@
       "province": "พิจิตร",
       "vax_1st_dose_coverage": 56.2,
       "vax_2nd_dose_coverage": 53.84,
-      "total_vaccine_doses": 663279,
+      "total_vaccine_doses": 663419,
       "population": 536012,
       "deaths_total_14days": 0
     },
@@ -390,9 +390,9 @@
       "change": -35,
       "total_14days": 798,
       "province": "พิษณุโลก",
-      "vax_1st_dose_coverage": 54.55,
+      "vax_1st_dose_coverage": 54.56,
       "vax_2nd_dose_coverage": 52.39,
-      "total_vaccine_doses": 1282727,
+      "total_vaccine_doses": 1283124,
       "population": 1050000,
       "deaths_total_14days": 6
     },
@@ -403,18 +403,18 @@
       "province": "ภูเก็ต",
       "vax_1st_dose_coverage": 88.33,
       "vax_2nd_dose_coverage": 85.58,
-      "total_vaccine_doses": 1257526,
+      "total_vaccine_doses": 1258047,
       "population": 547584,
-      "deaths_total_14days": 7
+      "deaths_total_14days": 5
     },
     {
       "graph_path": "33.svg",
       "change": 8,
       "total_14days": 1052,
       "province": "มหาสารคาม",
-      "vax_1st_dose_coverage": 55.84,
-      "vax_2nd_dose_coverage": 50.81,
-      "total_vaccine_doses": 1117694,
+      "vax_1st_dose_coverage": 55.85,
+      "vax_2nd_dose_coverage": 50.82,
+      "total_vaccine_doses": 1118454,
       "population": 957365,
       "deaths_total_14days": 1
     },
@@ -423,9 +423,9 @@
       "change": -1,
       "total_14days": 431,
       "province": "มุกดาหาร",
-      "vax_1st_dose_coverage": 63.84,
-      "vax_2nd_dose_coverage": 57.12,
-      "total_vaccine_doses": 477627,
+      "vax_1st_dose_coverage": 63.85,
+      "vax_2nd_dose_coverage": 57.18,
+      "total_vaccine_doses": 478182,
       "population": 351257,
       "deaths_total_14days": 0
     },
@@ -436,7 +436,7 @@
       "province": "ยะลา",
       "vax_1st_dose_coverage": 64.26,
       "vax_2nd_dose_coverage": 53.69,
-      "total_vaccine_doses": 687951,
+      "total_vaccine_doses": 687959,
       "population": 547993,
       "deaths_total_14days": 3
     },
@@ -445,9 +445,9 @@
       "change": -20,
       "total_14days": 301,
       "province": "ยโสธร",
-      "vax_1st_dose_coverage": 58.08,
-      "vax_2nd_dose_coverage": 53.42,
-      "total_vaccine_doses": 643866,
+      "vax_1st_dose_coverage": 58.09,
+      "vax_2nd_dose_coverage": 53.45,
+      "total_vaccine_doses": 644319,
       "population": 535512,
       "deaths_total_14days": 0
     },
@@ -469,7 +469,7 @@
       "province": "ระยอง",
       "vax_1st_dose_coverage": 79.63,
       "vax_2nd_dose_coverage": 76.11,
-      "total_vaccine_doses": 1742717,
+      "total_vaccine_doses": 1744078,
       "population": 966932,
       "deaths_total_14days": 4
     },
@@ -480,7 +480,7 @@
       "province": "ราชบุรี",
       "vax_1st_dose_coverage": 57.47,
       "vax_2nd_dose_coverage": 56.27,
-      "total_vaccine_doses": 1184462,
+      "total_vaccine_doses": 1184856,
       "population": 918674,
       "deaths_total_14days": 1
     },
@@ -490,8 +490,8 @@
       "total_14days": 1152,
       "province": "ร้อยเอ็ด",
       "vax_1st_dose_coverage": 54.74,
-      "vax_2nd_dose_coverage": 50.57,
-      "total_vaccine_doses": 1490049,
+      "vax_2nd_dose_coverage": 50.58,
+      "total_vaccine_doses": 1490760,
       "population": 1307158,
       "deaths_total_14days": 0
     },
@@ -502,7 +502,7 @@
       "province": "ลพบุรี",
       "vax_1st_dose_coverage": 55.13,
       "vax_2nd_dose_coverage": 51.42,
-      "total_vaccine_doses": 945601,
+      "total_vaccine_doses": 945722,
       "population": 760478,
       "deaths_total_14days": 0
     },
@@ -513,7 +513,7 @@
       "province": "ลำปาง",
       "vax_1st_dose_coverage": 65.86,
       "vax_2nd_dose_coverage": 63.26,
-      "total_vaccine_doses": 1097855,
+      "total_vaccine_doses": 1098050,
       "population": 731573,
       "deaths_total_14days": 2
     },
@@ -522,9 +522,9 @@
       "change": 46,
       "total_14days": 196,
       "province": "ลำพูน",
-      "vax_1st_dose_coverage": 77.94,
-      "vax_2nd_dose_coverage": 73.04,
-      "total_vaccine_doses": 755148,
+      "vax_1st_dose_coverage": 77.98,
+      "vax_2nd_dose_coverage": 73.12,
+      "total_vaccine_doses": 756373,
       "population": 417225,
       "deaths_total_14days": 0
     },
@@ -533,9 +533,9 @@
       "change": 2,
       "total_14days": 1555,
       "province": "ศรีสะเกษ",
-      "vax_1st_dose_coverage": 55.78,
-      "vax_2nd_dose_coverage": 50.35,
-      "total_vaccine_doses": 1705303,
+      "vax_1st_dose_coverage": 55.79,
+      "vax_2nd_dose_coverage": 50.37,
+      "total_vaccine_doses": 1706267,
       "population": 1460182,
       "deaths_total_14days": 5
     },
@@ -546,7 +546,7 @@
       "province": "สกลนคร",
       "vax_1st_dose_coverage": 56.4,
       "vax_2nd_dose_coverage": 49.8,
-      "total_vaccine_doses": 1314082,
+      "total_vaccine_doses": 1314103,
       "population": 1145848,
       "deaths_total_14days": 1
     },
@@ -555,11 +555,11 @@
       "change": -28,
       "total_14days": 946,
       "province": "สงขลา",
-      "vax_1st_dose_coverage": 76.27,
-      "vax_2nd_dose_coverage": 71.65,
-      "total_vaccine_doses": 2494491,
+      "vax_1st_dose_coverage": 76.28,
+      "vax_2nd_dose_coverage": 71.66,
+      "total_vaccine_doses": 2495305,
       "population": 1487320,
-      "deaths_total_14days": 7
+      "deaths_total_14days": 8
     },
     {
       "graph_path": "72.svg",
@@ -577,20 +577,20 @@
       "change": 23,
       "total_14days": 6861,
       "province": "สมุทรปราการ",
-      "vax_1st_dose_coverage": 84.73,
-      "vax_2nd_dose_coverage": 74.18,
-      "total_vaccine_doses": 3697098,
+      "vax_1st_dose_coverage": 84.75,
+      "vax_2nd_dose_coverage": 74.19,
+      "total_vaccine_doses": 3702813,
       "population": 1931727,
-      "deaths_total_14days": 9
+      "deaths_total_14days": 8
     },
     {
       "graph_path": "61.svg",
       "change": 20,
       "total_14days": 216,
       "province": "สมุทรสงคราม",
-      "vax_1st_dose_coverage": 57.53,
-      "vax_2nd_dose_coverage": 52.61,
-      "total_vaccine_doses": 260988,
+      "vax_1st_dose_coverage": 57.55,
+      "vax_2nd_dose_coverage": 52.66,
+      "total_vaccine_doses": 261570,
       "population": 204018,
       "deaths_total_14days": 0
     },
@@ -599,9 +599,9 @@
       "change": 20,
       "total_14days": 1312,
       "province": "สมุทรสาคร",
-      "vax_1st_dose_coverage": 96.54,
-      "vax_2nd_dose_coverage": 88.23,
-      "total_vaccine_doses": 1971640,
+      "vax_1st_dose_coverage": 96.55,
+      "vax_2nd_dose_coverage": 88.26,
+      "total_vaccine_doses": 1972520,
       "population": 953167,
       "deaths_total_14days": 1
     },
@@ -612,7 +612,7 @@
       "province": "สระบุรี",
       "vax_1st_dose_coverage": 67.04,
       "vax_2nd_dose_coverage": 66.63,
-      "total_vaccine_doses": 1139802,
+      "total_vaccine_doses": 1139923,
       "population": 720145,
       "deaths_total_14days": 1
     },
@@ -622,8 +622,8 @@
       "total_14days": 741,
       "province": "สระแก้ว",
       "vax_1st_dose_coverage": 56.45,
-      "vax_2nd_dose_coverage": 51.37,
-      "total_vaccine_doses": 687019,
+      "vax_2nd_dose_coverage": 51.38,
+      "total_vaccine_doses": 687375,
       "population": 586286,
       "deaths_total_14days": 4
     },
@@ -634,7 +634,7 @@
       "province": "สิงห์บุรี",
       "vax_1st_dose_coverage": 60.04,
       "vax_2nd_dose_coverage": 58.4,
-      "total_vaccine_doses": 294163,
+      "total_vaccine_doses": 294162,
       "population": 214665,
       "deaths_total_14days": 1
     },
@@ -643,22 +643,22 @@
       "change": -5,
       "total_14days": 668,
       "province": "สุพรรณบุรี",
-      "vax_1st_dose_coverage": 57.55,
-      "vax_2nd_dose_coverage": 55.3,
-      "total_vaccine_doses": 1066595,
+      "vax_1st_dose_coverage": 57.56,
+      "vax_2nd_dose_coverage": 55.33,
+      "total_vaccine_doses": 1066881,
       "population": 850709,
-      "deaths_total_14days": 3
+      "deaths_total_14days": 4
     },
     {
       "graph_path": "68.svg",
       "change": -30,
       "total_14days": 1609,
       "province": "สุราษฎร์ธานี",
-      "vax_1st_dose_coverage": 76.93,
-      "vax_2nd_dose_coverage": 71.75,
-      "total_vaccine_doses": 1899840,
+      "vax_1st_dose_coverage": 76.94,
+      "vax_2nd_dose_coverage": 71.77,
+      "total_vaccine_doses": 1901424,
       "population": 1144090,
-      "deaths_total_14days": 4
+      "deaths_total_14days": 3
     },
     {
       "graph_path": "21.svg",
@@ -666,8 +666,8 @@
       "total_14days": 1368,
       "province": "สุรินทร์",
       "vax_1st_dose_coverage": 52.97,
-      "vax_2nd_dose_coverage": 48.93,
-      "total_vaccine_doses": 1540427,
+      "vax_2nd_dose_coverage": 48.94,
+      "total_vaccine_doses": 1540982,
       "population": 1392583,
       "deaths_total_14days": 0
     },
@@ -676,9 +676,9 @@
       "change": 49,
       "total_14days": 310,
       "province": "สุโขทัย",
-      "vax_1st_dose_coverage": 57.91,
-      "vax_2nd_dose_coverage": 54.01,
-      "total_vaccine_doses": 742078,
+      "vax_1st_dose_coverage": 57.93,
+      "vax_2nd_dose_coverage": 54.02,
+      "total_vaccine_doses": 742507,
       "population": 596902,
       "deaths_total_14days": 0
     },
@@ -688,8 +688,8 @@
       "total_14days": 1076,
       "province": "หนองคาย",
       "vax_1st_dose_coverage": 57.94,
-      "vax_2nd_dose_coverage": 53.25,
-      "total_vaccine_doses": 627581,
+      "vax_2nd_dose_coverage": 53.27,
+      "total_vaccine_doses": 627715,
       "population": 519027,
       "deaths_total_14days": 2
     },
@@ -699,8 +699,8 @@
       "total_14days": 488,
       "province": "หนองบัวลำภู",
       "vax_1st_dose_coverage": 52.58,
-      "vax_2nd_dose_coverage": 47.32,
-      "total_vaccine_doses": 557024,
+      "vax_2nd_dose_coverage": 47.35,
+      "total_vaccine_doses": 557251,
       "population": 523861,
       "deaths_total_14days": 1
     },
@@ -711,7 +711,7 @@
       "province": "อำนาจเจริญ",
       "vax_1st_dose_coverage": 59.36,
       "vax_2nd_dose_coverage": 55.34,
-      "total_vaccine_doses": 469759,
+      "total_vaccine_doses": 469808,
       "population": 379995,
       "deaths_total_14days": 0
     },
@@ -720,9 +720,9 @@
       "change": -32,
       "total_14days": 1408,
       "province": "อุดรธานี",
-      "vax_1st_dose_coverage": 61.12,
-      "vax_2nd_dose_coverage": 56.91,
-      "total_vaccine_doses": 2044742,
+      "vax_1st_dose_coverage": 61.13,
+      "vax_2nd_dose_coverage": 56.93,
+      "total_vaccine_doses": 2045846,
       "population": 1565740,
       "deaths_total_14days": 7
     },
@@ -731,9 +731,9 @@
       "change": -38,
       "total_14days": 174,
       "province": "อุตรดิตถ์",
-      "vax_1st_dose_coverage": 63.91,
-      "vax_2nd_dose_coverage": 59.56,
-      "total_vaccine_doses": 634595,
+      "vax_1st_dose_coverage": 63.92,
+      "vax_2nd_dose_coverage": 59.58,
+      "total_vaccine_doses": 634847,
       "population": 455259,
       "deaths_total_14days": 0
     },
@@ -744,7 +744,7 @@
       "province": "อุทัยธานี",
       "vax_1st_dose_coverage": 57.11,
       "vax_2nd_dose_coverage": 55.19,
-      "total_vaccine_doses": 415060,
+      "total_vaccine_doses": 415062,
       "population": 334270,
       "deaths_total_14days": 1
     },
@@ -753,9 +753,9 @@
       "change": -59,
       "total_14days": 2340,
       "province": "อุบลราชธานี",
-      "vax_1st_dose_coverage": 61.38,
-      "vax_2nd_dose_coverage": 56.51,
-      "total_vaccine_doses": 2422165,
+      "vax_1st_dose_coverage": 61.39,
+      "vax_2nd_dose_coverage": 56.52,
+      "total_vaccine_doses": 2422918,
       "population": 1880468,
       "deaths_total_14days": 6
     },
@@ -764,9 +764,9 @@
       "change": 29,
       "total_14days": 216,
       "province": "อ่างทอง",
-      "vax_1st_dose_coverage": 56.52,
-      "vax_2nd_dose_coverage": 54.94,
-      "total_vaccine_doses": 381285,
+      "vax_1st_dose_coverage": 56.53,
+      "vax_2nd_dose_coverage": 54.96,
+      "total_vaccine_doses": 381940,
       "population": 292159,
       "deaths_total_14days": 1
     },
@@ -775,11 +775,11 @@
       "change": -49,
       "total_14days": 435,
       "province": "เชียงราย",
-      "vax_1st_dose_coverage": 75.24,
-      "vax_2nd_dose_coverage": 69.55,
-      "total_vaccine_doses": 1888914,
+      "vax_1st_dose_coverage": 75.25,
+      "vax_2nd_dose_coverage": 69.56,
+      "total_vaccine_doses": 1889804,
       "population": 1172648,
-      "deaths_total_14days": 3
+      "deaths_total_14days": 4
     },
     {
       "graph_path": "39.svg",
@@ -787,10 +787,10 @@
       "total_14days": 2030,
       "province": "เชียงใหม่",
       "vax_1st_dose_coverage": 91.02,
-      "vax_2nd_dose_coverage": 88.18,
-      "total_vaccine_doses": 3516799,
+      "vax_2nd_dose_coverage": 88.19,
+      "total_vaccine_doses": 3518044,
       "population": 1729353,
-      "deaths_total_14days": 12
+      "deaths_total_14days": 10
     },
     {
       "graph_path": "62.svg",
@@ -799,7 +799,7 @@
       "province": "เพชรบุรี",
       "vax_1st_dose_coverage": 71.9,
       "vax_2nd_dose_coverage": 67.26,
-      "total_vaccine_doses": 799632,
+      "total_vaccine_doses": 799650,
       "population": 502827,
       "deaths_total_14days": 1
     },
@@ -810,9 +810,9 @@
       "province": "เพชรบูรณ์",
       "vax_1st_dose_coverage": 58.88,
       "vax_2nd_dose_coverage": 54.42,
-      "total_vaccine_doses": 1288113,
+      "total_vaccine_doses": 1288309,
       "population": 992791,
-      "deaths_total_14days": 3
+      "deaths_total_14days": 4
     },
     {
       "graph_path": "31.svg",
@@ -820,8 +820,8 @@
       "total_14days": 1247,
       "province": "เลย",
       "vax_1st_dose_coverage": 63.78,
-      "vax_2nd_dose_coverage": 58.88,
-      "total_vaccine_doses": 850432,
+      "vax_2nd_dose_coverage": 58.89,
+      "total_vaccine_doses": 850575,
       "population": 640283,
       "deaths_total_14days": 1
     },
@@ -830,9 +830,9 @@
       "change": 50,
       "total_14days": 323,
       "province": "แพร่",
-      "vax_1st_dose_coverage": 62.21,
+      "vax_1st_dose_coverage": 62.23,
       "vax_2nd_dose_coverage": 58.86,
-      "total_vaccine_doses": 588254,
+      "total_vaccine_doses": 588829,
       "population": 441310,
       "deaths_total_14days": 1
     },
@@ -842,14 +842,14 @@
       "total_14days": 153,
       "province": "แม่ฮ่องสอน",
       "vax_1st_dose_coverage": 67.6,
-      "vax_2nd_dose_coverage": 51.66,
-      "total_vaccine_doses": 315524,
+      "vax_2nd_dose_coverage": 51.99,
+      "total_vaccine_doses": 316346,
       "population": 245764,
-      "deaths_total_14days": 3
+      "deaths_total_14days": 2
     }
   ],
   "job": {
-    "ran_on": "01/29/2022 00:00",
+    "ran_on": "01/30/2022 00:00",
     "dataset_updated_on": "01/28/2022 00:00"
   }
 }
