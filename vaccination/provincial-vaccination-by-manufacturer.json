@@ -1,24 +1,24 @@
 {
-  "update_date": "2022-02-20T18:12",
+  "update_date": "2022-02-20T23:12",
   "data": [
     {
-      "total_doses": 23282078,
+      "total_doses": 23282268,
       "province": "กรุงเทพมหานคร",
-      "AstraZeneca": 12246764,
-      "Pfizer": 4346824,
+      "AstraZeneca": 12246800,
+      "Pfizer": 4346973,
       "Sinovac": 2604363,
-      "Sinopharm": 2491292,
-      "Moderna": "1589712",
+      "Sinopharm": 2491293,
+      "Moderna": "1589716",
       "Johnson & Johnson": 2450
     },
     {
-      "total_doses": 4026423,
+      "total_doses": 4026513,
       "province": "สมุทรปราการ",
-      "AstraZeneca": 1537841,
-      "Pfizer": 780597,
+      "AstraZeneca": 1537849,
+      "Pfizer": 780677,
       "Sinovac": 490195,
       "Sinopharm": 1009404,
-      "Moderna": "208384",
+      "Moderna": "208386",
       "Johnson & Johnson": 0
     },
     {
@@ -32,13 +32,13 @@
       "Johnson & Johnson": 1
     },
     {
-      "total_doses": 3009952,
+      "total_doses": 3009984,
       "province": "ปทุมธานี",
       "AstraZeneca": 895924,
-      "Pfizer": 455428,
+      "Pfizer": 455451,
       "Sinovac": 305845,
       "Sinopharm": 1181968,
-      "Moderna": "170787",
+      "Moderna": "170796",
       "Johnson & Johnson": 0
     },
     {
@@ -52,10 +52,10 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 402821,
+      "total_doses": 402830,
       "province": "อ่างทอง",
-      "AstraZeneca": 134706,
-      "Pfizer": 143212,
+      "AstraZeneca": 134707,
+      "Pfizer": 143220,
       "Sinovac": 92218,
       "Sinopharm": 19419,
       "Moderna": "13266",
@@ -102,20 +102,20 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 4640805,
+      "total_doses": 4640843,
       "province": "ชลบุรี",
-      "AstraZeneca": 1538524,
-      "Pfizer": 989790,
+      "AstraZeneca": 1538525,
+      "Pfizer": 989827,
       "Sinovac": 762595,
       "Sinopharm": 1231646,
       "Moderna": "116913",
       "Johnson & Johnson": 1337
     },
     {
-      "total_doses": 1874320,
+      "total_doses": 1874515,
       "province": "ระยอง",
-      "AstraZeneca": 670156,
-      "Pfizer": 404862,
+      "AstraZeneca": 670201,
+      "Pfizer": 405012,
       "Sinovac": 391089,
       "Sinopharm": 359721,
       "Moderna": "48492",
@@ -142,11 +142,11 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 1522245,
+      "total_doses": 1522719,
       "province": "ฉะเชิงเทรา",
-      "AstraZeneca": 699243,
-      "Pfizer": 323614,
-      "Sinovac": 269029,
+      "AstraZeneca": 699273,
+      "Pfizer": 324057,
+      "Sinovac": 269030,
       "Sinopharm": 152286,
       "Moderna": "78073",
       "Johnson & Johnson": 0
@@ -182,20 +182,20 @@
       "Johnson & Johnson": 10
     },
     {
-      "total_doses": 1248409,
+      "total_doses": 1248543,
       "province": "ราชบุรี",
       "AstraZeneca": 435837,
-      "Pfizer": 272077,
+      "Pfizer": 272211,
       "Sinovac": 310944,
       "Sinopharm": 175962,
       "Moderna": "53589",
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 1179219,
+      "total_doses": 1179251,
       "province": "กาญจนบุรี",
-      "AstraZeneca": 356708,
-      "Pfizer": 223665,
+      "AstraZeneca": 356726,
+      "Pfizer": 223679,
       "Sinovac": 255672,
       "Sinopharm": 335508,
       "Moderna": "7347",
@@ -212,30 +212,30 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 1605478,
+      "total_doses": 1605691,
       "province": "นครปฐม",
-      "AstraZeneca": 622873,
-      "Pfizer": 448594,
+      "AstraZeneca": 622995,
+      "Pfizer": 448666,
       "Sinovac": 278629,
       "Sinopharm": 239658,
-      "Moderna": "15724",
+      "Moderna": "15743",
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 2089930,
+      "total_doses": 2089939,
       "province": "สมุทรสาคร",
-      "AstraZeneca": 918225,
-      "Pfizer": 256498,
+      "AstraZeneca": 918226,
+      "Pfizer": 256506,
       "Sinovac": 470216,
       "Sinopharm": 400718,
       "Moderna": "44273",
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 282068,
+      "total_doses": 282129,
       "province": "สมุทรสงคราม",
-      "AstraZeneca": 104104,
-      "Pfizer": 69590,
+      "AstraZeneca": 104125,
+      "Pfizer": 69630,
       "Sinovac": 64614,
       "Sinopharm": 40321,
       "Moderna": "3438",
@@ -252,23 +252,23 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 961966,
+      "total_doses": 962047,
       "province": "ประจวบคีรีขันธ์",
       "AstraZeneca": 360616,
-      "Pfizer": 151330,
+      "Pfizer": 151411,
       "Sinovac": 243344,
       "Sinopharm": 179044,
       "Moderna": "27074",
       "Johnson & Johnson": 558
     },
     {
-      "total_doses": 3659721,
+      "total_doses": 3660193,
       "province": "เชียงใหม่",
-      "AstraZeneca": 1290102,
-      "Pfizer": 910468,
-      "Sinovac": 804911,
+      "AstraZeneca": 1290163,
+      "Pfizer": 910712,
+      "Sinovac": 804912,
       "Sinopharm": 463196,
-      "Moderna": "190199",
+      "Moderna": "190365",
       "Johnson & Johnson": 747
     },
     {
@@ -292,13 +292,13 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 671560,
+      "total_doses": 671580,
       "province": "อุตรดิตถ์",
       "AstraZeneca": 256378,
       "Pfizer": 165402,
       "Sinovac": 204115,
-      "Sinopharm": 25455,
-      "Moderna": "20210",
+      "Sinopharm": 25456,
+      "Moderna": "20229",
       "Johnson & Johnson": 0
     },
     {
@@ -312,10 +312,10 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 752717,
+      "total_doses": 752793,
       "province": "น่าน",
       "AstraZeneca": 291945,
-      "Pfizer": 235308,
+      "Pfizer": 235384,
       "Sinovac": 183444,
       "Sinopharm": 36171,
       "Moderna": "5849",
@@ -332,9 +332,9 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 2023226,
+      "total_doses": 2023227,
       "province": "เชียงราย",
-      "AstraZeneca": 740635,
+      "AstraZeneca": 740636,
       "Pfizer": 493212,
       "Sinovac": 456525,
       "Sinopharm": 236717,
@@ -352,10 +352,10 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 1467058,
+      "total_doses": 1467059,
       "province": "นครสวรรค์",
       "AstraZeneca": 570259,
-      "Pfizer": 267609,
+      "Pfizer": 267610,
       "Sinovac": 406249,
       "Sinopharm": 193691,
       "Moderna": "29250",
@@ -392,9 +392,9 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 786435,
+      "total_doses": 786436,
       "province": "สุโขทัย",
-      "AstraZeneca": 280162,
+      "AstraZeneca": 280163,
       "Pfizer": 172245,
       "Sinovac": 212872,
       "Sinopharm": 116182,
@@ -402,10 +402,10 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 1343761,
+      "total_doses": 1343803,
       "province": "พิษณุโลก",
       "AstraZeneca": 408005,
-      "Pfizer": 370763,
+      "Pfizer": 370805,
       "Sinovac": 376720,
       "Sinopharm": 153971,
       "Moderna": "34302",
@@ -422,13 +422,13 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 1358353,
+      "total_doses": 1358438,
       "province": "เพชรบูรณ์",
-      "AstraZeneca": 466362,
-      "Pfizer": 424178,
+      "AstraZeneca": 466370,
+      "Pfizer": 424215,
       "Sinovac": 359489,
       "Sinopharm": 96693,
-      "Moderna": "11631",
+      "Moderna": "11671",
       "Johnson & Johnson": 0
     },
     {
@@ -442,50 +442,50 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 2242285,
+      "total_doses": 2242295,
       "province": "บุรีรัมย์",
       "AstraZeneca": 978887,
-      "Pfizer": 553456,
+      "Pfizer": 553466,
       "Sinovac": 659286,
       "Sinopharm": 16142,
       "Moderna": "34514",
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 1617044,
+      "total_doses": 1617048,
       "province": "สุรินทร์",
       "AstraZeneca": 597394,
-      "Pfizer": 447163,
+      "Pfizer": 447167,
       "Sinovac": 504754,
       "Sinopharm": 36398,
       "Moderna": "31335",
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 1795268,
+      "total_doses": 1795276,
       "province": "ศรีสะเกษ",
       "AstraZeneca": 604217,
-      "Pfizer": 528825,
-      "Sinovac": 522714,
+      "Pfizer": 528831,
+      "Sinovac": 522716,
       "Sinopharm": 75352,
       "Moderna": "64160",
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 2531550,
+      "total_doses": 2531725,
       "province": "อุบลราชธานี",
-      "AstraZeneca": 835629,
-      "Pfizer": 783002,
+      "AstraZeneca": 835641,
+      "Pfizer": 783165,
       "Sinovac": 671780,
       "Sinopharm": 160660,
       "Moderna": "80479",
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 681794,
+      "total_doses": 681856,
       "province": "ยโสธร",
-      "AstraZeneca": 230676,
-      "Pfizer": 208865,
+      "AstraZeneca": 230680,
+      "Pfizer": 208923,
       "Sinovac": 189801,
       "Sinopharm": 31406,
       "Moderna": "21046",
@@ -512,10 +512,10 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 477298,
+      "total_doses": 477312,
       "province": "บึงกาฬ",
-      "AstraZeneca": 175799,
-      "Pfizer": 130573,
+      "AstraZeneca": 175802,
+      "Pfizer": 130584,
       "Sinovac": 134684,
       "Sinopharm": 20455,
       "Moderna": "15787",
@@ -532,23 +532,23 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 2593023,
+      "total_doses": 2593097,
       "province": "ขอนแก่น",
-      "AstraZeneca": 806490,
-      "Pfizer": 704567,
+      "AstraZeneca": 806493,
+      "Pfizer": 704636,
       "Sinovac": 655705,
-      "Sinopharm": 304253,
+      "Sinopharm": 304255,
       "Moderna": "121721",
       "Johnson & Johnson": 287
     },
     {
-      "total_doses": 2131715,
+      "total_doses": 2131739,
       "province": "อุดรธานี",
       "AstraZeneca": 666128,
-      "Pfizer": 551619,
+      "Pfizer": 551642,
       "Sinovac": 583369,
       "Sinopharm": 275976,
-      "Moderna": "54371",
+      "Moderna": "54372",
       "Johnson & Johnson": 252
     },
     {
@@ -562,20 +562,20 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 652304,
+      "total_doses": 652305,
       "province": "หนองคาย",
       "AstraZeneca": 283013,
       "Pfizer": 166479,
       "Sinovac": 177873,
       "Sinopharm": 17993,
-      "Moderna": "6946",
+      "Moderna": "6947",
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 1237116,
+      "total_doses": 1237129,
       "province": "มหาสารคาม",
-      "AstraZeneca": 443978,
-      "Pfizer": 374538,
+      "AstraZeneca": 443986,
+      "Pfizer": 374543,
       "Sinovac": 387029,
       "Sinopharm": 12211,
       "Moderna": "19360",
@@ -592,13 +592,13 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 1146757,
+      "total_doses": 1146847,
       "province": "กาฬสินธุ์",
       "AstraZeneca": 415559,
-      "Pfizer": 340891,
+      "Pfizer": 340921,
       "Sinovac": 324366,
       "Sinopharm": 38278,
-      "Moderna": "27663",
+      "Moderna": "27723",
       "Johnson & Johnson": 0
     },
     {
@@ -632,13 +632,13 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 2264920,
+      "total_doses": 2264922,
       "province": "นครศรีธรรมราช",
       "AstraZeneca": 919569,
-      "Pfizer": 504993,
+      "Pfizer": 504996,
       "Sinovac": 593133,
       "Sinopharm": 229195,
-      "Moderna": "18030",
+      "Moderna": "18029",
       "Johnson & Johnson": 0
     },
     {
@@ -652,10 +652,10 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 510541,
+      "total_doses": 510583,
       "province": "พังงา",
       "AstraZeneca": 232324,
-      "Pfizer": 101697,
+      "Pfizer": 101739,
       "Sinovac": 157087,
       "Sinopharm": 16324,
       "Moderna": "3109",
@@ -672,10 +672,10 @@
       "Johnson & Johnson": 697
     },
     {
-      "total_doses": 1987351,
+      "total_doses": 1987518,
       "province": "สุราษฎร์ธานี",
-      "AstraZeneca": 709815,
-      "Pfizer": 436689,
+      "AstraZeneca": 709832,
+      "Pfizer": 436839,
       "Sinovac": 533982,
       "Sinopharm": 276752,
       "Moderna": "29520",
@@ -702,10 +702,10 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 2580979,
+      "total_doses": 2581011,
       "province": "สงขลา",
       "AstraZeneca": 697644,
-      "Pfizer": 1049935,
+      "Pfizer": 1049967,
       "Sinovac": 406263,
       "Sinopharm": 343182,
       "Moderna": "83955",
@@ -742,10 +742,10 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 777288,
+      "total_doses": 777455,
       "province": "ปัตตานี",
-      "AstraZeneca": 286393,
-      "Pfizer": 296420,
+      "AstraZeneca": 286427,
+      "Pfizer": 296553,
       "Sinovac": 185266,
       "Sinopharm": 7910,
       "Moderna": "1299",
@@ -762,10 +762,10 @@
       "Johnson & Johnson": 0
     },
     {
-      "total_doses": 840889,
+      "total_doses": 840907,
       "province": "นราธิวาส",
       "AstraZeneca": 281567,
-      "Pfizer": 360527,
+      "Pfizer": 360545,
       "Sinovac": 183447,
       "Sinopharm": 8077,
       "Moderna": "7271",
