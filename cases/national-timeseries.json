@@ -3406,5 +3406,21 @@
     "NewDeaths":45,
     "Deaths":22954,
     "Confirmed":2934457
+  },
+  {
+    "date":"2022-03-03",
+    "Hospitalized":223414,
+    "NewConfirmed":23618,
+    "NewDeaths":49,
+    "Deaths":23003,
+    "Confirmed":2958075
+  },
+  {
+    "date":"2022-03-04",
+    "Hospitalized":227843,
+    "NewConfirmed":23834,
+    "NewDeaths":54,
+    "Deaths":23057,
+    "Confirmed":2981909
   }
 ]
