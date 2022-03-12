@@ -3430,5 +3430,61 @@
     "NewDeaths":52,
     "Deaths":23109,
     "Confirmed":3004727
+  },
+  {
+    "date":"2022-03-06",
+    "Hospitalized":232521,
+    "NewConfirmed":21881,
+    "NewDeaths":59,
+    "Deaths":23168,
+    "Confirmed":3026608
+  },
+  {
+    "date":"2022-03-07",
+    "Hospitalized":230459,
+    "NewConfirmed":21162,
+    "NewDeaths":65,
+    "Deaths":23233,
+    "Confirmed":3047770
+  },
+  {
+    "date":"2022-03-08",
+    "Hospitalized":224328,
+    "NewConfirmed":18943,
+    "NewDeaths":69,
+    "Deaths":23302,
+    "Confirmed":3066713
+  },
+  {
+    "date":"2022-03-09",
+    "Hospitalized":221585,
+    "NewConfirmed":22073,
+    "NewDeaths":69,
+    "Deaths":23371,
+    "Confirmed":3088786
+  },
+  {
+    "date":"2022-03-10",
+    "Hospitalized":220334,
+    "NewConfirmed":22984,
+    "NewDeaths":74,
+    "Deaths":23445,
+    "Confirmed":3111770
+  },
+  {
+    "date":"2022-03-11",
+    "Hospitalized":222998,
+    "NewConfirmed":24792,
+    "NewDeaths":63,
+    "Deaths":23508,
+    "Confirmed":3136562
+  },
+  {
+    "date":"2022-03-12",
+    "Hospitalized":226151,
+    "NewConfirmed":24592,
+    "NewDeaths":68,
+    "Deaths":23576,
+    "Confirmed":3161154
   }
 ]
