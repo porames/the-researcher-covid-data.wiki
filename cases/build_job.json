@@ -229,7 +229,7 @@
       "vax_2nd_dose_coverage": 58.48,
       "total_vaccine_doses": 1498480,
       "population": 1059708,
-      "deaths_total_14days": 17
+      "deaths_total_14days": 18
     },
     {
       "graph_path": "3.svg",
@@ -702,7 +702,7 @@
       "vax_2nd_dose_coverage": 48.98,
       "total_vaccine_doses": 580930,
       "population": 523861,
-      "deaths_total_14days": 1
+      "deaths_total_14days": 0
     },
     {
       "graph_path": "26.svg",
@@ -849,7 +849,7 @@
     }
   ],
   "job": {
-    "ran_on": "04/03/2022 00:00",
+    "ran_on": "04/04/2022 00:00",
     "dataset_updated_on": "04/01/2022 00:00"
   }
 }
